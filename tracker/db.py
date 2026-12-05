@@ -18,7 +18,16 @@ def connect(path: Path | str = DEFAULT_DB) -> sqlite3.Connection:
     return conn
 
 
+def _migrate(conn: sqlite3.Connection) -> None:
+    """기존 DB에 새 열 추가 (CREATE TABLE IF NOT EXISTS는 열을 추가하지 않음)."""
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(predictions)")}
+    if cols and "condition_text" not in cols:  # v2
+        conn.execute("ALTER TABLE predictions ADD COLUMN condition_text TEXT")
+        conn.commit()
+
+
 def init_schema(conn: sqlite3.Connection) -> None:
+    _migrate(conn)
     conn.executescript(SCHEMA.read_text(encoding="utf-8"))
 
 

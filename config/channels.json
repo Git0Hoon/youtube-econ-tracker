@@ -11,6 +11,14 @@
     "max_duration_seconds": 10800,
     "max_pages": 4
   },
+  "analysis": {
+    "model": "gemini-3.8-flash",
+    "fallback_models": ["gemini-3.6-flash"],
+    "daily_video_seconds": 28800,
+    "media_resolution": "MEDIA_RESOLUTION_LOW",
+    "retries_per_model": 2,
+    "retry_wait_seconds": 20
+  },
   "channels": [
     {"handle": "@lucky_tv",    "channel_id": "UCvil4OAt-zShzkKHsg9EQAw", "name": "김작가 TV",  "title_filter": false},
     {"handle": "@한국증권TV",  "channel_id": "UC9OdxrtKsOxQCXpjNmaRMsw", "name": "한국증권TV", "title_filter": false},

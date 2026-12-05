@@ -1,4 +1,4 @@
--- youtube-econ-tracker SQLite 스키마 (v1)
+-- youtube-econ-tracker SQLite 스키마 (v2: predictions.condition_text 추가)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS schema_version (
@@ -108,6 +108,7 @@ CREATE TABLE IF NOT EXISTS predictions (
     confidence           TEXT CHECK (confidence IN ('high','medium','low')),  -- 화자의 확신도
     resolution_criteria  TEXT NOT NULL,                  -- 사람이 읽을 판정 기준 한 문장
     quote                TEXT,                           -- 원문 발언
+    condition_text       TEXT,                           -- 조건부 전망의 전제 (예: 5만6천원 안착 시). 기한까지 조건 미충족이면 unresolvable
     CHECK (direction NOT IN ('above','below') OR target_value IS NOT NULL),
     CHECK (direction <> 'between' OR (target_low IS NOT NULL AND target_high IS NOT NULL)),
     CHECK (direction NOT IN ('up','down','flat') OR baseline_value IS NOT NULL OR target_value IS NOT NULL)
@@ -147,3 +148,4 @@ LEFT JOIN outcomes o    ON o.prediction_id = p.prediction_id
 GROUP BY c.channel_id;
 
 INSERT OR IGNORE INTO schema_version(version) VALUES (1);
+INSERT OR IGNORE INTO schema_version(version) VALUES (2);
