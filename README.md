@@ -20,6 +20,7 @@
 | `config/channels.json` | 추적 채널과 경제 키워드 |
 | `scripts/init_db.py` | DB 생성·채널 등록 |
 | `scripts/verify_channels.py` | 핸들↔채널ID를 API로 재확인 |
+| `tracker/detect.py`, `scripts/detect_videos.py` | 새 영상 감지 (2단계) |
 | `data/tracker.db` | SQLite DB (저장소에 함께 커밋) |
 
 ## 테이블
@@ -33,12 +34,30 @@
 - `gemini_usage` 일일 영상 처리 시간
 - `channel_hit_rate` (뷰) 채널별 적중률
 
+## 새 영상 감지 규칙
+채널 업로드 재생목록(`UU…`)을 최신순으로 읽어 DB에 없는 영상만 `videos`에 넣는다. 아는 영상이 나오면 멈춘다.
+설정은 `config/channels.json`의 `detection`.
+
+| 경우 | 처리 |
+|---|---|
+| 라이브 예정·진행 중, 처리 중(길이 없음) | 넣지 않음. 끝나면 다음 실행에 잡힘 |
+| 쇼츠: 180초 이하이면서 세로 화면 또는 `#shorts` | `skipped_filter` / `shorts` |
+| SBS 두 채널 제목에 경제 키워드 없음 | `skipped_filter` / `title_filter` |
+| 3시간 초과 (12시간 라이브 다시보기 등) | `skipped_filter` / `too_long` |
+| 비공개·일부공개 | `skipped_private` |
+| 그 외 | `pending` (Gemini 분석 대상) |
+
+첫 실행은 채널마다 최근 분석 대상 3개(`initial_per_channel`)까지만 채운다.
+API 쿼터는 채널당 실행 1회에 보통 1~2 units (하루 한도 10,000).
+
 ## 사용
 ```bash
 export YOUTUBE_API_KEY=...   # 커밋 금지
 export GEMINI_API_KEY=...
 python scripts/init_db.py
 python scripts/verify_channels.py
+python scripts/detect_videos.py --dry-run   # 확인만
+python scripts/detect_videos.py             # DB에 추가
 python -m unittest discover -s tests -t .
 ```
 외부 패키지 없이 Python 3.10+ 표준 라이브러리만 사용한다.
