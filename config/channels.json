@@ -5,6 +5,12 @@
     "연준", "Fed", "한은", "한국은행", "금융", "투자", "증권", "은행", "비트코인", "가상자산",
     "유가", "고용", "일자리", "실업", "GDP", "성장률", "실적", "세금", "예산", "경기", "불황", "침체"
   ],
+  "detection": {
+    "initial_per_channel": 3,
+    "shorts_max_seconds": 180,
+    "max_duration_seconds": 10800,
+    "max_pages": 4
+  },
   "channels": [
     {"handle": "@lucky_tv",    "channel_id": "UCvil4OAt-zShzkKHsg9EQAw", "name": "김작가 TV",  "title_filter": false},
     {"handle": "@한국증권TV",  "channel_id": "UC9OdxrtKsOxQCXpjNmaRMsw", "name": "한국증권TV", "title_filter": false},
