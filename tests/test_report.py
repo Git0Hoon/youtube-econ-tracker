@@ -45,13 +45,18 @@ class ReportTest(unittest.TestCase):
         self.assertEqual([v["video_id"] for v in d2.videos], ["v2"])
 
     def test_render(self):
-        report.apply_factchecks(self.conn, [{"claim_id": 1, "status": "true", "note": "n", "sources": []}])
+        report.apply_factchecks(self.conn, [
+            {"claim_id": 1, "status": "mixed", "note": "수치 틀림", "sources": ["https://s.x/1"]},
+            {"claim_id": 2, "status": "true", "note": "맞음", "sources": []}])
         d = report.collect(self.conn, "2026-12-05")
         md = report.render_markdown(d, "## 한눈에 보기\n\n- 요점")
-        self.assertIn("코스피 5% 하락 \\| 마감", md)
-        self.assertIn("https://youtu.be/v1?t=65", md)
+        self.assertIn("**일부 사실** (슈카월드)", md)   # 걸린 주장만 보여줌
+        self.assertNotIn("맞음", md)
+        self.assertIn("사실 1, 일부 사실 1", md)
+        self.assertIn("https://youtu.be/v1", md)        # 출처 영상 목록
         self.assertIn("매수·매도 권유가 아니며", md)
-        h = report.render_html(d, "## 한눈에 보기\n\n- **요점** [링크](https://a.b/c)")
+        h = report.render_html(d, "## 한눈에 보기\n\n- **요점** [링크](https://a.b/c)\n\n| 섹터 | 분위기 |\n|---|---|\n| 반도체 | 긍정 |")
+        self.assertIn("<td data-l='분위기'>긍정</td>", h)
         self.assertIn("<strong>요점</strong>", h)
         self.assertIn("href=\"https://a.b/c\"", h)
         self.assertTrue(h.startswith("<!DOCTYPE html>"))
