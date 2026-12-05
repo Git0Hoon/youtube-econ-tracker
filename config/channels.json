@@ -1,0 +1,17 @@
+{
+  "default_econ_keywords": [
+    "경제", "증시", "주가", "주식", "코스피", "코스닥", "나스닥", "환율", "금리", "기준금리",
+    "물가", "인플레", "부동산", "집값", "아파트", "전세", "반도체", "수출", "무역", "관세",
+    "연준", "Fed", "한은", "한국은행", "금융", "투자", "증권", "은행", "비트코인", "가상자산",
+    "유가", "고용", "일자리", "실업", "GDP", "성장률", "실적", "세금", "예산", "경기", "불황", "침체"
+  ],
+  "channels": [
+    {"handle": "@lucky_tv",    "channel_id": "UCvil4OAt-zShzkKHsg9EQAw", "name": "김작가 TV",  "title_filter": false},
+    {"handle": "@한국증권TV",  "channel_id": "UC9OdxrtKsOxQCXpjNmaRMsw", "name": "한국증권TV", "title_filter": false},
+    {"handle": "@SBSBiz2021",  "channel_id": "UCbMjg2EvXs_RUGW-KrdM3pw", "name": "SBS Biz 뉴스", "title_filter": true},
+    {"handle": "@CH신사임당",  "channel_id": "UCaJdckl6MBdDPDf75Ec_bJA", "name": "신사임당",   "title_filter": false},
+    {"handle": "@sbsnews8",    "channel_id": "UCkinYTS9IHqOEwR1Sze2JTw", "name": "SBS 뉴스",   "title_filter": true},
+    {"handle": "@syukaworld",  "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg", "name": "슈카월드",   "title_filter": false},
+    {"handle": "@Ystreet",     "channel_id": "UCupslRq5jW95UGzPjOZz0FA", "name": "와이스트릿", "title_filter": false}
+  ]
+}
