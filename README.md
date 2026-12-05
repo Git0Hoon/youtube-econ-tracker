@@ -21,6 +21,7 @@
 | `scripts/init_db.py` | DB 생성·채널 등록 |
 | `scripts/verify_channels.py` | 핸들↔채널ID를 API로 재확인 |
 | `tracker/detect.py`, `scripts/detect_videos.py` | 새 영상 감지 (2단계) |
+| `tracker/analyze.py`, `scripts/analyze_videos.py` | Gemini 영상 분석 (3단계) |
 | `data/tracker.db` | SQLite DB (저장소에 함께 커밋) |
 
 ## 테이블
@@ -50,6 +51,18 @@
 첫 실행은 채널마다 최근 분석 대상 3개(`initial_per_channel`)까지만 채운다.
 API 쿼터는 채널당 실행 1회에 보통 1~2 units (하루 한도 10,000).
 
+## Gemini 분석 규칙 (3단계)
+대기(`pending`, `deferred_quota`) 공개 영상을 유튜브 URL로 Gemini에 보내 JSON 형식(`RESPONSE_SCHEMA`)으로 받는다.
+설정은 `config/channels.json`의 `analysis` (기본 `gemini-3.8-flash`, 503이면 `gemini-3.6-flash`, 저해상도).
+
+- **순서**: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌며 각 채널의 최신 영상을 하나씩.
+- **한도**: 하루 영상 8시간(태평양 시간 자정 리셋). 성공한 요청의 영상 길이를 `gemini_usage`에 더하고,
+  남은 한도에 안 들어가는 영상은 `deferred_quota`로 다음 날에. 429가 오면 그날은 중단.
+- **저장**: 요약·원본 응답·모델 버전 → `analyses`, 주장과 근거 평가 → `claims`
+  (팩트체크는 리포트 단계, 확인 가능한 주장은 `factcheck_note='확인 필요'`),
+  전망 → `predictions` (기한·판정 기준 필수, 스키마 제약을 어기면 버림. 조건부 전망은 전제를 `condition_text`에 따로 두고, 기한까지 조건이 안 맞으면 판정 불가), 종목 → `tickers`/`video_tickers` (맥락과 어조만).
+- 기한을 말하지 않은 전망은 단기 표현이면 게시일+30일, 그 밖에는 +90일로 정하고 `deadline_inferred=1`.
+
 ## 사용
 ```bash
 export YOUTUBE_API_KEY=...   # 커밋 금지
@@ -58,6 +71,8 @@ python scripts/init_db.py
 python scripts/verify_channels.py
 python scripts/detect_videos.py --dry-run   # 확인만
 python scripts/detect_videos.py             # DB에 추가
+python scripts/analyze_videos.py --dry-run  # 분석 순서·한도 확인
+python scripts/analyze_videos.py --limit 3  # 3개만 분석
 python -m unittest discover -s tests -t .
 ```
 외부 패키지 없이 Python 3.10+ 표준 라이브러리만 사용한다.
