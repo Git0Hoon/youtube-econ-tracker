@@ -1,0 +1,61 @@
+import unittest
+
+from tracker import db, report
+
+CH = "UCsJ6RuBiTVWRX156FVbeaGg"
+
+
+class ReportTest(unittest.TestCase):
+    def setUp(self):
+        self.conn = c = db.connect(":memory:")
+        db.init_schema(c)
+        db.seed_channels(c)
+        for vid, at in (("v1", "2026-12-05 07:00:00"), ("v2", "2026-12-06 07:00:00")):
+            c.execute("INSERT INTO videos(video_id, channel_id, published_at, title, duration_seconds, "
+                      "analysis_status) VALUES (?,?,?,?,600,'done')", (vid, CH, "2026-12-04T00:00:00Z", vid))
+            aid = c.execute("INSERT INTO analyses(video_id, model, prompt_version, summary, raw_response, "
+                            "analyzed_at) VALUES (?,?,?,?,?,?)", (vid, "m", "v2", "요약", "{}", at)).lastrowid
+            c.execute("INSERT INTO claims(analysis_id, video_id, timestamp_sec, claim_text, evidence_rating, "
+                      "factcheck_note) VALUES (?,?,65,'코스피 5% 하락 | 마감','strong','확인 필요')", (aid, vid))
+            c.execute("INSERT OR IGNORE INTO tickers(symbol, market, name, asset_type) "
+                      "VALUES ('KOSPI','INDEX','코스피','index')")
+            tid = c.execute("SELECT ticker_id FROM tickers WHERE symbol='KOSPI'").fetchone()[0]
+            c.execute("INSERT INTO video_tickers(video_id, ticker_id, analysis_id, context, speaker_tone) "
+                      "VALUES (?,?,?,?,?)", (vid, tid, aid, "급락", "negative"))
+        c.commit()
+
+    def test_apply_factchecks(self):
+        n = report.apply_factchecks(self.conn, [{"claim_id": 1, "status": "true", "note": "확인",
+                                                 "sources": ["https://example.com"]}])
+        self.assertEqual(n, 1)
+        with self.assertRaises(ValueError):
+            report.apply_factchecks(self.conn, [{"claim_id": 1, "status": "wrong"}])
+
+    def test_collect_and_cutoff(self):
+        report.apply_factchecks(self.conn, [{"claim_id": 1, "status": "mixed", "note": "n", "sources": []}])
+        d = report.collect(self.conn, "2026-12-05", since=None)
+        self.assertEqual(len(d.videos), 2)
+        self.assertEqual((len(d.checked), d.unchecked_count), (1, 1))
+        self.assertEqual(d.tickers[0]["name"], "코스피")  # 2개 영상 공통
+        # 첫 리포트를 v1까지로 기록하면 다음 리포트는 v2만
+        d1 = report.collect(self.conn, "2026-12-05", since="2026-01-01 00:00:00")
+        d1.cutoff_at = "2026-12-05 07:00:00"
+        report.record(self.conn, d1, "reports/2026-12-05.md")
+        d2 = report.collect(self.conn, "2026-12-06")
+        self.assertEqual([v["video_id"] for v in d2.videos], ["v2"])
+
+    def test_render(self):
+        report.apply_factchecks(self.conn, [{"claim_id": 1, "status": "true", "note": "n", "sources": []}])
+        d = report.collect(self.conn, "2026-12-05")
+        md = report.render_markdown(d, "## 한눈에 보기\n\n- 요점")
+        self.assertIn("코스피 5% 하락 \\| 마감", md)
+        self.assertIn("https://youtu.be/v1?t=65", md)
+        self.assertIn("매수·매도 권유가 아니며", md)
+        h = report.render_html(d, "## 한눈에 보기\n\n- **요점** [링크](https://a.b/c)")
+        self.assertIn("<strong>요점</strong>", h)
+        self.assertIn("href=\"https://a.b/c\"", h)
+        self.assertTrue(h.startswith("<!DOCTYPE html>"))
+
+
+if __name__ == "__main__":
+    unittest.main()

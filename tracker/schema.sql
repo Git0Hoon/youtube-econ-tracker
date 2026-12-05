@@ -1,4 +1,4 @@
--- youtube-econ-tracker SQLite 스키마 (v2: predictions.condition_text 추가)
+-- youtube-econ-tracker SQLite 스키마 (v2: predictions.condition_text, v3: reports)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS schema_version (
@@ -133,6 +133,15 @@ CREATE TABLE IF NOT EXISTS gemini_usage (
     requests       INTEGER NOT NULL DEFAULT 0
 );
 
+-- 발행한 리포트 (다음 리포트는 cutoff_at 이후 분석분만 다룸)
+CREATE TABLE IF NOT EXISTS reports (
+    report_date    TEXT PRIMARY KEY,                     -- YYYY-MM-DD (한국 시간)
+    cutoff_at      TEXT NOT NULL,                        -- 포함한 분석의 마지막 analyzed_at
+    video_count    INTEGER NOT NULL,
+    path           TEXT NOT NULL,                        -- reports/YYYY-MM-DD.md
+    generated_at   TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
 -- 채널별 적중률 뷰
 CREATE VIEW IF NOT EXISTS channel_hit_rate AS
 SELECT c.channel_id, c.name,
@@ -149,3 +158,4 @@ GROUP BY c.channel_id;
 
 INSERT OR IGNORE INTO schema_version(version) VALUES (1);
 INSERT OR IGNORE INTO schema_version(version) VALUES (2);
+INSERT OR IGNORE INTO schema_version(version) VALUES (3);
