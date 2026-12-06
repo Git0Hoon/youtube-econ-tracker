@@ -1,0 +1,17 @@
+[
+ {"claim_id": 22, "status": "true", "note": "12/3 원·엔 100엔당 820.53원(2007년 7월 이후 최저) 확인. 1~10월 방일 한국인 약 930만 명(+21.4%)으로 연간 첫 1000만 명 돌파 전망 보도.", "sources": ["https://www.koreatimes.co.kr/economy/20261203/japan-becomes-bargain-for-korean-travelers-as-yen-falls-to-19-year-low-against-won"]},
+ {"claim_id": 92, "status": "true", "note": "부동산R114 기준 2026년 1~10월 서울 1순위 평균 65.1대 1, 전국 5.6대 1(약 11.6배) 확인.", "sources": ["https://www.fnnews.com/news/202611281301314976"]},
+ {"claim_id": 117, "status": "true", "note": "한은이 반도체 호황에 따른 초과 부가가치를 576조 원으로 추정, 기업 57%·정부 31%·가계 7% 귀속으로 분석한 것 확인.", "sources": ["https://www.inews24.com/view/2031375"]},
+ {"claim_id": 175, "status": "mixed", "note": "삼성이 CES 2027(1/6~9)에서 첫 휴머노이드를 공개할 것이라는 보도는 확인. 하이엔드·일반 2종이라는 내용은 확인 못 함.", "sources": ["https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"]},
+ {"claim_id": 179, "status": "mostly_true", "note": "SPG 2025년 영업이익 179억 원(+45%)으로 흑자 확인. 다만 로봇 개발·초기 양산 비용이 실적을 누르고 있다는 증권사 평가도 있음.", "sources": ["https://view.asiae.co.kr/en/article/2026102116354134989"]},
+ {"claim_id": 189, "status": "true", "note": "아마존 MGM이 11/16 로버트 패틴슨을 새 제임스 본드로 공식 발표.", "sources": ["https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film"]},
+ {"claim_id": 190, "status": "mostly_true", "note": "베조스가 캐스팅에 '깊이 관여했다'고 말한 것은 확인. '직접 최종 낙점'은 다소 과장된 표현.", "sources": ["https://kuwaittimes.com/article/53900/lifestyle/bezos-says-he-was-heavily-involved-in-casting-pattinson-as-bond/amp"]},
+ {"claim_id": 198, "status": "unverifiable", "note": "에르메스 주가가 올해 큰 폭 하락한 것은 맞음(5월 기준 1년 -32.6%). 연초 대비 -45%라는 수치는 확인 못 함.", "sources": ["https://www.ideal-investisseur.fr/en/stock-news/hermes-shares-drop-nearly-3-and-continue-their-slide-down-32-over-the-year/19753.html"]},
+ {"claim_id": 200, "status": "unverifiable", "note": "전망이라 판정 불가. 현재 기준금리는 11/26 인상으로 3.25%(올해 세 번째 인상). 과거 최고 3.5%까지 0.25%p 남음.", "sources": ["https://www.hankyung.com/article/2026112616136"]},
+ {"claim_id": 201, "status": "mostly_true", "note": "서울 아파트값은 94주 연속 상승 후 11월 다섯째 주(-0.01%) 하락 전환(영상은 93주). 상승 원인이 규제 탓이라는 부분은 의견.", "sources": ["https://news.mtn.co.kr/article/2026120316103097641"]},
+ {"claim_id": 213, "status": "mostly_true", "note": "트렌드포스는 2027년 HBM 평균판매가 +121%로 전망(HBM은 2배 이상 맞음). 메모리 전체가 2배라는 근거는 없음.", "sources": ["https://www.trendforce.com/presscenter/news/20260929-13255.html"]},
+ {"claim_id": 216, "status": "unverifiable", "note": "트렌드포스는 2027년까지 HBM 공급 제약이 이어진다고 봄. '공급이 수요의 50%'라는 수치는 확인 못 함.", "sources": ["https://www.trendforce.com/presscenter/news/20260929-13255.html"]},
+ {"claim_id": 218, "status": "mixed", "note": "3분기 영업이익 107.4조 원은 사실. 4분기 약 120조 원은 영상 화자 추정이며 증권가 컨센서스로는 확인 못 함.", "sources": ["https://news.mtn.co.kr/news-detail/2026100808173585427"]},
+ {"claim_id": 104, "status": "mostly_true", "note": "트렌드포스는 DRAM 공급이 2027년 내내 빠듯하고 계약가가 2027년 정점 후 2028년 초부터 하락할 수 있다고 봄. 2027년 상승 유지는 맞지만 정점론과 상충하진 않음.", "sources": ["https://hwbusters.com/news/trendforce-sees-dram-contract-prices-peaking-in-2027-and-falling-from-early-2028-or-sooner-if-servers-stall/"]},
+ {"claim_id": 23, "status": "unverifiable", "note": "'유통량 58.1% 손실' 수치는 확인 못 함. 글래스노드의 31.2%는 공개키가 노출된 물량(양자 위험) 비율로 다른 지표.", "sources": ["https://www.blockmedia.co.kr/archives/1169146"]}
+]
