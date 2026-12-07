@@ -1,0 +1,100 @@
+[
+ {
+  "claim_id": 316,
+  "status": "mixed",
+  "note": "S-1 공시상 3분기 연산 비용은 매출의 53%가 아니라 58%(직전 분기 48%)로 오히려 늘었음. 비용 통제가 과제라는 취지는 맞음.",
+  "sources": [
+   "https://thenextweb.com/news/anthropic-compute-costs-58-percent-revenue-broadcom-backstop"
+  ]
+ },
+ {
+  "claim_id": 318,
+  "status": "mostly_true",
+  "note": "앤트로픽이 Claude Mythos로 AMD MI355X 이식을 약 3일 만에 끝냈다고 밝힌 것은 확인. 엔비디아 해자 '약화'는 해석.",
+  "sources": [
+   "https://www.ibtimes.com/anthropic-ai-ported-claude-amd-chips-3809680"
+  ]
+ },
+ {
+  "claim_id": 268,
+  "status": "true",
+  "note": "5대 은행 40대 마이너스통장 연체액이 10월 말 약 400억 원으로 지난해 말 대비 81.6% 늘었다는 보도 확인.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026112209550883922"
+  ]
+ },
+ {
+  "claim_id": 321,
+  "status": "true",
+  "note": "SEC 승인(2026년 4월)을 거쳐 나스닥이 12/6(현지 일요일) 밤 9시부터 평일 23시간 거래를 시작한 것 확인.",
+  "sources": [
+   "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/",
+   "https://clsbluesky.law.columbia.edu/2026/04/29/arnold-porter-discusses-sec-approval-of-nasdaq-proposal-to-expand-trading-hours/"
+  ]
+ },
+ {
+  "claim_id": 323,
+  "status": "mostly_true",
+  "note": "야간 세션은 동부시간 밤 9시~새벽 4시로 한국 시간 오전 11시~오후 6시(서머타임 해제 기준)가 맞음. 종료 시각 '3시 55분'은 공식 안내(4시)와 약간 다름.",
+  "sources": [
+   "https://cryptobriefing.com/nasdaq-overnight-trading-session-2026/"
+  ]
+ },
+ {
+  "claim_id": 324,
+  "status": "mostly_true",
+  "note": "NYSE Arca가 나스닥과 같은 날 23시간 거래를 시작한 것 확인. Cboe EDGX의 동시 추진은 이번에 확인하지 못함.",
+  "sources": [
+   "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+  ]
+ },
+ {
+  "claim_id": 325,
+  "status": "mostly_true",
+  "note": "2024년 8월 5일 블루오션 거래 취소로 국내 19개 증권사 약 6,300억 원 규모 주문이 취소된 사실 확인. 공식 거래소 도입으로 위험이 '해소'된다는 것은 전망.",
+  "sources": [
+   "https://www.asiae.co.kr/en/article/2024080717595330539"
+  ]
+ },
+ {
+  "claim_id": 332,
+  "status": "true",
+  "note": "나스닥이 2026년 9월 크라켄 모회사 Payward에 1억 달러 투자와 토큰화 주식 협력을 발표한 것 확인.",
+  "sources": [
+   "https://www.theblock.co/news/deals/2026-09-10-nasdaq-to-invest-100-million-in-payward-as-firms-expand-partnership-414120"
+  ]
+ },
+ {
+  "claim_id": 333,
+  "status": "true",
+  "note": "유안타증권이 11/23 내년 코스피 예상 밴드를 6,000~10,000에서 4,000~7,300으로 낮춘 것 확인.",
+  "sources": [
+   "https://news.tf.co.kr/read/ogmeta/2396377.htm"
+  ]
+ },
+ {
+  "claim_id": 346,
+  "status": "mixed",
+  "note": "한은이 반도체 초과 부가가치 576조 원의 귀속을 분석한 보고서(11월 말)는 맞음. 보도된 배분은 기업 57%·정부 31%·가계 7%, 기업 몫의 81%가 현금·예금 보유로, '민간소비 1%·금융자산 77%' 수치는 확인하지 못함.",
+  "sources": [
+   "https://www.inews24.com/view/2031375"
+  ]
+ },
+ {
+  "claim_id": 342,
+  "status": "mostly_true",
+  "note": "2025년 말 M2(평잔, 수익증권 제외 신기준)는 약 4,081조 원으로 4천조 원 안팎이 맞고 20년간 4배 이상 증가도 대체로 맞음. 3,994조 원은 기준 차이로 보임.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026021309594793166"
+  ]
+ },
+ {
+  "claim_id": 352,
+  "status": "false",
+  "note": "12월 FOMC(12/8~9)에서 시장이 예상하는 것은 0.25%p '인하'가 아니라 '인상'(CME FedWatch 약 95%, 3.75~4.00%→4.00~4.25%). 폭이 0.25%p로 수렴한다는 점만 맞음.",
+  "sources": [
+   "https://vanderbiltreport.com/stock-market-outlook-fed-hike-nvidia-23-hour-trading-december-7-2026/",
+   "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+  ]
+ }
+]
