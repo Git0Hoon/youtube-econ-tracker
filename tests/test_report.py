@@ -56,10 +56,21 @@ class ReportTest(unittest.TestCase):
         self.assertIn("https://youtu.be/v1", md)        # 출처 영상 목록
         self.assertIn("매수·매도 권유가 아니며", md)
         h = report.render_html(d, "## 한눈에 보기\n\n- **요점** [링크](https://a.b/c)\n\n| 섹터 | 분위기 |\n|---|---|\n| 반도체 | 긍정 |")
-        self.assertIn("<td data-l='분위기'>긍정</td>", h)
+        self.assertIn("<h3>반도체</h3><span class='grade a'>긍정</span>", h)  # 표 → 섹터 카드
+        self.assertIn("<a href='#fc'>팩트체크</a>", h)
         self.assertIn("<strong>요점</strong>", h)
         self.assertIn("href=\"https://a.b/c\"", h)
         self.assertTrue(h.startswith("<!DOCTYPE html>"))
+        h2 = report.render_html(d, "## 한 줄 결론\n\n코스피는 관망. 반도체가 중심입니다.\n\n"
+                                   "## 방향을 가를 일정\n\n- **12/10** FOMC 결과\n\n"
+                                   "## 내 보유 종목\n\n### SMH\n\n- 채널 긍정 2편")
+        self.assertIn("<h1>코스피는 관망.</h1><p class='lead'>반도체가 중심입니다.</p>", h2)
+        self.assertIn("<table class='cal'><tbody><tr><td>12/10</td><td>FOMC 결과</td>", h2)
+        self.assertIn("<div class='hd'><h3>SMH</h3></div>", h2)
+        self.assertNotIn(">한 줄 결론<", h2)
+        h3 = report.render_html(d, "## 한 줄 결론\n\n관망.\n\n## 지수 전망\n\n- 중립", "## 내 보유 종목\n\n### VOO\n\n- 언급 없음")
+        self.assertLess(h3.index("내 보유 종목"), h3.index("지수 전망"))   # 결론 다음 맨 앞
+        self.assertNotIn("VOO", report.render_markdown(d, "## 지수 전망"))
 
 
 if __name__ == "__main__":
