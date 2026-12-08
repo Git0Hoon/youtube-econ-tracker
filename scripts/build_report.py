@@ -20,7 +20,7 @@ ap.add_argument("--since", help="이 시각(UTC, 'YYYY-MM-DD HH:MM:SS') 이후 �
 ap.add_argument("--no-record", action="store_true")
 ap.add_argument("--db", default=str(db.DEFAULT_DB))
 ap.add_argument("--private", help="저장소에 남기지 않을 절(예: 내 보유 종목) Markdown 파일. 발행용 HTML에만 넣는다")
-ap.add_argument("--private-out", default="/tmp/report-private.html", help="--private를 넣은 발행용 HTML 경로(저장소 밖)")
+ap.add_argument("--private-out", default=str(Path.home() / "report-private.html"), help="--private를 넣은 발행용 HTML 경로(저장소 밖)")
 args = ap.parse_args()
 
 conn = db.connect(args.db)

@@ -48,11 +48,11 @@
 - 금액·손익은 페이지에도 쓰지 않는다. 매수·매도 권유는 사용자 답이 오기 전까지 넣지 않고 판단 재료만.
 
 ## 5. 리포트 생성
-`python scripts/build_report.py --date <한국 날짜> --private /tmp/private-<날짜>.md` → `reports/<날짜>.md`, `.html`(보유 종목 없음, 커밋용), `/tmp/report-private.html`(보유 종목 포함, 발행용), `reports` 테이블 기록.
+`python scripts/build_report.py --date <한국 날짜> --private /tmp/private-<날짜>.md` → `reports/<날짜>.md`, `.html`(보유 종목 없음, 커밋용), `~/report-private.html`(보유 종목 포함, 발행용, 저장소 밖. 발행 도구는 /tmp 파일을 못 올림), `reports` 테이블 기록.
 새로 분석된 영상이 없으면 리포트를 만들지 않고 그렇게 보고한다.
 
 ## 6. 발행
-- 웹 페이지 갱신: artifact slug `dad8ea0c-60cd-4f71-a0c9-d39b7219b15c`에 `/tmp/report-private.html`(4-1을 못 했으면 `reports/<날짜>.html`)을 `index.html`로 새 버전 발행(라벨은 날짜). 링크는 그대로 https://claude.ai/artifact/U2QQkoX1f8UBsnp5RBacPm
+- 웹 페이지 갱신: artifact slug `dad8ea0c-60cd-4f71-a0c9-d39b7219b15c`에 `~/report-private.html`(4-1을 못 했으면 `reports/<날짜>.html`)을 `index.html`로 새 버전 발행(라벨은 날짜). 링크는 그대로 https://claude.ai/artifact/U2QQkoX1f8UBsnp5RBacPm
   발행 도구가 없으면 그렇게 보고하고, 저장소의 html 경로를 대신 알린다.
 - 커밋해서 `claude/daily-reports`에 푸시. 열린 PR(→ main)이 없으면 새로 연다.
 - 머지는 Claude가 한다(사용자 결정, 2026-12-08): `python -m pytest -q`가 통과하고 PR이 충돌 없이 머지 가능하면(`mergeable_state`가 `clean`) `gh api -X PUT repos/git0hoon/youtube-econ-tracker/pulls/<번호>/merge -f merge_method=merge`로 머지한다. 스쿼시하지 않는다(상태 브랜치 이력 유지). `claude/daily-reports` 브랜치는 지우지 않는다.
