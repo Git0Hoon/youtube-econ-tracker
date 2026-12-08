@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>경제 유튜브 일일 리포트 2026-12-09</title><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap'><style>
+/* VOICE 증권사 리서치센터의 아침 하우스뷰: 결론과 숫자가 먼저 (사용자가 고른 12/6 페이지 구성)
+   IDEA 하늘색 띠에 오늘의 결론, 옆 카드에 오늘의 숫자, 아래로 섹션별 카드
+   PICTURE 섹터·종목·판정을 한 장씩 카드로
+   COLOUR 하늘색 띠, 잉크 남색, 핵심 숫자는 주황 / 밤은 짙은 남색
+   TYPE Outfit 숫자·제목 + Noto Sans KR 본문 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--sky:light-dark(#4fb3e8,#16466b);
+--soft:light-dark(#eef6fc,#12233a);--line:light-dark(#d7e3ee,#24384f);--mute:light-dark(#4d6079,#9fb2c8);--or:#ff7a1a;
+--neg:light-dark(#c2410c,#ff9d5c);--pos:light-dark(#0b6bb0,#7cc8f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:light-dark(#10223a,#f2f7fc)}
+.eyebrow{font:600 14px "Outfit","Noto Sans KR",sans-serif;letter-spacing:.02em;margin:0 0 10px;opacity:.85}
+h1{font:700 clamp(28px,4.2vw,46px)/1.12 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h2{font:700 clamp(22px,2.6vw,30px)/1.2 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h3{font-size:19px;margin:0}h4{font-size:16px;margin:14px 0 4px}
+.lead{max-width:70ch;font-size:17px;margin:0 0 18px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+.alloc{background:light-dark(#ffffff,#0f2236);color:var(--ink);border-radius:14px;padding:20px}
+.alloc table{width:100%;border-collapse:collapse;font-size:15px}
+.alloc td,.alloc th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
+.alloc td:first-child,.alloc th:first-child{text-align:left}.alloc th{font-weight:500;color:var(--mute)}
+.big{font:700 clamp(30px,4vw,44px)/1 "Outfit",sans-serif;color:var(--or)}
+.mid{font:700 26px/1 "Outfit",sans-serif}
+.kpis{display:flex;flex-wrap:wrap;gap:18px 30px;margin:10px 0 14px}.kpis small{display:block;font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}.top .note{color:inherit;opacity:.85}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;min-height:40px;display:inline-flex;align-items:center}
+a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+html{scroll-padding-top:72px}
+.sec{border-top:1px solid var(--line)}
+.prose{max-width:78ch}.prose p{margin:8px 0}.prose ul,.card ul{margin:6px 0;padding-left:1.2em}li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
+.hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+.grade{font:600 13px "Outfit","Noto Sans KR",sans-serif;padding:3px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}
+.grade.a{background:var(--or);color:#10223a}.grade.n{background:var(--neg);color:#fff}
+.card p{margin:8px 0}.k{display:inline-block;font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mute)}td{overflow-wrap:anywhere}
+.cal{max-width:860px}.cal td{padding:10px 8px}
+.cal td:first-child{white-space:nowrap;font-weight:700;font-family:"Outfit","Noto Sans KR",sans-serif;width:8em}
+a{color:var(--pos)}
+.alert{background:var(--or);color:#10223a;font-weight:700;border-radius:12px;padding:12px 16px;margin:12px 0;max-width:860px}
+.alert a{color:#10223a}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:10px 0;max-width:860px}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}.cal td:first-child{width:auto;white-space:normal}}
+</style></head><body>
+<header class='band top'><div class='wrap grid2'><div>
+<p class='eyebrow'>경제 유튜브 일일 리포트 · 2026-12-09</p>
+<h1>메모리 정점론이 나왔지만 채널들은 반도체를 더 오래 볼 수 있다는 쪽입니다.</h1><p class='lead'>번스타인이 삼성전자·SK하이닉스 목표가를 크게 낮췄는데도(확인) <strong>반도체 대형주를 긍정적으로 본 영상이 4편, 신중론은 1편</strong>이었고, 근거로는 <strong>11월 반도체 수출 629.8억 달러 역대 최대(확인)</strong>와 낮은 PER이 나왔습니다. 새로 떠오른 축은 <strong>미국 송전망 인허가 개혁(BAAJA, 확인) 수혜 전력기기</strong>, 조심하자는 쪽은 <strong>양자 보안 공포로 반토막 난 비트코인</strong>과 <strong>AI 차입 투자(오픈AI·사모신용)</strong>였습니다. 이번 주 변수는 <strong>한국 시간 목요일 새벽 FOMC와 같은 날 브로드컴 실적·선물옵션 만기</strong>입니다.</p><p class='note'>유튜브 경제 채널들의 의견을 모아 검증한 판단 재료입니다. 종목은 영상에서 언급된 것을 정리했을 뿐 매수·매도 권유가 아니며, 투자 결정과 책임은 본인에게 있습니다.</p></div>
+<div class='alloc'><h3>오늘의 숫자</h3><div class='kpis'><div><span class='big'>15</span><small>분석한 영상(편)</small></div><div><span class='mid'>26</span><small>팩트체크한 주장</small></div><div><span class='mid'>1</span><small>사실 아님·일부 사실</small></div></div><table><thead><tr><th>채널</th><th>편</th></tr></thead><tbody><tr><td>SBS Biz 뉴스</td><td>3</td></tr><tr><td>SBS 뉴스</td><td>3</td></tr><tr><td>김작가 TV</td><td>2</td></tr><tr><td>신사임당</td><td>2</td></tr><tr><td>와이스트릿</td><td>2</td></tr><tr><td>한국증권TV</td><td>2</td></tr><tr><td>슈카월드</td><td>1</td></tr></tbody></table><p class='note'>주요 주장 26개 확인: 사실 13, 대체로 사실 10, 일부 사실 1, 확인 불가 2, 미확인 59개는 다음으로</p></div></div></header>
+<nav class='scroll' aria-label='섹션'><a href='#s0'>지수 전망 (새 영상 종합)</a><a href='#s1'>미국 증시</a><a href='#s2'>가상자산</a><a href='#s3'>기관 시각</a><a href='#s4'>섹터별 정리</a><a href='#s5'>섹터별로 채널들이 꼽은 종목</a><a href='#s6'>방향을 가를 일정</a><a href='#s7'>공통 리스크</a><a href='#fc'>팩트체크</a><a href='#ref'>참고</a></nav><main>
+<section class='band sec' id='s0'><div class='wrap'><h2>지수 전망 (새 영상 종합)</h2><div class='prose'><ul>
+<li><strong>현재:</strong> 12/8 코스피 5,328.41(+2.00%), 코스닥 729.53(+3.15%). -2.1%로 출발했다가 기관(약 3,083억 원)과 자사주 매입이 몰린 기타법인(약 9,041억 원)이 받쳐 반등했고, 외국인은 3거래일째 약 1조 원 순매도. 삼성전자 187,000원(+0.81%), SK하이닉스 1,270,000원(+2.92%), 원·달러 1,320.2원(채널 밖 정보, <a href="https://businesskorea.co.kr/news/articleView.html?idxno=283212" target="_blank" rel="noopener">비즈니스코리아</a>).</li>
+<li><strong>단기: 긍정 2, 중립·관망 3.</strong> 긍정(한국증권TV 김대준): 피크아웃 우려는 과도, 반도체 사이클 정점은 2028년께라 내년 6~8월까지 상승 여력. 긍정(김작가 TV 이창훈): 코스피 PBR 0.8배, PER 6~7배로 금융위기 수준 저평가. 관망(신사임당 이지환): FOMC와 목요일 동시만기까지는 관망, 금리 인상은 선반영돼 연말로 갈수록 반등 가능성. 관망(SBS Biz 2편): 지수가 이동평균선·매물대 저항에 막혀 있고, 반도체는 3개월간 이익 정점 여부를 확인하며 긴 호흡으로 보자는 입장.</li>
+<li><strong>녹화 시점:</strong> 신사임당·한국증권TV는 12/8 장중 급락 전후 녹화라 "외국인 1조 5천억 원 순매도" 같은 수치는 장중 기준입니다(최종 약 1조 원).</li>
+<li><strong>방향을 가를 변수:</strong> FOMC 결과(한국 시간 12/10 새벽 4시, 0.25%p 인상 약 95% 반영), 같은 날 국내 선물·옵션 동시만기, 브로드컴 실적, 엔비디아 하원 청문회.</li>
+</ul></div></div></section>
+<section class='band sec' id='s1'><div class='wrap'><h2>미국 증시</h2><div class='prose'><ul>
+<li><strong>마감(12/8 현지):</strong> 다우 +0.63%, S&amp;P 500 +0.48%, 나스닥 +0.84%로 3일 연속 하락을 멈췄습니다. 소프트웨어주가 반등을 이끌었고, 엔비디아는 131.36달러로 소폭 상승, 테슬라는 합병 결렬 여파로 -2% 추가 하락(채널 밖 정보, <a href="https://www.tipranks.com/news/u-s-stocks-close-higher-and-snap-losing-streak" target="_blank" rel="noopener">TipRanks</a>, <a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html" target="_blank" rel="noopener">Yahoo Finance</a>). 미 10년물 금리는 5% 근처.</li>
+<li><strong>메모리 정점론:</strong> 번스타인(12/7)이 낸드는 6개월, D램은 12개월 안에 가격 정점을 예상하며 마이크론을 시장수익률로 낮추고 목표가를 1,300→760달러로 내렸습니다. 삼성전자(44만→23만 원)·SK하이닉스(270만→160만 원)도 목표가는 낮췄지만 아웃퍼폼은 유지(확인, <a href="https://en.sedaily.com/world/2026/12/08/bernstein-halves-samsung-price-target-on-memory-peak-call" target="_blank" rel="noopener">서울경제</a>).</li>
+<li><strong>채널 의견:</strong> SBS Biz는 엔비디아 불확실성(보고서 지연, 12/10 청문회)이 크고 브로드컴 실적이 AI 반도체 심리의 분기점이라고 봤습니다. 와이스트릿 손진석 기자는 TPU·해저 케이블·데이터를 수직계열화한 알파벳을 AI 다음 단계의 주도 기업으로 꼽았고, 김작가 TV 이창훈은 오라클·블루아울 등 AI 차입 투자 쪽을 경계했습니다.</li>
+<li><strong>서학개미:</strong> 테슬라·스페이스X 합병은 기업가치 이견으로 무산(확인). SBS Biz는 우주 데이터센터 협력 과정에서 재추진 가능성을 언급했습니다.</li>
+</ul></div><div class='cards'><div class='card'><div class='hd'><h3>미국 보안주</h3></div><p>영상에서는 보안주 직접 언급이 없었지만, 비트코인 급락의 배경으로 <strong>NSA의 양자내성암호 전환 권고(12/2)와 아마존·애플·구글·MS·오픈AI·앤트로픽·클라우드플레어·오라클 8개사 공동성명</strong>이 슈카월드·와이스트릿에서 다뤄졌습니다(확인). 김작가 TV 이창훈은 AI 투자의 무게중심이 보안·소프트웨어·피지컬 AI로 옮겨 갈 것이라고 봤습니다. 채널 밖 정보: 유진투자증권은 "양자에서 보안, 전력망까지 인프라 테마"를 주목 테마로 꼽았습니다(<a href="https://m.stock.naver.com/research/invest/41098" target="_blank" rel="noopener">유진</a>).</p></div><div class='card'><div class='hd'><h3>ETF</h3></div><p>영상에서 ETF 직접 언급은 없었습니다. 채널 밖 정보: 하나증권은 목요일(FOMC·CPI·엔비디아 공시·브로드컴 실적)이 반등 기대의 유효성을 가늠할 날이라며 SOXX·SMH를 위성 비중으로 다뤘고, 북미 주식형 ETF 순유입은 4주 연속 줄었다고 정리했습니다(<a href="https://m.stock.naver.com/research/invest/41090" target="_blank" rel="noopener">하나증권</a>).</p></div></div></div></section>
+<section class='band sec' id='s2'><div class='wrap'><h2>가상자산</h2><div class='prose'><ul>
+<li><strong>채널 전망: 부정·경계 2편, 전망 수치 없음.</strong> 슈카월드는 한 달 새 약 50% 급락의 배경으로 "AI가 암호를 뚫었다"는 루머, 앤트로픽의 격자 암호 취약점 연구(확인), NSA 권고(확인)를 들고, 공개키가 노출된 구형 지갑(사토시 약 110만 개 포함)이 털릴 수 있다는 시나리오가 매도를 불렀다고 설명했습니다. 세일러는 "AI 기업 마케팅"이라고 반박(확인)했지만 스트래티지의 평가손실은 약 268억 달러(확인)입니다. 와이스트릿은 고점 12.6만 달러 대비 -68%(확인)를 짚으며, 은행 해킹은 전자금융거래법으로 배상되지만 블록체인은 책임 주체가 없다는 차이를 강조했습니다. 김작가 TV 이창훈도 비트코인은 부정적으로 언급.</li>
+<li><strong>가격·ETF 흐름(채널 밖 정보):</strong> 비트코인은 12/5 약 4만 1천 달러로 3년 만의 최저를 찍은 뒤 12/8 4만 6천~4만 7천 달러대. 키움·한화투자증권은 보안 우려가 방아쇠였지만 11월 현물 ETF 월간 최대 순유출과 레버리지 청산으로 수급이 먼저 약해져 있었고, 지속 반등에는 현물 자금 재유입이 필요하다고 봤습니다(<a href="https://m.stock.naver.com/research/invest/41094" target="_blank" rel="noopener">키움</a>, <a href="https://m.stock.naver.com/research/industry/47454" target="_blank" rel="noopener">한화</a>).</li>
+<li>코인 추천은 하지 않습니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s3'><div class='wrap'><h2>기관 시각</h2><div class='prose'><ul>
+<li><strong>증권사 리포트(네이버 증권 리서치, 12/8 추가분):</strong> 키움증권은 블룸버그 인텔리전스의 네오클라우드 설비투자 전망 약 40% 하향이 수요보다 조달 비용·인허가 같은 공급 제약 때문이라 FOMC와 새 의회로 완화될 여지가 있다고 봤습니다(<a href="https://m.stock.naver.com/research/invest/41093" target="_blank" rel="noopener">키움</a>). IBK투자증권은 빅테크 4사 설비투자 전망은 오히려 상향됐지만 현금흐름 적자 기업(아마존·알파벳·메타)의 밸류에이션 부담을 경고했습니다(<a href="https://m.stock.naver.com/research/industry/47443" target="_blank" rel="noopener">IBK</a>). 유진투자증권은 올해 코스피 +18.8% 중 삼성전자·SK하이닉스를 빼면 -8%라며 쏠림을 짚었습니다(<a href="https://m.stock.naver.com/research/invest/41099" target="_blank" rel="noopener">유진</a>).</li>
+<li><strong>환율·수출:</strong> iM증권은 '칩 달러' 유입으로 원화 강세가 이어지고 2027년 반도체 수출이 7천억 달러 수준(+37%)까지 늘 것으로 봤습니다(<a href="https://m.stock.naver.com/research/economy/14116" target="_blank" rel="noopener">iM</a>).</li>
+<li><strong>한국은행:</strong> 10월 경상수지 503.6억 달러 흑자(12/8 발표, <a href="https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067545&amp;amp;menuNo=201264&amp;amp;programType=newsData&amp;amp;relate=Y&amp;amp;depth=201264" target="_blank" rel="noopener">한국은행</a>). KDI는 새 자료 없음.</li>
+<li><strong>채널과 비교:</strong> 반도체 수출 호조를 근거로 한 채널 긍정론은 iM·메리츠 쪽과 같은 방향이고, 번스타인의 메모리 정점론과 유진의 '쏠림' 지적은 SBS Biz의 신중론과 맞닿아 있습니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s4'><div class='wrap'><h2>섹터별 정리</h2><div class='prose'><div class='cards'><div class='card'><div class='hd'><h3>반도체 대형</h3><span class='grade a'>긍정 우세 (긍정 4, 신중 1)</span></div><p><span class='k'>근거</span> 11월 반도체 수출 629.8억 달러 역대 최대(확인), 낮은 PER, 주주환원 확대 기대</p><p><span class='k'>위험</span> 번스타인 메모리 정점론(확인), 외국인 3일 연속 매도, "낸드만 약하다"는 일부 사실</p></div><div class='card'><div class='hd'><h3>전력기기·송전망</h3><span class='grade a'>긍정이나 추세 확인 필요 (2편)</span></div><p><span class='k'>근거</span> 미국 BAAJA 서명(12/3, 확인)으로 환경평가 최대 2년·주 간 송전망 가속, 765kV 변압기</p><p><span class='k'>위험</span> 차트 역배열, 추격 매수 경계(SBS Biz)</p></div><div class='card'><div class='hd'><h3>2차전지</h3><span class='grade a'>긍정 (1편)</span></div><p><span class='k'>근거</span> 바닥권, 전고체 마진 30% 이상 기대</p><p><span class='k'>위험</span> EV·ESS 저마진, 유상증자·CB 부담</p></div><div class='card'><div class='hd'><h3>가상자산</h3><span class='grade n'>부정 (3편)</span></div><p><span class='k'>근거</span> 양자 보안 공포, 공개키 노출 지갑 약 690만 BTC(대체로 확인)</p><p><span class='k'>위험</span> 세일러 등 반론, 단기 반등 가능</p></div><div class='card'><div class='hd'><h3>AI 차입 투자</h3><span class='grade n'>부정 (1편)</span></div><p><span class='k'>근거</span> 오픈AI 자금 조달 난항(일부 확인), 블루아울·코어위브 급락</p><p><span class='k'>위험</span> 한 편 의견</p></div><div class='card'><div class='hd'><h3>부동산</h3><span class='grade '>엇갈림 (2편)</span></div><p><span class='k'>근거</span> 서울 생애 최초 매수 48.2% 역대 최고(확인, 30대 54.6%), 지방 토지 경매 낙찰가율 30%대</p><p><span class='k'>위험</span> 토지는 유동성 낮음, 실수요 외엔 버티기 권유</p></div></div></div></div></section>
+<section class='band sec' id='s5'><div class='wrap'><h2>섹터별로 채널들이 꼽은 종목</h2><div class='prose'><p>제 추천이 아니라 영상에서 긍정적으로 언급된 종목을 모은 것입니다.</p>
+<ul>
+<li><strong>반도체 대형:</strong> SK하이닉스(긍정 3편: 한국증권TV 김대준, 신사임당 이지환, 김작가 TV 이창훈), 삼성전자(긍정 2편: 김대준, 이창훈 / 이지환은 중립)</li>
+<li><strong>전력기기·연료전지:</strong> HD현대일렉트릭, 효성중공업, 두산퓨얼셀(SBS Biz 1편, "추세 반전 확인 후")</li>
+<li><strong>2차전지:</strong> 삼성SDI, 이수스페셜티케미컬, 포스코퓨처엠(한국증권TV 1편)</li>
+<li><strong>AI 소프트웨어·보안:</strong> 삼성SDS, 팔란티어(김작가 TV 1편), 알파벳(와이스트릿 1편)</li>
+<li><strong>조심하라고 한 종목:</strong> 비트코인(3편), 오라클·블루아울 캐피탈(AI 차입 투자, 김작가 TV), 엔비디아는 중립 2편</li>
+</ul></div></div></section>
+<section class='band sec' id='s6'><div class='wrap'><h2>방향을 가를 일정</h2><table class='cal'><tbody><tr><td>12/9(현지)</td><td>엔비디아 분기보고서 제출 기한. 재무제표 수정·수출규제 관련 비용 여부.</td></tr><tr><td>12/10 새벽 4시</td><td>FOMC 결과(한국 시간). 0.25%p 인상이 거의 확실시돼 점도표의 내년 추가 인상 신호가 관건.</td></tr><tr><td>12/10</td><td>국내 선물·옵션 동시만기, 브로드컴 실적(한국 시간 아침), 엔비디아 하원 비공개 청문회, 미국 11월 소비자물가.</td></tr><tr><td>12/11</td><td>미국 임시예산 만료. 합의 불발 시 셧다운 위험.</td></tr><tr><td>12/18 아침</td><td>마이크론 실적(한국 시간). 번스타인 하향 직후라 메모리 정점론을 가늠할 첫 숫자.</td></tr></tbody></table></div></section>
+<section class='band sec' id='s7'><div class='wrap'><h2>공통 리스크</h2><div class='prose'><ul>
+<li><strong>메모리 가격 정점:</strong> 번스타인의 6~12개월 정점 전망이 맞으면 오늘 긍정론의 근거(수출·이익)가 한꺼번에 흔들립니다. 마이크론 실적이 첫 확인점.</li>
+<li><strong>외국인 수급:</strong> 12/8 반등은 기관과 자사주 매입이 받친 것이라 외국인 매도가 이어지면 지속성이 약할 수 있습니다.</li>
+<li><strong>금리:</strong> FOMC 인상과 매파적 점도표는 전력기기·성장주와 배당주 모두에 부담.</li>
+<li><strong>이 자료의 한계:</strong> 영상 대부분이 12/8 장중 급락 전후 녹화이고, 의견마다 한두 편 기준입니다. 채널 전망 적중률은 아직 쌓이는 중입니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='fc'><div class='wrap'><h2>팩트체크에서 걸린 주장</h2><p class='note'>주요 주장 26개 확인: 사실 13, 대체로 사실 10, 일부 사실 1, 확인 불가 2, 미확인 59개는 다음으로</p><div class='cards'><div class='card'><div class='hd'><h3>한국증권TV</h3><span class='grade '>일부 사실</span></div><p><strong>최근 반도체 가격 하락 우려는 모바일용 낸드플래시에 국한되며 D램과 HBM은 견조하다.</strong></p><p class='note'>낸드 하락이 더 가파른 것은 맞음(12/2 트렌드포스: 낸드 웨이퍼 -8.2%). 다만 같은 주 범용 D램 현물가도 -2.7%로 내려, 하락이 낸드에 &#x27;국한&#x27;된다고 보긴 어려움. · <a href='https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/' target='_blank' rel='noopener'>출처</a></p></div></div></div></section>
+<section class='band sec' id='ref'><div class='wrap'><h2>참고</h2>
+<details><summary>분석한 영상 15편</summary><ul><li>SBS Biz 뉴스 · <a href='https://youtu.be/CILXX1vrxJY' target='_blank' rel='noopener'>[투자 노하우] 힘 못 내는 코스피…상승 부추길 모멘텀도 없을까</a></li><li>SBS Biz 뉴스 · <a href='https://youtu.be/uBU5EDGEpY0' target='_blank' rel='noopener'>美 전력망 규제 확 풀었다 가장 먼저 수혜 볼 국내 기업은 ‘이곳’ #BAAJA법안 #미국 #전력망 #데이터센터 #전력기기 #HD현대일렉트릭 #효성중공업 #AI인프라 #투자전략</a></li><li>SBS Biz 뉴스 · <a href='https://youtu.be/-nCKRH9b8xs' target='_blank' rel='noopener'>[집중진단] &quot;코스피 1만2500 간다더니…이젠 7200?&quot; JP모건, 내년 목표치 확 낮춘 이유는?</a></li><li>SBS 뉴스 · <a href='https://youtu.be/_rxfJtTBwO4' target='_blank' rel='noopener'>고액·상습 체납자 258명..체납액 1조 5천억 원 넘어 / 경제365 / SBS 10시뉴스</a></li><li>SBS 뉴스 · <a href='https://youtu.be/iLI_ZL46Q0A' target='_blank' rel='noopener'>서울 생애최초 매수 48.2%..2010년 이후 최고 / 경제365 / SBS 10시뉴스</a></li><li>SBS 뉴스 · <a href='https://youtu.be/GR7rSVNZ22o' target='_blank' rel='noopener'>[단독] 50대 여교사에 달려든 중2생..&quot;투우 경기인 줄&quot; / SBS / #D리포트</a></li><li>김작가 TV · <a href='https://youtu.be/lZiLxRhbXsc' target='_blank' rel='noopener'>이 주식&#x27; 왜 안 사는지 모르겠다, 결국 압도적인 황제주가 된다 (이창훈 단장)</a></li><li>김작가 TV · <a href='https://youtu.be/btD_JtRY2Bw' target='_blank' rel='noopener'>삼성전자 지금 안 팔고 버티면, 결국 장기적으로 ‘이렇게’ 됩니다 (이창훈 단장)</a></li><li>슈카월드 · <a href='https://youtu.be/gu9ISODbmKc' target='_blank' rel='noopener'>반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가</a></li><li>신사임당 · <a href='https://youtu.be/NFjfn4xRCP4' target='_blank' rel='noopener'>한국시장 하루 아침에 뒤집혔다. 내일 아침이 더 무서울 겁니다 (이지환 대표 / 1부)</a></li><li>신사임당 · <a href='https://youtu.be/HivUmyDW79c' target='_blank' rel='noopener'>농사꾼이 모두 사라진다. 앞으로 진짜 무서운 일 터집니다 (대박땅꾼 전은규 소장 / 1부)</a></li><li>와이스트릿 · <a href='https://youtu.be/PLzwI0NlO3s' target='_blank' rel='noopener'>2027 대응 못 하면 내 자식까지 바보가 됩니다 / 손진석 기자 (2부)</a></li><li>와이스트릿 · <a href='https://youtu.be/O-Pa_sbDyDs' target='_blank' rel='noopener'>반토막 난 비트코인, 은행 예금도 털린다! 당장 알아둬야 합니다 / [야식잡썰 EP.297] / 이대호 기자</a></li><li>한국증권TV · <a href='https://youtu.be/JFMEwGxeAG4' target='_blank' rel='noopener'>&quot;폭락 공포에 던진 개미들 통곡&quot; 삼전닉스 분위기 심상치 않습니다, 앞으로 결국 &#x27;이렇게&#x27; 될 겁니다ㅣKR리서치 김대준 대표ㅣ예민수의 경제TALK</a></li><li>한국증권TV · <a href='https://youtu.be/F4KmbaoakBI' target='_blank' rel='noopener'>&quot;소외됐던 2차전지 대반전 시작된다&quot; 삼성SDI와 &#x27;이 주식&#x27;만 보세요, 정말 무서울 겁니다ㅣKR리서치 김대준 대표ㅣ예민수의 경제TALK</a></li></ul></details>
+</div></section></main></body></html>
