@@ -302,6 +302,13 @@ def md_to_html(md: str, cards: bool = False) -> str:
             rows.append([c.strip() for c in st.strip("|").split("|")])
             continue
         flush_table()
+        if st.startswith("!! "):  # 강조 배너: 대응 변경·실행일 알림
+            flush()
+            if in_list:
+                out.append("</ul>")
+                in_list = False
+            out.append(f"<div class='alert'>{_inline(st[3:])}</div>")
+            continue
         if st.startswith("- "):
             flush()
             if not in_list:
@@ -374,6 +381,8 @@ th{font-weight:500;color:var(--mute)}td{overflow-wrap:anywhere}
 .cal{max-width:860px}.cal td{padding:10px 8px}
 .cal td:first-child{white-space:nowrap;font-weight:700;font-family:"Outfit","Noto Sans KR",sans-serif;width:8em}
 a{color:var(--pos)}
+.alert{background:var(--or);color:#10223a;font-weight:700;border-radius:12px;padding:12px 16px;margin:12px 0;max-width:860px}
+.alert a{color:#10223a}
 details{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:10px 0;max-width:860px}
 summary{cursor:pointer;font-weight:700}
 @media(max-width:600px){.grid2{grid-template-columns:1fr}.cal td:first-child{width:auto;white-space:normal}}

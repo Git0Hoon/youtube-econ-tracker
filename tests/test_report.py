@@ -71,6 +71,8 @@ class ReportTest(unittest.TestCase):
         h3 = report.render_html(d, "## 한 줄 결론\n\n관망.\n\n## 지수 전망\n\n- 중립", "## 내 보유 종목\n\n### VOO\n\n- 언급 없음")
         self.assertLess(h3.index("내 보유 종목"), h3.index("지수 전망"))   # 결론 다음 맨 앞
         self.assertNotIn("VOO", report.render_markdown(d, "## 지수 전망"))
+        self.assertIn("<div class='alert'><strong>실행일</strong> 1차</div>",
+                      report.render_html(d, "", "## 우리 대응\n\n!! **실행일** 1차"))
 
 
 if __name__ == "__main__":
