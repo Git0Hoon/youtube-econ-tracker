@@ -1,0 +1,211 @@
+[
+ {
+  "claim_id": 377,
+  "status": "mostly_true",
+  "note": "11/27 공시로 하루 매수 주문량을 약 35만 주에서 70만 주로 2배 늘린 것은 확인. 완료 기한을 12/18로 당겼다는 부분은 확인 못 함.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261127001375"
+  ]
+ },
+ {
+  "claim_id": 379,
+  "status": "true",
+  "note": "앤트로픽(Claude)이 격자 기반 양자내성암호의 이론적 취약점 가능성을 다룬 연구를 12/1 전후 공개한 것 확인. 실제 공격 가능성은 이론 단계.",
+  "sources": [
+   "https://www.opb.org/article/2026/12/01/anthropic-finds-a-way-to-crack-lattice-based-encryption-in-theory/"
+  ]
+ },
+ {
+  "claim_id": 380,
+  "status": "true",
+  "note": "NSA가 12/2~3 양자내성암호 전환 가속을 권고했고 아마존·앤트로픽·애플·클라우드플레어·구글·MS·오픈AI·오라클 8개사가 공동성명으로 지지한 것 확인.",
+  "sources": [
+   "https://fonearena.com/blog/497942/nsa-post-quantum-cryptography-transition.html"
+  ]
+ },
+ {
+  "claim_id": 382,
+  "status": "mostly_true",
+  "note": "공개키가 노출된 비트코인이 약 690만 개(구글 연구 기반 추정)라는 보도는 확인. 영상의 720만 개는 추정치 차이. 이것이 매도 원인이라는 건 해석.",
+  "sources": [
+   "https://www.coindesk.com/tech/2026/04/25/clock-is-ticking-for-bitcoin-to-prevent-quantum-threat-as-it-could-drain-6-9-million-btc-including-satoshi-s"
+  ]
+ },
+ {
+  "claim_id": 384,
+  "status": "true",
+  "note": "세일러가 양자 공포를 AI 기업(앤트로픽·클라우드플레어)의 마케팅이라고 말한 보도 확인.",
+  "sources": [
+   "https://crypto.news/michael-saylor-bitcoin-quantum-fears-marketing/"
+  ]
+ },
+ {
+  "claim_id": 385,
+  "status": "true",
+  "note": "12/5 기준 스트래티지 보유 852,500 BTC, 평균 단가 약 7만 5,400달러, 평가손실 약 268억 달러 보도 확인.",
+  "sources": [
+   "https://www.gncrypto.news/news/strategy-bitcoin-loss-reaches-26-8-billion-as-shares-fall/"
+  ]
+ },
+ {
+  "claim_id": 390,
+  "status": "true",
+  "note": "2025년 10월 고점 약 12만 6천 달러, 12/5 약 4만 1천 달러 저점(약 3년 만의 최저)으로 약 -67~68% 확인.",
+  "sources": [
+   "https://www.businesstoday.com.my/2026/12/05/bitcoin-crashes-to-lowest-level-in-3-years/",
+   "https://cryptobriefing.com/bitcoin-down-32-percent-year-after-record/"
+  ]
+ },
+ {
+  "claim_id": 391,
+  "status": "mostly_true",
+  "note": "NSA 권고와 AI 암호 연구 이후 급락이 시작됐다는 해석은 키움·한화 리포트와 같음. 다만 두 리포트 모두 ETF 유출·레버리지 청산 등 수급 약화도 큰 원인으로 봄.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41094",
+   "https://m.stock.naver.com/research/industry/47454"
+  ]
+ },
+ {
+  "claim_id": 392,
+  "status": "mostly_true",
+  "note": "구글 연구 기반 추정으로 약 690만 BTC의 공개키가 노출됐다는 보도 확인. '총 발행 한도의 3분의 1'은 2,100만 개 기준으로 맞음.",
+  "sources": [
+   "https://www.coindesk.com/tech/2026/04/25/clock-is-ticking-for-bitcoin-to-prevent-quantum-threat-as-it-could-drain-6-9-million-btc-including-satoshi-s"
+  ]
+ },
+ {
+  "claim_id": 424,
+  "status": "unverifiable",
+  "note": "오픈AI가 300억 달러 조달을 추진하다 목표를 낮추고 200억 달러 모집에도 어려움을 겪는다는 보도는 확인. '실제 110억 달러'와 소프트뱅크 고점 대비 -67%는 확인 못 함.",
+  "sources": [
+   "https://www.ibtimes.com/openai-fundraising-revenue-investor-demand-ai-spending-3810506"
+  ]
+ },
+ {
+  "claim_id": 425,
+  "status": "mostly_true",
+  "note": "12/8 코스피는 -2.1% 출발 뒤 +2.0%(5,328)로 마감, 기관·기타법인(자사주) 매수로 반등. 외국인 순매도는 최종 약 1조 원으로 영상의 8,000억 원(장중 수치)보다 큼.",
+  "sources": [
+   "https://businesskorea.co.kr/news/articleView.html?idxno=283212"
+  ]
+ },
+ {
+  "claim_id": 426,
+  "status": "true",
+  "note": "번스타인(12/7)이 삼성전자 목표가를 44만→23만 원, SK하이닉스 270만→160만 원으로 낮춤(투자의견 아웃퍼폼 유지). 마이크론은 1,300→760달러, 시장수익률로 하향.",
+  "sources": [
+   "https://en.sedaily.com/world/2026/12/08/bernstein-halves-samsung-price-target-on-memory-peak-call"
+  ]
+ },
+ {
+  "claim_id": 430,
+  "status": "mostly_true",
+  "note": "번스타인이 국내 양사는 아웃퍼폼을 유지하고 마이크론만 하향한 것은 확인. 이유로는 마이크론의 범용 D램 비중·중국 고객 감소·주주환원 선반영을 들었음. 영상이 든 이유와 일부 겹침.",
+  "sources": [
+   "https://en.sedaily.com/world/2026/12/08/bernstein-halves-samsung-price-target-on-memory-peak-call"
+  ]
+ },
+ {
+  "claim_id": 431,
+  "status": "true",
+  "note": "테슬라·스페이스X 합병 협상이 조건 이견으로 12/7 종료, 테슬라 -10.4% 확인.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+  ]
+ },
+ {
+  "claim_id": 434,
+  "status": "true",
+  "note": "엔비디아가 내부통제 중대한 취약점을 공시하고 분기보고서 제출을 연기(기한 12/9), 10일 하원 비공개 청문회 예정 확인.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41093"
+  ]
+ },
+ {
+  "claim_id": 436,
+  "status": "true",
+  "note": "대법원 등기 기준 1~11월 서울 집합건물 생애 최초 매수 비중 48.2%, 2010년 통계 공개 이후 최고 확인.",
+  "sources": [
+   "https://www.segye.com/newsView/20261207502641"
+  ]
+ },
+ {
+  "claim_id": 437,
+  "status": "true",
+  "note": "노원구 65.5%, 성북구 60.7%, 강남구 30.8%(최저) 확인.",
+  "sources": [
+   "https://www.segye.com/newsView/20261207502641"
+  ]
+ },
+ {
+  "claim_id": 438,
+  "status": "mostly_true",
+  "note": "생애 최초 매수자 중 30대 54.6% 확인. 전월세 상승·정책 대출이 이유라는 건 해석.",
+  "sources": [
+   "https://www.segye.com/newsView/20261207502641"
+  ]
+ },
+ {
+  "claim_id": 404,
+  "status": "mostly_true",
+  "note": "LG화학의 LG에너지솔루션 지분은 10월 일부 매각 후 약 76.6%로 영상의 '약 75%'와 비슷함. 유통 주식이 10% 안팎이라는 수치는 확인 못 함. 삼성SDI가 더 매력적이라는 건 의견.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026102817471543055"
+  ]
+ },
+ {
+  "claim_id": 444,
+  "status": "true",
+  "note": "IEA 'Energy and AI' 기본 시나리오는 2030년 데이터센터 전력 수요를 약 945TWh로, 일본 연간 소비량보다 약간 많은 수준으로 봄.",
+  "sources": [
+   "https://www.iea.org/news/ai-is-set-to-drive-surging-electricity-demand-from-data-centres-while-offering-the-potential-to-transform-how-the-energy-sector-works"
+  ]
+ },
+ {
+  "claim_id": 448,
+  "status": "true",
+  "note": "계산 확인: 이자 400만 원 - 세금 61.6만 원 = 338.4만 원, 물가 3%분 300만 원을 빼면 약 38만 원.",
+  "sources": []
+ },
+ {
+  "claim_id": 451,
+  "status": "mostly_true",
+  "note": "11월 반도체 수출 629.8억 달러로 역대 최대(전년 대비 +264.9%)는 확인. '피크아웃이 절대 아니다'는 의견이며 번스타인 등은 6~12개월 내 메모리 가격 정점을 예상.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447581",
+   "https://en.sedaily.com/world/2026/12/08/bernstein-halves-samsung-price-target-on-memory-peak-call"
+  ]
+ },
+ {
+  "claim_id": 456,
+  "status": "mixed",
+  "note": "낸드 하락이 더 가파른 것은 맞음(12/2 트렌드포스: 낸드 웨이퍼 -8.2%). 다만 같은 주 범용 D램 현물가도 -2.7%로 내려, 하락이 낸드에 '국한'된다고 보긴 어려움.",
+  "sources": [
+   "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+  ]
+ },
+ {
+  "claim_id": 477,
+  "status": "true",
+  "note": "BAAJA가 12/3 서명돼 법이 됐고, 환경영향평가(EIS)는 2년, 환경평가(EA)는 1년 안에 끝내도록 기한을 둠. 주 간 송전망에 대한 연방 승인 권한도 강화.",
+  "sources": [
+   "https://www.afslaw.com/perspectives/environmental-law-advisor/permitting-reform-becomes-law-nine-key-takeaways-the"
+  ]
+ },
+ {
+  "claim_id": 468,
+  "status": "mostly_true",
+  "note": "코스피는 2025년 말 4,214에서 6/22 고점 9,115까지 오른 뒤 11/24 5,006까지 내림(유진투자증권 정리). 영상의 '4,586 바닥'은 확인 못 함(장중 저점일 수 있음).",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41099"
+  ]
+ },
+ {
+  "claim_id": 473,
+  "status": "unverifiable",
+  "note": "오픈AI가 매출·이용자 목표에 여러 차례 못 미쳤다는 보도와 12월 성장 둔화 우려 보도는 확인. '약 20% 미달' 수치는 확인 못 함.",
+  "sources": [
+   "https://www.ibtimes.com/openai-fundraising-revenue-investor-demand-ai-spending-3810506"
+  ]
+ }
+]
