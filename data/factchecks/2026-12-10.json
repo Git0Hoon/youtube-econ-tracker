@@ -1,0 +1,179 @@
+[
+ {
+  "claim_id": 488,
+  "status": "true",
+  "note": "버핏이 2026-12-01 96세로 별세한 것 확인.",
+  "sources": [
+   "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary"
+  ]
+ },
+ {
+  "claim_id": 491,
+  "status": "mostly_true",
+  "note": "1965~2024년 기준 버크셔 연복리 19.9%, S&P500(배당 포함) 10.4%로 보도됨. 영상의 19.7%·10.5%는 집계 기간 차이로 보이며 큰 틀은 맞음.",
+  "sources": [
+   "https://www.nbcdfw.com/news/business/money-report/warren-buffetts-return-tally-after-60-years-5502284/3832965/"
+  ]
+ },
+ {
+  "claim_id": 544,
+  "status": "true",
+  "note": "연준이 12/9 기준금리를 0.25%p 올려 4.00~4.25%로 결정, 9월 이후 두 번째 인상.",
+  "sources": [
+   "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
+  ]
+ },
+ {
+  "claim_id": 545,
+  "status": "mostly_true",
+  "note": "12-0 만장일치 인상은 확인. 트럼프의 인하 압박 보도는 있으나 '이메일' 세부는 확인 못 함.",
+  "sources": [
+   "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/",
+   "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+  ]
+ },
+ {
+  "claim_id": 547,
+  "status": "true",
+  "note": "점도표 18명 중 17명이 2027년 말 금리를 현 수준보다 높게 봄(2회 9명, 3회 8명). 중간값 4.6%.",
+  "sources": [
+   "https://www.swingfish.trade/blog/market-news/fomc-dot-plot-and-economic-projections-for-december-2026-443954/"
+  ]
+ },
+ {
+  "claim_id": 548,
+  "status": "mostly_true",
+  "note": "2028년 말 중간값 4.1%로 2027년(4.6%)보다 0.5%p 낮아 두 차례 인하에 해당. 다만 9월(3.9%)보다는 올라감.",
+  "sources": [
+   "https://www.swingfish.trade/blog/market-news/fomc-dot-plot-and-economic-projections-for-december-2026-443954/"
+  ]
+ },
+ {
+  "claim_id": 549,
+  "status": "mixed",
+  "note": "발표 직후 장중 다우가 400포인트 넘게 빠졌으나 마감은 S&P500 +0.01%, 다우 -0.01%, 나스닥 +0.16%로 보합.",
+  "sources": [
+   "https://www.tipranks.com/news/u-s-stocks-end-mixed-after-fed-signals-more-rate-hikes-are-coming-in-2027"
+  ]
+ },
+ {
+  "claim_id": 587,
+  "status": "true",
+  "note": "12/9 코스피 5,260.88(-1.27%) 마감, 외국인 9,234억·기관 3,722억 원 순매도.",
+  "sources": [
+   "https://www.mt.co.kr/en/stock/2026/12/09/2026120915511056128"
+  ]
+ },
+ {
+  "claim_id": 588,
+  "status": "mostly_true",
+  "note": "씨티가 2027년 코스피 목표를 25% 낮춘 7,500으로 제시한 것 확인. '국내외 증권사 대폭 하향'은 일부 사례 기준.",
+  "sources": [
+   "https://www.theedgesingapore.com/news/news/citi-cuts-koreas-kospi-target-25-earnings-uncertainty"
+  ]
+ },
+ {
+  "claim_id": 590,
+  "status": "mixed",
+  "note": "블룸버그가 12/4 삼성전자의 모덱서스(옛 모딘) 약 150억 달러(약 19조 원) 인수 협상을 보도. 삼성의 공식 발표나 확정은 확인 못 함.",
+  "sources": [
+   "https://news.bizwatch.co.kr/article/market/2026/12/07/0002"
+  ]
+ },
+ {
+  "claim_id": 591,
+  "status": "mostly_true",
+  "note": "12/8 오전 기준 15곳 중 13곳 생산 재개, 나머지 2곳 순차 재가동 예정으로 발표. 14곳은 이후 진행분으로 보이나 직접 확인 못 함.",
+  "sources": [
+   "https://www.mt.co.kr/en/industry/2026/12/08/2026120808265885236"
+  ]
+ },
+ {
+  "claim_id": 592,
+  "status": "true",
+  "note": "3분기 실질 GDP 전기 대비 1.1%(잠정, 속보 대비 +0.1%p), 명목 GDP 전년 대비 29.7%로 1979년 2분기 이후 47년 만의 최고.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026120910274353591"
+  ]
+ },
+ {
+  "claim_id": 593,
+  "status": "true",
+  "note": "한국은행이 올해 1인당 GNI가 4만 5천 달러를 넘을 것으로 전망.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026120910274353591"
+  ]
+ },
+ {
+  "claim_id": 594,
+  "status": "true",
+  "note": "공정위가 12/9 한국투자·미래에셋·NH·삼성·KB·신한투자증권 6곳을 원리금 보장형 퇴직연금 수익률 담합 의혹으로 현장조사.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026120916435415927"
+  ]
+ },
+ {
+  "claim_id": 583,
+  "status": "true",
+  "note": "증안펀드 기존 약정 10조 7,600억 원, 11/30 출자금 납입 시작과 규모 확대 합의 확인. 역할 해석은 의견.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026113013110911919"
+  ]
+ },
+ {
+  "claim_id": 575,
+  "status": "unverifiable",
+  "note": "메모리 정점론·엔비디아 보고서 지연 등 악재는 사실이나, 그것이 선반영돼 반등했다는 인과는 해석이라 확인 불가.",
+  "sources": [
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
+  ]
+ },
+ {
+  "claim_id": 635,
+  "status": "true",
+  "note": "공정위가 12/9 대형 증권사 6곳을 퇴직연금 수익률 담합 의혹으로 현장조사한 것 확인.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026120916435415927"
+  ]
+ },
+ {
+  "claim_id": 660,
+  "status": "true",
+  "note": "12/9 한국투자·미래에셋·NH·삼성·KB·신한투자증권 6곳 현장조사 확인.",
+  "sources": [
+   "https://view.asiae.co.kr/article/2026120916435415927"
+  ]
+ },
+ {
+  "claim_id": 656,
+  "status": "mostly_true",
+  "note": "12/8 오전 기준 15곳 중 13곳 생산 재개 발표 확인('대부분' 재개는 맞음). 주가 상승 폭은 확인 안 함.",
+  "sources": [
+   "https://www.mt.co.kr/en/industry/2026/12/08/2026120808265885236"
+  ]
+ },
+ {
+  "claim_id": 647,
+  "status": "mostly_true",
+  "note": "SK하이닉스가 11/27 공시로 일별 매수 주문량을 약 2배로 늘린 것은 확인. '저평가 판단 때문'이라는 동기는 해석.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261127001375"
+  ]
+ },
+ {
+  "claim_id": 644,
+  "status": "mostly_true",
+  "note": "11월 반도체 수출 629.8억 달러로 역대 최대(12/1 발표) 확인. 9~10월도 500억 달러 이상이라는 부분은 직접 확인 못 함.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447581"
+  ]
+ },
+ {
+  "claim_id": 563,
+  "status": "mostly_true",
+  "note": "트렌드포스 2분기 삼성 파운드리 점유율 5.9%(TSMC 72.5%) 확인. 3분기 5.7%는 유료 보고서라 직접 확인 못 함.",
+  "sources": [
+   "https://hwbusters.com/news/smic-foundry-market-share-hits-5-4-without-euv-and-samsung-is-half-a-point-ahead/"
+  ]
+ }
+]
