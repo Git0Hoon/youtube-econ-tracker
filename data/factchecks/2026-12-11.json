@@ -1,24 +1,238 @@
 [
- {"claim_id": 752, "status": "true", "note": "연준이 12/9(현지) 기준금리를 0.25%p 올려 4.00~4.25%로 결정, 12-0 만장일치.", "sources": ["https://m.stock.naver.com/research/economy/14122"]},
- {"claim_id": 753, "status": "true", "note": "점도표에서 18명 중 17명이 2027년 2회 이상 인상을 전망(2회 9명, 3회 8명), 2027년 말 중간값 4.625%.", "sources": ["https://m.stock.naver.com/research/economy/14123"]},
- {"claim_id": 747, "status": "true", "note": "2027년 말 중간값이 4.125%에서 4.625%로 올라 2회 추가 인상을 시사. 2028년 말 중간값도 상향.", "sources": ["https://m.stock.naver.com/research/economy/14120"]},
- {"claim_id": 704, "status": "mostly_true", "note": "18명 중 8명이 3회, 9명이 2회 인상을 전망한 것은 확인. '매파 8~9명'은 해석의 차이.", "sources": ["https://m.stock.naver.com/research/economy/14120"]},
- {"claim_id": 702, "status": "mixed", "note": "12/9 미 증시는 장중 하락 뒤 보합 마감해 '예상 부합'으로 안도한 것은 맞음. 그러나 다음 날(12/10) 11월 CPI 3.7%와 AI 악재로 다우 -3.17%, S&P 500 -2.95% 급락.", "sources": ["https://m.stock.naver.com/research/invest/41116", "https://globaleye24.com/news/wall-street-closes-sharply-lower-erasing-2-trillion-4808"]},
- {"claim_id": 746, "status": "true", "note": "12/10 코스피는 장중 5,445.97까지 오른 뒤 외국인(약 3,314억 원)·개인(약 7,961억 원) 순매도로 5,351.01(+1.71%)에 마감.", "sources": ["https://www.blockmedia.co.kr/archives/1177413"]},
- {"claim_id": 750, "status": "mostly_true", "note": "브로드컴 4분기 AI 반도체 매출 223억 달러(+245%), 다음 분기 AI 매출 260억 달러 가이던스 확인. '우려와 달리'는 해석.", "sources": ["https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"]},
- {"claim_id": 751, "status": "true", "note": "엔비디아가 유예기간 마지막 날인 12/9(현지) 10-Q를 제출. SEC·법무부·상무부가 공시·수출통제 준수 여부를 들여다보는 중.", "sources": ["https://www.joongangenews.com/news/articleView.html?idxno=570096"]},
- {"claim_id": 677, "status": "mostly_true", "note": "엔비디아가 내부통제 중대한 취약점으로 10-Q 제출을 미뤘다가 12/9 유예 마지막 날 제출한 것은 확인. '심각한 문제'는 평가.", "sources": ["https://www.joongangenews.com/news/articleView.html?idxno=570096"]},
- {"claim_id": 670, "status": "true", "note": "5대 은행 마이너스통장 잔액 44조 2,632억 원(11/12 기준), 2022년 8월 이후 4년 3개월 만의 최고.", "sources": ["https://www.segye.com/newsView/20261115509315"]},
- {"claim_id": 722, "status": "mixed", "note": "신용융자 잔고가 11/2 29.2조 원에서 11/27 25.0조 원으로 줄어든 것은 확인. 전체 기준 18조 원대는 확인 못 함(코스피만의 수치일 가능성).", "sources": ["https://sateconomy.co.kr/news/view/1065596057535325"]},
- {"claim_id": 737, "status": "mixed", "note": "외국인이 4거래일 연속 순매도하며 SK하이닉스를 집중 매도한 것은 맞음. 12/9까지 누적은 약 3.5조 원으로 보도돼 4.2조 원과 차이.", "sources": ["https://www.mt.co.kr/en/stock/2026/12/09/2026120915511056128"]},
- {"claim_id": 699, "status": "mostly_true", "note": "국민연금 5% 이상 보유 상장사 평가액이 6월 말 516조 원에서 10/15 334조 원으로 약 182조 원 감소. 이후 누적 200조 원 초과 여부는 확인 못 함.", "sources": ["https://biz.sbs.co.kr/amp/article/20000340567"]},
- {"claim_id": 791, "status": "true", "note": "SK하이닉스가 11/27 공시로 자사주 일별 매수 주문량을 약 35만 주에서 70만 주로 2배 늘림.", "sources": ["https://www.newspim.com/news/view/20261127001375"]},
- {"claim_id": 789, "status": "mostly_true", "note": "11월 반도체 수출 629.8억 달러로 역대 최대 확인. 9~10월도 500억 달러 이상이라는 부분은 직접 확인 못 함.", "sources": ["https://www.koreancenter.or.kr/news/articleView.html?idxno=1447581"]},
- {"claim_id": 794, "status": "true", "note": "3차 ESS 중앙계약 입찰에서 삼성SDI가 물량의 63%를 확보, LG엔솔이 빠져 나머지는 SK온.", "sources": ["https://inews24.com/view/2031185", "https://www.koreajoongangdaily.com/business/samsung-sdi-takes-nearly-twothirds-of-record-korean-ess-tender/12992879"]},
- {"claim_id": 795, "status": "mostly_true", "note": "삼성전자가 CES 2027에서 첫 휴머노이드 로봇을 공개할 것이라는 보도 확인. '시제품 2종'은 확인 못 함.", "sources": ["https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"]},
- {"claim_id": 663, "status": "mostly_true", "note": "개별 종목 고점 대비 낙폭은 확인 못 했으나 KOSPI 반도체는 6/19 고점 대비 주간 종가 기준 최대 54.8% 하락, 12/7 현재 고점의 48% 수준(신한투자증권).", "sources": ["https://m.stock.naver.com/research/invest/41121"]},
- {"claim_id": 755, "status": "unverifiable", "note": "워시 의장이 기자회견에서 결정의 독립성을 강조한 보도는 있으나 '이메일을 받지 않았다'는 발언 자체는 확인 못 함.", "sources": ["https://m.stock.naver.com/research/economy/14123"]},
- {"claim_id": 754, "status": "unverifiable", "note": "트럼프의 금리 인하 압박 보도는 있으나 이사들에게 이메일을 보냈다는 세부는 확인 못 함.", "sources": ["https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"]},
- {"claim_id": 740, "status": "unverifiable", "note": "오픈AI 매출이 내부 목표에 못 미쳤다는 보도는 있으나 '연환산 50억 달러'는 확인 못 함(다른 출연자는 3분기 매출 100억 달러로 언급).", "sources": ["https://www.ibtimes.com/openai-fundraising-revenue-investor-demand-ai-spending-3810506"]},
- {"claim_id": 749, "status": "mostly_true", "note": "IIF는 올해 AI 관련 채권 발행이 5,400억 달러를 넘었다고 집계. 다만 FOMC 직후 미 10년물은 5.00%로 소폭 하락, 12/10 약 4.92%로 내려 '상승 압력 지속'과는 결이 다름.", "sources": ["https://m.stock.naver.com/research/invest/41123", "https://thebayareabrief.com/articles/dow-drops-1400-points-dec-10-2026-cpi-inflation-ai-stocks-caterpillar-nscale-nvidia"]}
+ {
+  "claim_id": 752,
+  "status": "true",
+  "note": "연준이 12/9(현지) 기준금리를 0.25%p 올려 4.00~4.25%로 결정, 12-0 만장일치.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14122"
+  ]
+ },
+ {
+  "claim_id": 753,
+  "status": "true",
+  "note": "점도표에서 18명 중 17명이 2027년 2회 이상 인상을 전망(2회 9명, 3회 8명), 2027년 말 중간값 4.625%.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14123"
+  ]
+ },
+ {
+  "claim_id": 747,
+  "status": "true",
+  "note": "2027년 말 중간값이 4.125%에서 4.625%로 올라 2회 추가 인상을 시사. 2028년 말 중간값도 상향.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14120"
+  ]
+ },
+ {
+  "claim_id": 704,
+  "status": "mostly_true",
+  "note": "18명 중 8명이 3회, 9명이 2회 인상을 전망한 것은 확인. '매파 8~9명'은 해석의 차이.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14120"
+  ]
+ },
+ {
+  "claim_id": 702,
+  "status": "mixed",
+  "note": "12/9 미 증시는 장중 하락 뒤 보합 마감해 '예상 부합'으로 안도한 것은 맞음. 그러나 다음 날(12/10) 11월 CPI 3.7%와 AI 악재로 다우 -3.17%, S&P 500 -2.95% 급락.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41116",
+   "https://globaleye24.com/news/wall-street-closes-sharply-lower-erasing-2-trillion-4808"
+  ]
+ },
+ {
+  "claim_id": 746,
+  "status": "true",
+  "note": "12/10 코스피는 장중 5,445.97까지 오른 뒤 외국인(약 3,314억 원)·개인(약 7,961억 원) 순매도로 5,351.01(+1.71%)에 마감.",
+  "sources": [
+   "https://www.blockmedia.co.kr/archives/1177413"
+  ]
+ },
+ {
+  "claim_id": 750,
+  "status": "mostly_true",
+  "note": "브로드컴 4분기 AI 반도체 매출 223억 달러(+245%), 다음 분기 AI 매출 260억 달러 가이던스 확인. '우려와 달리'는 해석.",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+  ]
+ },
+ {
+  "claim_id": 751,
+  "status": "true",
+  "note": "엔비디아가 유예기간 마지막 날인 12/9(현지) 10-Q를 제출. SEC·법무부·상무부가 공시·수출통제 준수 여부를 들여다보는 중.",
+  "sources": [
+   "https://www.joongangenews.com/news/articleView.html?idxno=570096"
+  ]
+ },
+ {
+  "claim_id": 677,
+  "status": "mostly_true",
+  "note": "엔비디아가 내부통제 중대한 취약점으로 10-Q 제출을 미뤘다가 12/9 유예 마지막 날 제출한 것은 확인. '심각한 문제'는 평가.",
+  "sources": [
+   "https://www.joongangenews.com/news/articleView.html?idxno=570096"
+  ]
+ },
+ {
+  "claim_id": 670,
+  "status": "true",
+  "note": "5대 은행 마이너스통장 잔액 44조 2,632억 원(11/12 기준), 2022년 8월 이후 4년 3개월 만의 최고.",
+  "sources": [
+   "https://www.segye.com/newsView/20261115509315"
+  ]
+ },
+ {
+  "claim_id": 722,
+  "status": "mixed",
+  "note": "신용융자 잔고가 11/2 29.2조 원에서 11/27 25.0조 원으로 줄어든 것은 확인. 전체 기준 18조 원대는 확인 못 함(코스피만의 수치일 가능성).",
+  "sources": [
+   "https://sateconomy.co.kr/news/view/1065596057535325"
+  ]
+ },
+ {
+  "claim_id": 737,
+  "status": "mixed",
+  "note": "외국인이 4거래일 연속 순매도하며 SK하이닉스를 집중 매도한 것은 맞음. 12/9까지 누적은 약 3.5조 원으로 보도돼 4.2조 원과 차이.",
+  "sources": [
+   "https://www.mt.co.kr/en/stock/2026/12/09/2026120915511056128"
+  ]
+ },
+ {
+  "claim_id": 699,
+  "status": "mostly_true",
+  "note": "국민연금 5% 이상 보유 상장사 평가액이 6월 말 516조 원에서 10/15 334조 원으로 약 182조 원 감소. 이후 누적 200조 원 초과 여부는 확인 못 함.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000340567"
+  ]
+ },
+ {
+  "claim_id": 791,
+  "status": "true",
+  "note": "SK하이닉스가 11/27 공시로 자사주 일별 매수 주문량을 약 35만 주에서 70만 주로 2배 늘림.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261127001375"
+  ]
+ },
+ {
+  "claim_id": 789,
+  "status": "mostly_true",
+  "note": "11월 반도체 수출 629.8억 달러로 역대 최대 확인. 9~10월도 500억 달러 이상이라는 부분은 직접 확인 못 함.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447581"
+  ]
+ },
+ {
+  "claim_id": 794,
+  "status": "true",
+  "note": "3차 ESS 중앙계약 입찰에서 삼성SDI가 물량의 63%를 확보, LG엔솔이 빠져 나머지는 SK온.",
+  "sources": [
+   "https://inews24.com/view/2031185",
+   "https://www.koreajoongangdaily.com/business/samsung-sdi-takes-nearly-twothirds-of-record-korean-ess-tender/12992879"
+  ]
+ },
+ {
+  "claim_id": 795,
+  "status": "mostly_true",
+  "note": "삼성전자가 CES 2027에서 첫 휴머노이드 로봇을 공개할 것이라는 보도 확인. '시제품 2종'은 확인 못 함.",
+  "sources": [
+   "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+  ]
+ },
+ {
+  "claim_id": 663,
+  "status": "mostly_true",
+  "note": "개별 종목 고점 대비 낙폭은 확인 못 했으나 KOSPI 반도체는 6/19 고점 대비 주간 종가 기준 최대 54.8% 하락, 12/7 현재 고점의 48% 수준(신한투자증권).",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41121"
+  ]
+ },
+ {
+  "claim_id": 755,
+  "status": "unverifiable",
+  "note": "워시 의장이 기자회견에서 결정의 독립성을 강조한 보도는 있으나 '이메일을 받지 않았다'는 발언 자체는 확인 못 함.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14123"
+  ]
+ },
+ {
+  "claim_id": 754,
+  "status": "unverifiable",
+  "note": "트럼프의 금리 인하 압박 보도는 있으나 이사들에게 이메일을 보냈다는 세부는 확인 못 함.",
+  "sources": [
+   "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+  ]
+ },
+ {
+  "claim_id": 740,
+  "status": "unverifiable",
+  "note": "오픈AI 매출이 내부 목표에 못 미쳤다는 보도는 있으나 '연환산 50억 달러'는 확인 못 함(다른 출연자는 3분기 매출 100억 달러로 언급).",
+  "sources": [
+   "https://www.ibtimes.com/openai-fundraising-revenue-investor-demand-ai-spending-3810506"
+  ]
+ },
+ {
+  "claim_id": 749,
+  "status": "mostly_true",
+  "note": "IIF는 올해 AI 관련 채권 발행이 5,400억 달러를 넘었다고 집계. 다만 FOMC 직후 미 10년물은 5.00%로 소폭 하락, 12/10 약 4.92%로 내려 '상승 압력 지속'과는 결이 다름.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41123",
+   "https://thebayareabrief.com/articles/dow-drops-1400-points-dec-10-2026-cpi-inflation-ai-stocks-caterpillar-nscale-nvidia"
+  ]
+ },
+ {
+  "claim_id": 797,
+  "status": "mostly_true",
+  "note": "12/10 코스피 +1.71% 마감 확인. 종가는 5,351.01로 보도(영상 5,351.09).",
+  "sources": [
+   "https://www.blockmedia.co.kr/archives/1177413"
+  ]
+ },
+ {
+  "claim_id": 798,
+  "status": "true",
+  "note": "삼성전자 186,900원(+2.47%), SK하이닉스 1,268,000원(+3.17%) 확인.",
+  "sources": [
+   "https://www.blockmedia.co.kr/archives/1177413"
+  ]
+ },
+ {
+  "claim_id": 799,
+  "status": "mostly_true",
+  "note": "외국인은 12/10까지 5거래일 연속 순매도. 12/9까지 4일 약 3.5조 원에 12/10 약 3,314억 원을 더하면 약 3.8조 원으로 '4조 원'에 가까움.",
+  "sources": [
+   "https://www.mt.co.kr/en/stock/2026/12/09/2026120915511056128",
+   "https://www.blockmedia.co.kr/archives/1177413"
+  ]
+ },
+ {
+  "claim_id": 800,
+  "status": "true",
+  "note": "0.25%p 인상, 2027년 말 점도표 중간값 4.6%(4.625%)로 상향, 2회 추가 인상 시사.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14123"
+  ]
+ },
+ {
+  "claim_id": 805,
+  "status": "true",
+  "note": "JP모건이 12/8 코스피 목표를 12,500에서 7,200(2027년 기본 시나리오)으로 낮춤. 반도체 마진 정상화와 소수 종목 쏠림을 이유로 듦.",
+  "sources": [
+   "https://investinglive.com/stocks/jpmorgan-sets-kospi-7-200-target-for-2027-as-ai-cycle-offsets-chip-margin-risk/"
+  ]
+ },
+ {
+  "claim_id": 854,
+  "status": "true",
+  "note": "삼성전자가 12/9 미국 데이터센터 냉각·공조 업체 모덱서스를 약 19조 원에 인수한다고 발표.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026120908113742301"
+  ]
+ },
+ {
+  "claim_id": 804,
+  "status": "unverifiable",
+  "note": "AMRO는 10월 한국 성장률을 올해 3.3%, 내년 2.7%로 상향. 12월 3.9%·4.0% 재상향 발표는 찾지 못함.",
+  "sources": [
+   "https://www.koreatimes.co.kr/economy/20261005/amro-revises-up-korean-economys-growth-projection-this-year-to-33"
+  ]
+ }
 ]
