@@ -1,0 +1,194 @@
+[
+ {
+  "claim_id": 1221,
+  "status": "true",
+  "note": "11월 수출 1,216.4억 달러로 전년 대비 100.2% 증가, 월간 역대 최대.",
+  "sources": [
+   "https://etoday.co.kr/news/view/2655232"
+  ]
+ },
+ {
+  "claim_id": 1222,
+  "status": "true",
+  "note": "11월 반도체 수출 629.8억 달러(+264.9%), 전체의 51.8%로 처음 50%를 넘음.",
+  "sources": [
+   "https://etoday.co.kr/news/view/2655232"
+  ]
+ },
+ {
+  "claim_id": 1224,
+  "status": "true",
+  "note": "2027년 예산 825조 원이 12/2 국회를 통과, 올해 본예산보다 13.3% 늘어 역대 최대.",
+  "sources": [
+   "https://mt.co.kr/politics/2026/12/03/2026120223414199851",
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448595"
+  ]
+ },
+ {
+  "claim_id": 1226,
+  "status": "mostly_true",
+  "note": "부동산원 11월 5주차 서울 아파트 -0.01%로 94주 연속 상승이 끝난 것은 맞음. 하락 전환은 140주가 아니라 142주 만.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1722983"
+  ]
+ },
+ {
+  "claim_id": 1227,
+  "status": "mostly_true",
+  "note": "10월 신규취급 주담대 금리 4.98%로 확인. '14년 만 최고'는 9~10월 보도에서 '14년 5개월 만'으로 쓰인 표현.",
+  "sources": [
+   "https://supple.kr/news/cmx2cernsijwrkwp8ino2bbfj",
+   "https://biz.sbs.co.kr/amp/article/20000343034"
+  ]
+ },
+ {
+  "claim_id": 1228,
+  "status": "mostly_true",
+  "note": "민주당 정년연장특위안은 2029년부터 2년마다 1세씩 올려 2037년 65세. 12/3 발의 예정으로 보도됨. '국회 특별위원회'는 당 특위.",
+  "sources": [
+   "https://www.segye.com/newsView/20261202517301"
+  ]
+ },
+ {
+  "claim_id": 1229,
+  "status": "mixed",
+  "note": "정년퇴직 뒤 희망자 재고용 의무와 노동위 구제 절차는 확인. '정년 전 퇴직 희망자 1년 재고용'이라는 내용은 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261202517301"
+  ]
+ },
+ {
+  "claim_id": 1256,
+  "status": "mixed",
+  "note": "엔비디아 이사회가 11월 젠슨 황을 만장일치로 복귀시킨 것은 사실. 그러나 12/10 청문회 뒤 엔비디아는 19개월 최저로 떨어졌고 12/11 반등은 소폭이라 '리스크 해소·안도 랠리'는 아직 확인되지 않음.",
+  "sources": [
+   "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  ]
+ },
+ {
+  "claim_id": 1261,
+  "status": "true",
+  "note": "현대차는 10/29 연간 판매목표 416만→400만 대, 영업이익률 6.3~7.3%→5.5~6.5%, 투자 17.8조→16조 원으로 낮춤.",
+  "sources": [
+   "https://www.heraldk.com/article/2026102821475469846"
+  ]
+ },
+ {
+  "claim_id": 1266,
+  "status": "true",
+  "note": "12월 점도표에서 18명 중 17명이 2027년 2회 이상 인상 전망(2회 9명, 3회 8명).",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41130",
+   "https://m.stock.naver.com/research/economy/14128"
+  ]
+ },
+ {
+  "claim_id": 1270,
+  "status": "mostly_true",
+  "note": "소프트뱅크 5년 CDS 500bp 돌파(4년 최고)는 확인. 오라클은 약 385bp로 사상 최고지만 400~500bp에는 못 미침. 네오클라우드 1,700bp는 확인 못함.",
+  "sources": [
+   "https://www.newsquawk.com/headlines/softbank-9984-jt-fiveyear-cds-spread-jumps-to-over-500bps-for-a-fouryear-high-according-to-sp-global-market-intelligence",
+   "https://fourweekmba.com/?p=324409",
+   "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/"
+  ]
+ },
+ {
+  "claim_id": 1274,
+  "status": "mostly_true",
+  "note": "삼성전자 4분기 D램 계약가 약 20% 인상(서버 D램·HBM 주도)은 트렌드포스 보도로 확인. 11월 범용 낸드 -8%는 확인 못함.",
+  "sources": [
+   "https://trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains"
+  ]
+ },
+ {
+  "claim_id": 1309,
+  "status": "mostly_true",
+  "note": "소프트뱅크가 7월 풋옵션을 행사해 현대차그룹이 보스턴다이나믹스 지분 100%를 확보. 오너 일가 지분 정리는 확인 못함.",
+  "sources": [
+   "https://www.mt.co.kr/industry/2026/07/16/2026071611113432371"
+  ]
+ },
+ {
+  "claim_id": 1250,
+  "status": "mixed",
+  "note": "미래에셋증권 12/11 종가 24,850원으로 '2만 원대'는 맞음. 고점 7만 원과 키움증권 -65%는 확인하지 못함(키움 12/11 종가 231,000원).",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/006800/total"
+  ]
+ },
+ {
+  "claim_id": 1334,
+  "status": "true",
+  "note": "연준은 12/9(현지) 25bp 인상해 4.00~4.25%로 결정.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14128"
+  ]
+ },
+ {
+  "claim_id": 1349,
+  "status": "mostly_true",
+  "note": "11월 CPI 전월 -0.1%, 근원 +0.2%, 주거비 +0.4%로 숙박료 급등이 주거비를 끌어올린 것은 확인. 숙박료 상승률은 증권사 집계로 +4.3%(영상 5.0%).",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14127",
+   "https://m.stock.naver.com/research/economy/14130"
+  ]
+ },
+ {
+  "claim_id": 1351,
+  "status": "true",
+  "note": "엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사를 일시 중단, 엔비디아 분기보고서도 파트너의 자금·부지·전력 확보 난항을 위험으로 적시.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41126"
+  ]
+ },
+ {
+  "claim_id": 1348,
+  "status": "mostly_true",
+  "note": "12/11 코스피는 장 초반 4%대 급락 뒤 -5.36%(5,064.32)로 마감, 삼성전자 -5.89%, SK하이닉스 -8.12%. 외국인 순매도는 마감 기준 3.14조 원으로 영상 시점보다 커짐.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261211000660"
+  ]
+ },
+ {
+  "claim_id": 1369,
+  "status": "mostly_true",
+  "note": "12/11 외국인 코스피 순매도는 마감 기준 3조 1,442억 원(영상의 2.2조 원은 장중 수치). 연중 누적 매도 우위 주장은 이 자료로는 확인 못함.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261211000660"
+  ]
+ },
+ {
+  "claim_id": 1327,
+  "status": "mostly_true",
+  "note": "키움증권은 MSCI 한국 선행 PER이 3배 초반까지 낮아졌다고 집계. 개별 종목 PER은 따로 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41128"
+  ]
+ },
+ {
+  "claim_id": 1333,
+  "status": "mixed",
+  "note": "대만이 11월 증시 급락 뒤 공매도 규제를 강화한 것은 사실. 헤지 물량이 한국으로 옮겨 낙폭을 키웠다는 부분은 해석이며 근거 자료는 확인하지 못함.",
+  "sources": [
+   "https://focustaiwan.tw/business/202611190022",
+   "https://supple.kr/news/cmwt1c1w84s3pkwp8692chlin"
+  ]
+ },
+ {
+  "claim_id": 1386,
+  "status": "mostly_true",
+  "note": "가상자산 과세가 네 번째로 미뤄져 2029년부터 시행(기본공제 250만 원 유지)하는 세법 개정안이 12/2 통과. 결손금 이월공제 3년은 확인하지 못함.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448584"
+  ]
+ },
+ {
+  "claim_id": 1373,
+  "status": "mostly_true",
+  "note": "올리브영 외국인 매출이 올해 8개월여 만에 1조 원을 넘었다는 보도 확인. 방한객 2,000만 명 돌파 시점은 따로 확인하지 못함.",
+  "sources": [
+   "https://cosmorning.com/mobile/article.html?no=53422"
+  ]
+ }
+]
