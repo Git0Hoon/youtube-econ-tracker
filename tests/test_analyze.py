@@ -54,7 +54,7 @@ class AnalyzeTest(unittest.TestCase):
         self.conn = db.connect(":memory:")
         db.init_schema(self.conn)
         db.seed_channels(self.conn)
-        self.s = analyze.Settings(daily_video_seconds=3600, retry_wait_seconds=0)
+        self.s = analyze.Settings(daily_video_seconds=3600, retry_wait_seconds=0, max_age_hours=None)
 
     def add(self, vid, ch, pub, dur=600, status="pending"):
         self.conn.execute(
@@ -174,6 +174,15 @@ class AnalyzeTest(unittest.TestCase):
     def test_default_uses_free_key_env(self):
         s = analyze.Settings.from_config()
         self.assertEqual((s.api_key_env, s.daily_video_seconds), ("GEMINI_FREE_API_KEY", 28800))
+
+    def test_stale_pending_is_skipped(self):
+        self.s.max_age_hours = 36
+        self.add("old", CH[0], "2026-12-03T23:00:00Z")   # NOW(12/5 12:00Z)보다 37시간 전
+        self.add("new", CH[1], "2026-12-04T13:00:00Z")
+        res = self.run_(FakeGemini())
+        self.assertEqual([r.video_id for r in res], ["new"])
+        st = self.conn.execute("SELECT analysis_status, status_note FROM videos WHERE video_id='old'").fetchone()
+        self.assertEqual(tuple(st), ("skipped_filter", "stale"))
 
     def test_stuck_analyzing_is_retried(self):
         self.add("a", CH[0], "2026-12-04T00:00:00Z", status="analyzing")
