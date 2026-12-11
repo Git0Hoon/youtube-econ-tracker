@@ -7,7 +7,7 @@
 
 ## 흐름
 1. 새 영상 감지 (YouTube Data API, 채널 업로드 재생목록)
-2. Gemini API로 영상 분석 (공개 영상만, 무료 등급 하루 영상 8시간 한도)
+2. Gemini API로 영상 분석 (공개 영상만, 무료 등급 키로 하루 영상 8시간)
 3. `data/tracker.db`에 저장
 4. Claude가 분석 리포트 작성
 5. 기한이 지난 전망을 판정해 채널별 적중률 집계
@@ -32,7 +32,7 @@
 - `tickers`, `video_tickers` 언급 종목과 언급 맥락
 - `predictions` 전망 (대상, 지표, 방향, 목표값, **기한·판정 기준 필수**)
 - `outcomes` 판정 (적중/빗나감/판정불가)
-- `gemini_usage` 일일 영상 처리 시간
+- `gemini_usage` 일일 영상 처리 시간과 추정 비용(`cost_usd`)
 - `channel_hit_rate` (뷰) 채널별 적중률
 
 ## 새 영상 감지 규칙
@@ -55,9 +55,17 @@ API 쿼터는 채널당 실행 1회에 보통 1~2 units (하루 한도 10,000).
 대기(`pending`, `deferred_quota`) 공개 영상을 유튜브 URL로 Gemini에 보내 JSON 형식(`RESPONSE_SCHEMA`)으로 받는다.
 설정은 `config/channels.json`의 `analysis` (기본 `gemini-3.8-flash`, 503이면 `gemini-3.6-flash`, 저해상도).
 
-- **순서**: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌며 각 채널의 최신 영상을 하나씩.
-- **한도**: 하루 영상 8시간(태평양 시간 자정 리셋). 성공한 요청의 영상 길이를 `gemini_usage`에 더하고,
-  남은 한도에 안 들어가는 영상은 `deferred_quota`로 다음 날에. 429가 오면 그날은 중단.
+- **순서(묶음 안)**: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌며 각 채널의 최신 영상을 하나씩.
+- **순서**: `channel_priority` 묶음 순서(작을수록 먼저). 지금은 SBS 외 5채널 → SBS Biz → SBS 뉴스(2026-12-11 결정).
+- **키와 한도(2026-12-11 결정)**: 일일 실행은 결제가 연결되지 않은 프로젝트의 무료 키 `GEMINI_FREE_API_KEY`로
+  하루 영상 8시간(`daily_video_seconds`, 태평양 시간 자정 리셋). 키가 없으면 멈추고, 유료 키로 대신 돌리지 않는다.
+  결제 연결된 유료 키 `GEMINI_API_KEY`는 사용자가 정한 일괄 처리에만:
+  `python scripts/analyze_videos.py --paid --budget 8 --only-deferred` (시간 한도 없이 이번 실행 8달러까지).
+  유료 키 사용량은 `gemini_usage`에 `날짜/GEMINI_API_KEY` 행으로 따로 센다.
+- **비용**: 응답 `usageMetadata` 토큰 × `prices` 단가표(날짜별)로 `gemini_usage.cost_usd`에 기록(무료 키도 같은 식으로 추정만).
+  `daily_budget_usd`를 숫자로 두면 비용 상한도 건다. 단가 출처: https://ai.google.dev/gemini-api/docs/pricing
+  (3.8/3.6 Flash: 2026-12-31까지 입력 $0.75·출력 $3.75, 2027-01-01부터 $1.50·$7.50 / 100만 토큰).
+- **429**: 분당 한도일 수 있어 30·60·120초 기다려 다시 시도하고, 그래도 429면 그날은 중단.
 - **저장**: 요약·원본 응답·모델 버전 → `analyses`, 주장과 근거 평가 → `claims`
   (팩트체크는 리포트 단계, 확인 가능한 주장은 `factcheck_note='확인 필요'`),
   전망 → `predictions` (기한·판정 기준 필수, 스키마 제약을 어기면 버림. 조건부 전망은 전제를 `condition_text`에 따로 두고, 기한까지 조건이 안 맞으면 판정 불가), 종목 → `tickers`/`video_tickers` (맥락과 어조만).

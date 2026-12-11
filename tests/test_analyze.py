@@ -106,14 +106,86 @@ class AnalyzeTest(unittest.TestCase):
         self.assertEqual(sorted(res.values()), ["deferred_quota", "done", "done"])
         self.assertLessEqual(analyze.used_seconds(self.conn, "2026-12-05"), 3600)
 
-    def test_429_stops(self):
+    def test_429_persistent_stops(self):
         self.add("a", CH[0], "2026-12-04T00:00:00Z")
         self.add("b", CH[1], "2026-12-04T00:00:00Z")
-        fake = FakeGemini([(429, {"error": {"message": "quota"}})])
+        q = (429, {"error": {"message": "quota"}})
+        fake = FakeGemini([q] * (self.s.rate_limit_retries + 1))
         res = self.run_(fake)
         self.assertEqual(len(res), 1)
-        self.assertEqual(len(fake.calls), 1)
+        self.assertEqual(res[0].status, "deferred_quota")
+        self.assertEqual(len(fake.calls), self.s.rate_limit_retries + 1)
         self.assertEqual(analyze.used_seconds(self.conn, "2026-12-05"), 0)
+
+    def test_429_rate_limit_retries_then_succeeds(self):
+        self.add("a", CH[0], "2026-12-04T00:00:00Z")
+        waits = []
+        fake = FakeGemini([(429, {"error": {"message": "rpm"}})] * 2)
+        res = analyze.run(self.conn, self.s, fake, now=NOW, sleep=waits.append, log=lambda *_: None)
+        self.assertEqual(res[0].status, "done")
+        self.assertEqual(waits, [30, 60])
+
+    def priced(self, **kw):
+        return analyze.Settings(retry_wait_seconds=0, prices={
+            "gemini-3.8-flash": [{"from": "2026-01-01", "input": 0.75, "output": 3.75},
+                                 {"from": "2027-01-01", "input": 1.5, "output": 7.5}]}, **kw)
+
+    def test_price_by_date(self):
+        s = self.priced()
+        u = {"promptTokenCount": 1_000_000, "candidatesTokenCount": 500_000, "thoughtsTokenCount": 500_000}
+        self.assertAlmostEqual(analyze.cost_usd(s, "gemini-3.8-flash", "2026-12-31", u), 4.5)
+        self.assertAlmostEqual(analyze.cost_usd(s, "gemini-3.8-flash-001", "2027-01-01", u), 9.0)
+        # 모르는 모델은 가장 비싼 단가로
+        self.assertAlmostEqual(analyze.cost_usd(s, "other", "2027-01-02", u), 9.0)
+
+    def test_cost_recorded_and_budget_defers(self):
+        s = self.priced(daily_budget_usd=0.5)
+        self.s = s
+        for i, c in enumerate(CH):
+            self.add(f"v{i}", c, "2026-12-04T00:00:00Z", dur=3600)  # 1시간 ≈ $0.27
+        def call(model, body):
+            st, r = ok(payload())
+            r["usageMetadata"] = {"promptTokenCount": 330_000, "candidatesTokenCount": 3000}
+            return st, r
+        res = self.run_(call)
+        self.assertEqual([r.status for r in res], ["done", "deferred_quota", "deferred_quota"])
+        self.assertAlmostEqual(analyze.used_cost(self.conn, "2026-12-05"), 0.25875)
+        # 일괄 처리용 금액 지정: 그날 상한과 별개
+        res = self.run_(call, budget_usd=1.0)
+        self.assertEqual([r.status for r in res], ["done", "done"])
+
+    def test_priority_tiers_before_round_robin(self):
+        self.s.channel_priority = {CH[1]: 1, CH[2]: 2}
+        self.add("c0", CH[2], "2026-12-05T00:00:00Z")
+        self.add("b0", CH[1], "2026-12-05T00:00:00Z")
+        self.add("a0", CH[0], "2026-12-01T00:00:00Z")
+        self.add("a1", CH[0], "2026-12-02T00:00:00Z")
+        self.add("b1", CH[1], "2026-12-04T00:00:00Z")
+        order = [r["video_id"] for r in analyze.queue(self.conn, None, self.s.channel_priority)]
+        self.assertEqual(order, ["a1", "a0", "b0", "b1", "c0"])
+
+    def test_paid_key_usage_counted_separately(self):
+        self.add("a", CH[0], "2026-12-04T00:00:00Z")
+        self.s.api_key_env = "GEMINI_API_KEY"
+        self.run_(FakeGemini())
+        self.assertEqual(analyze.used_seconds(self.conn, "2026-12-05"), 0)
+        self.assertEqual(analyze.used_seconds(self.conn, "2026-12-05/GEMINI_API_KEY"), 600)
+
+    def test_default_uses_free_key_env(self):
+        s = analyze.Settings.from_config()
+        self.assertEqual((s.api_key_env, s.daily_video_seconds), ("GEMINI_FREE_API_KEY", 28800))
+
+    def test_stuck_analyzing_is_retried(self):
+        self.add("a", CH[0], "2026-12-04T00:00:00Z", status="analyzing")
+        self.assertEqual(self.run_(FakeGemini())[0].status, "done")
+
+    def test_migration_adds_cost_column(self):
+        conn = db.connect(":memory:")
+        conn.executescript(db.SCHEMA.read_text(encoding="utf-8").replace(
+            ",\n    cost_usd       REAL NOT NULL DEFAULT 0                -- v4: 유료 등급 추정 비용(달러)", ""))
+        self.assertNotIn("cost_usd", {r[1] for r in conn.execute("PRAGMA table_info(gemini_usage)")})
+        db.init_schema(conn)
+        self.assertIn("cost_usd", {r[1] for r in conn.execute("PRAGMA table_info(gemini_usage)")})
 
     def test_503_falls_back_to_next_model(self):
         self.add("a", CH[0], "2026-12-04T00:00:00Z")
