@@ -35,4 +35,4 @@ for r in results:
             print(f"    + {v.published_at[:10]} {v.duration_seconds // 60:>4}분  {v.title[:60]}")
 pend = [v for r in results for v in r.inserted if v.status == "pending"]
 print(f"분석 대기 {len(pend)}개, 합계 {sum(v.duration_seconds for v in pend) / 3600:.1f}시간 "
-      f"(Gemini 무료 하루 8시간) / API 사용 {units} units{' / dry-run: 저장 안 함' if args.dry_run else ''}")
+      f"(Gemini 하루 비용 상한은 config analysis.daily_budget_usd) / API 사용 {units} units{' / dry-run: 저장 안 함' if args.dry_run else ''}")

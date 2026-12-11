@@ -24,6 +24,10 @@ def _migrate(conn: sqlite3.Connection) -> None:
     if cols and "condition_text" not in cols:  # v2
         conn.execute("ALTER TABLE predictions ADD COLUMN condition_text TEXT")
         conn.commit()
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(gemini_usage)")}
+    if cols and "cost_usd" not in cols:  # v4
+        conn.execute("ALTER TABLE gemini_usage ADD COLUMN cost_usd REAL NOT NULL DEFAULT 0")
+        conn.commit()
 
 
 def init_schema(conn: sqlite3.Connection) -> None:

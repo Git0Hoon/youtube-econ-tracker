@@ -7,7 +7,7 @@
 
 ## 흐름
 1. 새 영상 감지 (YouTube Data API, 채널 업로드 재생목록)
-2. Gemini API로 영상 분석 (공개 영상만, 무료 등급 하루 영상 8시간 한도)
+2. Gemini API로 영상 분석 (공개 영상만, 유료 Tier 1, 하루 비용 상한)
 3. `data/tracker.db`에 저장
 4. Claude가 분석 리포트 작성
 5. 기한이 지난 전망을 판정해 채널별 적중률 집계
@@ -32,7 +32,7 @@
 - `tickers`, `video_tickers` 언급 종목과 언급 맥락
 - `predictions` 전망 (대상, 지표, 방향, 목표값, **기한·판정 기준 필수**)
 - `outcomes` 판정 (적중/빗나감/판정불가)
-- `gemini_usage` 일일 영상 처리 시간
+- `gemini_usage` 일일 영상 처리 시간과 추정 비용(`cost_usd`)
 - `channel_hit_rate` (뷰) 채널별 적중률
 
 ## 새 영상 감지 규칙
@@ -56,8 +56,13 @@ API 쿼터는 채널당 실행 1회에 보통 1~2 units (하루 한도 10,000).
 설정은 `config/channels.json`의 `analysis` (기본 `gemini-3.8-flash`, 503이면 `gemini-3.6-flash`, 저해상도).
 
 - **순서**: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌며 각 채널의 최신 영상을 하나씩.
-- **한도**: 하루 영상 8시간(태평양 시간 자정 리셋). 성공한 요청의 영상 길이를 `gemini_usage`에 더하고,
-  남은 한도에 안 들어가는 영상은 `deferred_quota`로 다음 날에. 429가 오면 그날은 중단.
+- **한도(2026-12-11, 유료 Tier 1)**: 하루 비용 상한 `daily_budget_usd`(태평양 시간 자정 리셋).
+  성공한 요청의 영상 길이와 비용(응답 `usageMetadata` 토큰 × `prices` 단가표, 날짜별 단가)을 `gemini_usage`에 더하고,
+  다음 영상의 예상 비용(영상 1초당 `est_tokens_per_second` 토큰)이 남은 상한에 안 들어가면 `deferred_quota`로 다음 날에.
+  `daily_video_seconds`를 숫자로 두면 영상 길이 한도도 건다(null이면 없음).
+  429는 분당 한도일 수 있어 30·60·120초 기다려 다시 시도하고, 그래도 429면 그날은 중단.
+  밀린 영상 일괄 처리: `python scripts/analyze_videos.py --only-deferred --budget 8` (그날 상한 대신 이번 실행 금액).
+  단가 출처: https://ai.google.dev/gemini-api/docs/pricing (3.8/3.6 Flash: 2026-12-31까지 입력 $0.75·출력 $3.75, 2027-01-01부터 $1.50·$7.50 / 100만 토큰).
 - **저장**: 요약·원본 응답·모델 버전 → `analyses`, 주장과 근거 평가 → `claims`
   (팩트체크는 리포트 단계, 확인 가능한 주장은 `factcheck_note='확인 필요'`),
   전망 → `predictions` (기한·판정 기준 필수, 스키마 제약을 어기면 버림. 조건부 전망은 전제를 `condition_text`에 따로 두고, 기한까지 조건이 안 맞으면 판정 불가), 종목 → `tickers`/`video_tickers` (맥락과 어조만).

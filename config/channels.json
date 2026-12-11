@@ -14,7 +14,18 @@
   "analysis": {
     "model": "gemini-3.8-flash",
     "fallback_models": ["gemini-3.6-flash"],
-    "daily_video_seconds": 28800,
+    "daily_video_seconds": null,
+    "daily_budget_usd": 2.0,
+    "prices": {
+      "gemini-3.8-flash": [{"from": "2026-01-01", "input": 0.75, "output": 3.75},
+                           {"from": "2027-01-01", "input": 1.50, "output": 7.50}],
+      "gemini-3.6-flash": [{"from": "2026-01-01", "input": 0.75, "output": 3.75},
+                           {"from": "2027-01-01", "input": 1.50, "output": 7.50}]
+    },
+    "est_tokens_per_second": 92,
+    "est_output_tokens": 6000,
+    "rate_limit_retries": 3,
+    "rate_limit_wait_seconds": 30,
     "media_resolution": "MEDIA_RESOLUTION_LOW",
     "retries_per_model": 2,
     "retry_wait_seconds": 20

@@ -130,7 +130,8 @@ CREATE TABLE IF NOT EXISTS outcomes (
 CREATE TABLE IF NOT EXISTS gemini_usage (
     usage_date     TEXT PRIMARY KEY,                     -- YYYY-MM-DD (Pacific 기준 리셋)
     video_seconds  INTEGER NOT NULL DEFAULT 0,
-    requests       INTEGER NOT NULL DEFAULT 0
+    requests       INTEGER NOT NULL DEFAULT 0,
+    cost_usd       REAL NOT NULL DEFAULT 0                -- v4: 유료 등급 추정 비용(달러)
 );
 
 -- 발행한 리포트 (다음 리포트는 cutoff_at 이후 분석분만 다룸)
@@ -159,3 +160,4 @@ GROUP BY c.channel_id;
 INSERT OR IGNORE INTO schema_version(version) VALUES (1);
 INSERT OR IGNORE INTO schema_version(version) VALUES (2);
 INSERT OR IGNORE INTO schema_version(version) VALUES (3);
+INSERT OR IGNORE INTO schema_version(version) VALUES (4);

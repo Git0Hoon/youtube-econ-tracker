@@ -12,8 +12,9 @@
 ## 1. 새 영상 감지
 `python scripts/detect_videos.py`
 
-## 2. Gemini 분석 (무료 한도: 공개 영상만, 하루 영상 8시간)
-`python scripts/analyze_videos.py` — 순번제와 한도 처리는 스크립트가 한다. 429가 나면 그날은 멈추고 남은 영상은 다음 날로.
+## 2. Gemini 분석 (유료 Tier 1: 공개 영상만, 하루 비용 상한 `config/channels.json`의 `analysis.daily_budget_usd`)
+`python scripts/analyze_videos.py` — 순번제와 비용 상한은 스크립트가 한다. 429는 백오프로 재시도하고, 계속 나면 그날은 멈추고 남은 영상은 다음 날로.
+마무리 보고의 '사용 한도'에는 분석 시간과 그날 쓴 비용(달러)을 쓴다.
 
 ## 3. 팩트체크
 - 직전 리포트 이후 분석분과 이월분 중 `factcheck_status='not_checked' AND factcheck_note='확인 필요'`인 주장을 본다.

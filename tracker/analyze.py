@@ -1,8 +1,10 @@
 """3단계: 대기 영상을 Gemini에 유튜브 URL로 보내 구조화 분석을 받아 DB에 저장.
 
-- 무료 등급 한도: 공개 영상만, 하루 영상 8시간(daily_video_seconds). 날짜는 태평양 시간 기준.
-  gemini_usage에 성공한 요청의 영상 길이를 더하고, 다음 영상이 남은 한도에 안 들어가면
-  deferred_quota로 표시해 다음 날로 넘긴다. 429(한도 초과)가 오면 그날은 바로 멈춘다.
+- 유료 등급(Tier 1, 2026-12-11~): 공개 영상만. 하루 비용 상한(daily_budget_usd)으로 관리한다.
+  날짜는 태평양 시간 기준. 성공한 요청의 영상 길이와 비용(usageMetadata 토큰 × 단가표)을
+  gemini_usage에 더하고, 다음 영상의 예상 비용이 남은 상한에 안 들어가면 deferred_quota로
+  다음 날에 넘긴다. daily_video_seconds를 정하면 영상 길이 한도도 함께 건다(null이면 없음).
+- 429는 분당 한도일 수 있어 백오프로 몇 번 다시 시도하고, 그래도 429면 그날은 멈춘다.
 - 우선순위: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌아가며 각 채널의 최신 영상을 하나씩.
 - 종목은 언급 맥락과 화자의 어조만 기록한다. 추천·매매 권유는 만들지 않는다.
 - 팩트체크는 이 단계에서 하지 않는다(factcheck_status = not_checked). 리포트 단계에서 한다.
@@ -42,10 +44,17 @@ class GeminiUnavailable(Exception):
 class Settings:
     model: str = "gemini-3.8-flash"
     fallback_models: list = field(default_factory=lambda: ["gemini-3.6-flash"])
-    daily_video_seconds: int = 28800
+    daily_video_seconds: int | None = None
+    daily_budget_usd: float | None = 2.0
+    # 모델 이름 접두어 → [{"from": 날짜, "input": $/1M, "output": $/1M}] (from이 늦은 것 우선)
+    prices: dict = field(default_factory=dict)
+    est_tokens_per_second: float = 92.0    # 저해상도 영상+오디오 실측 평균
+    est_output_tokens: int = 6000          # 출력+생각 토큰 넉넉히
     media_resolution: str = "MEDIA_RESOLUTION_LOW"
     retries_per_model: int = 2
     retry_wait_seconds: int = 20
+    rate_limit_retries: int = 3            # 429 재시도 횟수 (대기 30, 60, 120초)
+    rate_limit_wait_seconds: int = 30
 
     @classmethod
     def from_config(cls, path=db.CHANNELS_CONFIG) -> "Settings":
@@ -219,16 +228,51 @@ def usage_date(now: datetime | None = None) -> str:
     return (now or datetime.now(PACIFIC)).astimezone(PACIFIC).date().isoformat()
 
 
+def price_for(s: Settings, model: str, day: str) -> dict | None:
+    """그날 적용되는 단가. 가장 긴 접두어가 맞는 모델, 그 안에서 from <= day 중 가장 늦은 것."""
+    keys = sorted((k for k in s.prices if model.startswith(k)), key=len, reverse=True)
+    if not keys:
+        return None
+    rows = [r for r in s.prices[keys[0]] if r["from"] <= day]
+    return max(rows, key=lambda r: r["from"]) if rows else None
+
+
+def _fallback_price(s: Settings, day: str) -> dict:
+    """모르는 모델이면 단가표에서 가장 비싼 값으로 계산(과소 추정 방지)."""
+    rows = [r for v in s.prices.values() for r in v if r["from"] <= day] or [{"input": 0, "output": 0}]
+    return {"input": max(r["input"] for r in rows), "output": max(r["output"] for r in rows)}
+
+
+def cost_usd(s: Settings, model: str, day: str, usage: dict) -> float:
+    p = price_for(s, model, day) or _fallback_price(s, day)
+    inp = usage.get("promptTokenCount", 0)
+    out = usage.get("candidatesTokenCount", 0) + usage.get("thoughtsTokenCount", 0)
+    return (inp * p["input"] + out * p["output"]) / 1e6
+
+
+def estimate_cost(s: Settings, day: str, seconds: int) -> float:
+    usage = {"promptTokenCount": int(seconds * s.est_tokens_per_second) + 600,
+             "candidatesTokenCount": s.est_output_tokens}
+    return cost_usd(s, s.model, day, usage)
+
+
+def used_cost(conn: sqlite3.Connection, day: str) -> float:
+    r = conn.execute("SELECT cost_usd FROM gemini_usage WHERE usage_date=?", (day,)).fetchone()
+    return r[0] if r else 0.0
+
+
 def used_seconds(conn: sqlite3.Connection, day: str) -> int:
     r = conn.execute("SELECT video_seconds FROM gemini_usage WHERE usage_date=?", (day,)).fetchone()
     return r[0] if r else 0
 
 
-def add_usage(conn: sqlite3.Connection, day: str, seconds: int) -> None:
+def add_usage(conn: sqlite3.Connection, day: str, seconds: int, cost: float = 0.0) -> None:
     conn.execute(
-        """INSERT INTO gemini_usage(usage_date, video_seconds, requests) VALUES (?,?,1)
+        """INSERT INTO gemini_usage(usage_date, video_seconds, requests, cost_usd) VALUES (?,?,1,?)
            ON CONFLICT(usage_date) DO UPDATE SET video_seconds = video_seconds + excluded.video_seconds,
-                                                 requests = requests + 1""", (day, seconds))
+                                                 requests = requests + 1,
+                                                 cost_usd = cost_usd + excluded.cost_usd""",
+        (day, seconds, cost))
 
 
 def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None) -> list[sqlite3.Row]:
@@ -242,7 +286,7 @@ def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None) -> list[
             WHERE v.analysis_status IN ('pending','deferred_quota') AND c.active = 1
               AND v.privacy_status = 'public'
             ORDER BY v.published_at DESC""").fetchall()
-    if video_ids:
+    if video_ids is not None:
         rows = [r for r in rows if r["video_id"] in video_ids]
     by_ch: dict[str, list] = {}
     for r in rows:
@@ -357,13 +401,16 @@ class Result:
     model: str | None = None
     note: str | None = None
     counts: dict | None = None
+    cost: float = 0.0
 
 
 def request(video: sqlite3.Row, s: Settings, call: Call, sleep=time.sleep) -> tuple[str, dict]:
     body = build_body(video, s)
     last = ""
+    limited = 0
     for model in [s.model, *s.fallback_models]:
-        for attempt in range(s.retries_per_model):
+        attempt = 0
+        while attempt < s.retries_per_model:
             try:
                 code, resp = call(model, body)
             except (urllib.error.URLError, TimeoutError, OSError) as e:
@@ -371,12 +418,17 @@ def request(video: sqlite3.Row, s: Settings, call: Call, sleep=time.sleep) -> tu
             if code == 200:
                 return model, resp
             msg = resp.get("error", {}).get("message", "")[:300]
-            if code == 429:
-                raise QuotaExceeded(msg)
+            if code == 429:  # 분당 한도면 기다리면 풀림. 계속 429면 그날 한도로 보고 중단
+                if limited >= s.rate_limit_retries:
+                    raise QuotaExceeded(msg)
+                sleep(s.rate_limit_wait_seconds * 2 ** limited)
+                limited += 1
+                continue
             if code in (0, 500, 502, 503, 504):
                 last = f"{model} {code}: {msg}"
-                if attempt + 1 < s.retries_per_model:
-                    sleep(s.retry_wait_seconds * (attempt + 1))
+                attempt += 1
+                if attempt < s.retries_per_model:
+                    sleep(s.retry_wait_seconds * attempt)
                 continue
             if code == 404:     # 모델 없음 → 다음 모델
                 last = f"{model} 404: {msg}"
@@ -387,18 +439,32 @@ def request(video: sqlite3.Row, s: Settings, call: Call, sleep=time.sleep) -> tu
 
 def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_call,
         limit: int | None = None, video_ids: list[str] | None = None, dry_run: bool = False,
-        now: datetime | None = None, sleep=time.sleep, log=print) -> list[Result]:
+        now: datetime | None = None, sleep=time.sleep, log=print,
+        budget_usd: float | None = None) -> list[Result]:
+    """budget_usd를 주면 그날 상한 대신 '이번 실행에서 쓸 금액'으로 쓴다(밀린 영상 일괄 처리용)."""
     s = s or Settings.from_config()
     day = usage_date(now)
     used = used_seconds(conn, day)
+    if budget_usd is not None:
+        budget, spent = budget_usd, 0.0
+    else:
+        budget, spent = s.daily_budget_usd, used_cost(conn, day)
+    if not dry_run:  # 지난 실행이 중간에 끊겨 'analyzing'에 남은 영상 되살리기
+        conn.execute("UPDATE videos SET analysis_status='pending' WHERE analysis_status='analyzing'")
+        conn.commit()
     results: list[Result] = []
     for v in queue(conn, video_ids):
         if limit is not None and sum(r.status in ("done", "failed", "planned") for r in results) >= limit:
             break
         r = Result(v["video_id"], v["channel_name"], v["title"], "planned")
         dur = v["duration_seconds"] or 0
-        if used + dur > s.daily_video_seconds:
-            r.status, r.note = "deferred_quota", f"오늘 {used // 60}분 사용, 남은 한도 부족"
+        est = estimate_cost(s, day, dur)
+        over_time = s.daily_video_seconds is not None and used + dur > s.daily_video_seconds
+        over_cost = budget is not None and spent + est > budget
+        if over_time or over_cost:
+            r.status = "deferred_quota"
+            r.note = (f"비용 상한 ${budget:.2f} 중 ${spent:.2f} 사용, 예상 ${est:.2f}" if over_cost
+                      else f"오늘 {used // 60}분 사용, 남은 한도 부족")
             if not dry_run:
                 conn.execute("UPDATE videos SET analysis_status='deferred_quota', status_note=? "
                              "WHERE video_id=?", (r.note, v["video_id"]))
@@ -407,6 +473,8 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
             continue
         if dry_run:
             used += dur
+            spent += est
+            r.note = f"예상 ${est:.2f}"
             results.append(r)
             continue
         log(f"분석 중: [{v['channel_name']}] {v['title'][:50]} ({dur // 60}분)")
@@ -436,9 +504,12 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
             results.append(r)
             continue
         # 성공한 요청은 결과 해석과 무관하게 한도에 반영
-        add_usage(conn, day, dur)
-        used += dur
         r.model = resp.get("modelVersion") or model
+        cost = cost_usd(s, r.model, day, resp.get("usageMetadata", {}))
+        add_usage(conn, day, dur, cost)
+        used += dur
+        spent += cost
+        r.cost = cost
         try:
             data = parse_response(resp)
             r.counts = store(conn, v, r.model, data, resp)
@@ -447,7 +518,7 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
             r.status = "done"
         except (KeyError, IndexError, ValueError, TypeError) as e:
             conn.rollback()
-            add_usage(conn, day, dur)  # rollback으로 지워진 사용량 다시 기록
+            add_usage(conn, day, dur, cost)  # rollback으로 지워진 사용량 다시 기록
             conn.execute("UPDATE videos SET analysis_status='failed', status_note=? WHERE video_id=?",
                          (f"응답 해석 실패: {e}"[:300], v["video_id"]))
             r.status, r.note = "failed", f"응답 해석 실패: {e}"
