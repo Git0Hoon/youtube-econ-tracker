@@ -6,15 +6,15 @@
 ## 0. 준비
 - 작업 브랜치는 항상 `claude/daily-reports`. 원격에 있으면 받아서 `origin/main`을 병합하고, 없으면 `origin/main`에서 만든다.
   (전날 DB가 이 브랜치에 쌓이므로 main만 보고 시작하면 같은 영상을 또 분석하게 된다.)
-- `GEMINI_API_KEY`, `YOUTUBE_API_KEY`가 없으면 추측하거나 대체하지 말고, 없다고 보고하고 멈춘다.
+- `GEMINI_FREE_API_KEY`(무료 등급 Gemini 키), `YOUTUBE_API_KEY`가 없으면 추측하거나 대체하지 말고, 없다고 보고하고 멈춘다.
 - `python -m unittest discover -s tests`가 실패하면 진행하지 말고 보고한다.
 
 ## 1. 새 영상 감지
 `python scripts/detect_videos.py`
 
-## 2. Gemini 분석 (유료 Tier 1: 공개 영상만, 하루 비용 상한 `config/channels.json`의 `analysis.daily_budget_usd`)
-`python scripts/analyze_videos.py` — 순번제와 비용 상한은 스크립트가 한다. 429는 백오프로 재시도하고, 계속 나면 그날은 멈추고 남은 영상은 다음 날로.
-마무리 보고의 '사용 한도'에는 분석 시간과 그날 쓴 비용(달러)을 쓴다.
+## 2. Gemini 분석 (무료 등급 키: 공개 영상만, 하루 영상 8시간)
+`python scripts/analyze_videos.py` — 무료 키 `GEMINI_FREE_API_KEY`를 쓴다. 없으면 스크립트가 멈추니, 유료 키(`GEMINI_API_KEY`, 결제 연결됨)로 대신 돌리지 말고 없다고 보고한다(2026-12-11 사용자 결정).
+순서(SBS 외 5채널 → SBS Biz → SBS 뉴스)와 8시간 한도는 스크립트가 한다. 429는 백오프로 재시도하고, 계속 나면 그날은 멈추고 남은 영상은 다음 날로.
 
 ## 3. 팩트체크
 - 직전 리포트 이후 분석분과 이월분 중 `factcheck_status='not_checked' AND factcheck_note='확인 필요'`인 주장을 본다.

@@ -128,7 +128,7 @@ CREATE TABLE IF NOT EXISTS outcomes (
 
 -- Gemini 무료 등급 일일 사용량 (영상 8시간/일)
 CREATE TABLE IF NOT EXISTS gemini_usage (
-    usage_date     TEXT PRIMARY KEY,                     -- YYYY-MM-DD (Pacific 기준 리셋)
+    usage_date     TEXT PRIMARY KEY,                     -- YYYY-MM-DD (Pacific 기준 리셋), 무료 키 외에는 'YYYY-MM-DD/키이름'
     video_seconds  INTEGER NOT NULL DEFAULT 0,
     requests       INTEGER NOT NULL DEFAULT 0,
     cost_usd       REAL NOT NULL DEFAULT 0                -- v4: 유료 등급 추정 비용(달러)

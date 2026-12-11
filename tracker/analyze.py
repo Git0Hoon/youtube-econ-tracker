@@ -1,11 +1,14 @@
 """3단계: 대기 영상을 Gemini에 유튜브 URL로 보내 구조화 분석을 받아 DB에 저장.
 
-- 유료 등급(Tier 1, 2026-12-11~): 공개 영상만. 하루 비용 상한(daily_budget_usd)으로 관리한다.
-  날짜는 태평양 시간 기준. 성공한 요청의 영상 길이와 비용(usageMetadata 토큰 × 단가표)을
-  gemini_usage에 더하고, 다음 영상의 예상 비용이 남은 상한에 안 들어가면 deferred_quota로
-  다음 날에 넘긴다. daily_video_seconds를 정하면 영상 길이 한도도 함께 건다(null이면 없음).
+- 일일 실행은 무료 등급 키(api_key_env, 기본 GEMINI_FREE_API_KEY): 공개 영상만, 하루 영상 8시간
+  (daily_video_seconds). 결제 연결된 유료 키(GEMINI_API_KEY)는 밀린 영상 일괄 처리처럼 사용자가
+  정한 경우에만 --paid --budget으로 쓴다(2026-12-11 결정). 날짜는 태평양 시간 기준.
+  성공한 요청의 영상 길이와 추정 비용(usageMetadata 토큰 × 단가표)을 gemini_usage에 더하고,
+  다음 영상이 남은 한도(시간 또는 daily_budget_usd)에 안 들어가면 deferred_quota로 다음 날에.
 - 429는 분당 한도일 수 있어 백오프로 몇 번 다시 시도하고, 그래도 429면 그날은 멈춘다.
-- 우선순위: 채널별 순번제. 가장 오래전에 분석된 채널부터 돌아가며 각 채널의 최신 영상을 하나씩.
+- 우선순위: channel_priority(작을수록 먼저, 기본 0) 묶음 순서. 같은 묶음 안에서는 채널별 순번제:
+  가장 오래전에 분석된 채널부터 돌아가며 각 채널의 최신 영상을 하나씩.
+  현재 SBS 외 5채널(0) → SBS Biz(1) → SBS 뉴스(2) (사용자 결정 2026-12-11).
 - 종목은 언급 맥락과 화자의 어조만 기록한다. 추천·매매 권유는 만들지 않는다.
 - 팩트체크는 이 단계에서 하지 않는다(factcheck_status = not_checked). 리포트 단계에서 한다.
 """
@@ -44,8 +47,10 @@ class GeminiUnavailable(Exception):
 class Settings:
     model: str = "gemini-3.8-flash"
     fallback_models: list = field(default_factory=lambda: ["gemini-3.6-flash"])
-    daily_video_seconds: int | None = None
-    daily_budget_usd: float | None = 2.0
+    api_key_env: str = "GEMINI_FREE_API_KEY"
+    daily_video_seconds: int | None = 28800
+    daily_budget_usd: float | None = None
+    channel_priority: dict = field(default_factory=dict)  # channel_id → 묶음 번호(작을수록 먼저)
     # 모델 이름 접두어 → [{"from": 날짜, "input": $/1M, "output": $/1M}] (from이 늦은 것 우선)
     prices: dict = field(default_factory=dict)
     est_tokens_per_second: float = 92.0    # 저해상도 영상+오디오 실측 평균
@@ -62,10 +67,10 @@ class Settings:
         return cls(**{k: v for k, v in cfg.items() if k in cls.__dataclass_fields__})
 
 
-def http_call(model: str, body: dict) -> tuple[int, dict]:
-    key = os.environ.get("GEMINI_API_KEY")
+def http_call(model: str, body: dict, key_env: str = "GEMINI_FREE_API_KEY") -> tuple[int, dict]:
+    key = os.environ.get(key_env)
     if not key:
-        raise RuntimeError("GEMINI_API_KEY 환경변수가 없습니다.")
+        raise RuntimeError(f"{key_env} 환경변수가 없습니다.")
     req = urllib.request.Request(
         API.format(model=model), data=json.dumps(body).encode(), method="POST",
         headers={"Content-Type": "application/json", "x-goog-api-key": key})
@@ -256,6 +261,12 @@ def estimate_cost(s: Settings, day: str, seconds: int) -> float:
     return cost_usd(s, s.model, day, usage)
 
 
+def usage_key(s: Settings, day: str) -> str:
+    """gemini_usage 행 이름. 무료 키는 날짜 그대로, 다른 키는 '날짜/키이름'으로 따로 센다
+    (유료 키로 쓴 시간이 무료 키의 하루 8시간을 깎지 않게)."""
+    return day if s.api_key_env == "GEMINI_FREE_API_KEY" else f"{day}/{s.api_key_env}"
+
+
 def used_cost(conn: sqlite3.Connection, day: str) -> float:
     r = conn.execute("SELECT cost_usd FROM gemini_usage WHERE usage_date=?", (day,)).fetchone()
     return r[0] if r else 0.0
@@ -275,7 +286,8 @@ def add_usage(conn: sqlite3.Connection, day: str, seconds: int, cost: float = 0.
         (day, seconds, cost))
 
 
-def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None) -> list[sqlite3.Row]:
+def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None,
+          priority: dict | None = None) -> list[sqlite3.Row]:
     """채널별 순번제 순서의 분석 대기열.
     채널 순서: 마지막 분석이 오래된(또는 없는) 채널부터. 채널 안: 최신 영상부터."""
     rows = conn.execute(
@@ -291,15 +303,13 @@ def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None) -> list[
     by_ch: dict[str, list] = {}
     for r in rows:
         by_ch.setdefault(r["channel_id"], []).append(r)
-    order = sorted(by_ch, key=lambda c: (by_ch[c][0]["last_analyzed"] or "", c))
-    out, i = [], 0
-    while any(by_ch.values()):
-        for c in order:
-            if i < len(by_ch[c]):
-                out.append(by_ch[c][i])
-        i += 1
-        if all(i >= len(v) for v in by_ch.values()):
-            break
+    priority = priority or {}
+    out = []
+    for tier in sorted({priority.get(c, 0) for c in by_ch}):
+        group = {c: v for c, v in by_ch.items() if priority.get(c, 0) == tier}
+        order = sorted(group, key=lambda c: (group[c][0]["last_analyzed"] or "", c))
+        for i in range(max(len(v) for v in group.values())):
+            out.extend(group[c][i] for c in order if i < len(group[c]))
     return out
 
 
@@ -443,17 +453,20 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
         budget_usd: float | None = None) -> list[Result]:
     """budget_usd를 주면 그날 상한 대신 '이번 실행에서 쓸 금액'으로 쓴다(밀린 영상 일괄 처리용)."""
     s = s or Settings.from_config()
+    if call is http_call:
+        call = lambda m, b: http_call(m, b, s.api_key_env)  # noqa: E731
     day = usage_date(now)
-    used = used_seconds(conn, day)
+    ukey = usage_key(s, day)
+    used = used_seconds(conn, ukey)
     if budget_usd is not None:
         budget, spent = budget_usd, 0.0
     else:
-        budget, spent = s.daily_budget_usd, used_cost(conn, day)
+        budget, spent = s.daily_budget_usd, used_cost(conn, ukey)
     if not dry_run:  # 지난 실행이 중간에 끊겨 'analyzing'에 남은 영상 되살리기
         conn.execute("UPDATE videos SET analysis_status='pending' WHERE analysis_status='analyzing'")
         conn.commit()
     results: list[Result] = []
-    for v in queue(conn, video_ids):
+    for v in queue(conn, video_ids, s.channel_priority):
         if limit is not None and sum(r.status in ("done", "failed", "planned") for r in results) >= limit:
             break
         r = Result(v["video_id"], v["channel_name"], v["title"], "planned")
@@ -506,7 +519,7 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
         # 성공한 요청은 결과 해석과 무관하게 한도에 반영
         r.model = resp.get("modelVersion") or model
         cost = cost_usd(s, r.model, day, resp.get("usageMetadata", {}))
-        add_usage(conn, day, dur, cost)
+        add_usage(conn, ukey, dur, cost)
         used += dur
         spent += cost
         r.cost = cost
@@ -518,7 +531,7 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
             r.status = "done"
         except (KeyError, IndexError, ValueError, TypeError) as e:
             conn.rollback()
-            add_usage(conn, day, dur, cost)  # rollback으로 지워진 사용량 다시 기록
+            add_usage(conn, ukey, dur, cost)  # rollback으로 지워진 사용량 다시 기록
             conn.execute("UPDATE videos SET analysis_status='failed', status_note=? WHERE video_id=?",
                          (f"응답 해석 실패: {e}"[:300], v["video_id"]))
             r.status, r.note = "failed", f"응답 해석 실패: {e}"

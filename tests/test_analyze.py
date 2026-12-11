@@ -154,6 +154,27 @@ class AnalyzeTest(unittest.TestCase):
         res = self.run_(call, budget_usd=1.0)
         self.assertEqual([r.status for r in res], ["done", "done"])
 
+    def test_priority_tiers_before_round_robin(self):
+        self.s.channel_priority = {CH[1]: 1, CH[2]: 2}
+        self.add("c0", CH[2], "2026-12-05T00:00:00Z")
+        self.add("b0", CH[1], "2026-12-05T00:00:00Z")
+        self.add("a0", CH[0], "2026-12-01T00:00:00Z")
+        self.add("a1", CH[0], "2026-12-02T00:00:00Z")
+        self.add("b1", CH[1], "2026-12-04T00:00:00Z")
+        order = [r["video_id"] for r in analyze.queue(self.conn, None, self.s.channel_priority)]
+        self.assertEqual(order, ["a1", "a0", "b0", "b1", "c0"])
+
+    def test_paid_key_usage_counted_separately(self):
+        self.add("a", CH[0], "2026-12-04T00:00:00Z")
+        self.s.api_key_env = "GEMINI_API_KEY"
+        self.run_(FakeGemini())
+        self.assertEqual(analyze.used_seconds(self.conn, "2026-12-05"), 0)
+        self.assertEqual(analyze.used_seconds(self.conn, "2026-12-05/GEMINI_API_KEY"), 600)
+
+    def test_default_uses_free_key_env(self):
+        s = analyze.Settings.from_config()
+        self.assertEqual((s.api_key_env, s.daily_video_seconds), ("GEMINI_FREE_API_KEY", 28800))
+
     def test_stuck_analyzing_is_retried(self):
         self.add("a", CH[0], "2026-12-04T00:00:00Z", status="analyzing")
         self.assertEqual(self.run_(FakeGemini())[0].status, "done")
