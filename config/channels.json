@@ -17,6 +17,7 @@
     "api_key_env": "GEMINI_FREE_API_KEY",
     "daily_video_seconds": 28800,
     "daily_budget_usd": null,
+    "max_age_hours": 36,
     "channel_priority": {"UCbMjg2EvXs_RUGW-KrdM3pw": 1, "UCkinYTS9IHqOEwR1Sze2JTw": 2},
     "prices": {
       "gemini-3.8-flash": [{"from": "2026-01-01", "input": 0.75, "output": 3.75},

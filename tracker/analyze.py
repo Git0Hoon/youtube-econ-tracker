@@ -9,6 +9,8 @@
 - 우선순위: channel_priority(작을수록 먼저, 기본 0) 묶음 순서. 같은 묶음 안에서는 채널별 순번제:
   가장 오래전에 분석된 채널부터 돌아가며 각 채널의 최신 영상을 하나씩.
   현재 SBS 외 5채널(0) → SBS Biz(1) → SBS 뉴스(2) (사용자 결정 2026-12-11).
+- 새로 올라오는 영상만: max_age_hours(36)보다 오래 전에 올라온 대기 영상은 실행 때
+  skipped_filter(status_note='stale')로 넘긴다. 8시간에 못 든 영상은 다음 날로 밀리지 않고 버려진다.
 - 종목은 언급 맥락과 화자의 어조만 기록한다. 추천·매매 권유는 만들지 않는다.
 - 팩트체크는 이 단계에서 하지 않는다(factcheck_status = not_checked). 리포트 단계에서 한다.
 """
@@ -50,7 +52,8 @@ class Settings:
     api_key_env: str = "GEMINI_FREE_API_KEY"
     daily_video_seconds: int | None = 28800
     daily_budget_usd: float | None = None
-    channel_priority: dict = field(default_factory=dict)  # channel_id → 묶음 번호(작을수록 먼저)
+    channel_priority: dict = field(default_factory=dict)
+    max_age_hours: int | None = 36   # 이보다 오래 전에 올라온 대기 영상은 분석 안 함(skipped_filter, stale)  # channel_id → 묶음 번호(작을수록 먼저)
     # 모델 이름 접두어 → [{"from": 날짜, "input": $/1M, "output": $/1M}] (from이 늦은 것 우선)
     prices: dict = field(default_factory=dict)
     est_tokens_per_second: float = 92.0    # 저해상도 영상+오디오 실측 평균
@@ -286,6 +289,19 @@ def add_usage(conn: sqlite3.Connection, day: str, seconds: int, cost: float = 0.
         (day, seconds, cost))
 
 
+def skip_stale(conn: sqlite3.Connection, s: Settings, now: datetime | None = None) -> int:
+    """새로 올라오는 영상만 분석(사용자 결정 2026-12-11): 오래된 대기 영상은 건너뜀으로 표시."""
+    if s.max_age_hours is None:
+        return 0
+    cutoff = ((now or datetime.now(PACIFIC)).astimezone(ZoneInfo("UTC"))
+              - timedelta(hours=s.max_age_hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cur = conn.execute(
+        "UPDATE videos SET analysis_status='skipped_filter', status_note='stale' "
+        "WHERE analysis_status IN ('pending','deferred_quota') AND published_at < ?", (cutoff,))
+    conn.commit()
+    return cur.rowcount
+
+
 def queue(conn: sqlite3.Connection, video_ids: list[str] | None = None,
           priority: dict | None = None) -> list[sqlite3.Row]:
     """채널별 순번제 순서의 분석 대기열.
@@ -462,6 +478,10 @@ def run(conn: sqlite3.Connection, s: Settings | None = None, call: Call = http_c
         budget, spent = budget_usd, 0.0
     else:
         budget, spent = s.daily_budget_usd, used_cost(conn, ukey)
+    if not dry_run and not video_ids:
+        n = skip_stale(conn, s, now)
+        if n:
+            log(f"{s.max_age_hours}시간보다 오래된 대기 영상 {n}개 건너뜀")
     if not dry_run:  # 지난 실행이 중간에 끊겨 'analyzing'에 남은 영상 되살리기
         conn.execute("UPDATE videos SET analysis_status='pending' WHERE analysis_status='analyzing'")
         conn.commit()
