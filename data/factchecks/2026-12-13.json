@@ -1,0 +1,155 @@
+[
+ {
+  "claim_id": 1415,
+  "status": "true",
+  "note": "SNE리서치 2026년 1~10월 중국 제외 전기차 배터리 사용량에서 중국 업체 점유율 57.1%(전년 44.3%), 한국 3사는 25.5%로 하락.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261204100709"
+  ]
+ },
+ {
+  "claim_id": 1416,
+  "status": "mostly_true",
+  "note": "1~3분기 북미 ESS 배터리에서 LG에너지솔루션·삼성SDI 합산 점유율 20.9%(전년 13.4%). 3사가 아니라 2사 합계이고 SK온 수치는 따로 없음.",
+  "sources": [
+   "https://www.mt.co.kr/article/2026120710534760407"
+  ]
+ },
+ {
+  "claim_id": 1402,
+  "status": "true",
+  "note": "WCPFC에서 한국 대형 참다랑어 쿼터가 연 501톤에서 881톤으로 380톤(75.8%) 늘었고 2027~2028년부터 적용.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026120609192024809"
+  ]
+ },
+ {
+  "claim_id": 1399,
+  "status": "mostly_true",
+  "note": "엘니뇨로 페루 북중부 2차 멸치 어기가 10월 공식 취소됐고 이후에도 조업 중단이 이어짐. '사실상 중단'은 맞지만 영구 중단은 아님.",
+  "sources": [
+   "https://www.seafoodsource.com/news/peru-officially-cancels-the-second-anchovy-season-of-2026"
+  ]
+ },
+ {
+  "claim_id": 1400,
+  "status": "mostly_true",
+  "note": "페루는 세계 어분·어유 공급의 최대 20%를 차지하고 IFFO는 2026년 공급이 10년 내 최저 수준으로 줄 것으로 봄. 양식 수산물 가격 급등은 전망.",
+  "sources": [
+   "https://www.seafoodsource.com/news/peru-officially-cancels-the-second-anchovy-season-of-2026"
+  ]
+ },
+ {
+  "claim_id": 1396,
+  "status": "true",
+  "note": "WMO는 이번 엘니뇨를 1950년 이후 가장 강한 기록적 수준으로 평가하고 최소 2027년 3월까지 이어질 것으로 봄.",
+  "sources": [
+   "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+  ]
+ },
+ {
+  "claim_id": 1397,
+  "status": "mostly_true",
+  "note": "코페르니쿠스는 2026년 11월이 산업화 이전 대비 처음으로 월평균 2도를 넘은 달이라고 발표. 일평균 2도 초과일 자체는 이전에도 있었다는 보도가 있어 '최초의 날'은 표현 차이.",
+  "sources": [
+   "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+  ]
+ },
+ {
+  "claim_id": 1395,
+  "status": "mostly_true",
+  "note": "12월 2일 성산 25.4도, 5일 제주 25.2도로 12월 역대 최고 확인. 25.4도는 제주시가 아니라 성산이고 대구 20.8도는 확인 못 함.",
+  "sources": [
+   "https://www.fnnews.com/news/202612061059598054"
+  ]
+ },
+ {
+  "claim_id": 1398,
+  "status": "true",
+  "note": "COP31은 화석연료 감축 로드맵을 담은 합의 없이 끝남.",
+  "sources": [
+   "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen"
+  ]
+ },
+ {
+  "claim_id": 1385,
+  "status": "true",
+  "note": "12/2 국회 통과: 실거주 1세대 1주택 기본공제 12억→14억, 비거주 1주택은 정부 원안 9억 대신 12억 유지.",
+  "sources": [
+   "https://inews24.com/view/2033213",
+   "https://news.mtn.co.kr/news-detail/2026090114335042821"
+  ]
+ },
+ {
+  "claim_id": 1387,
+  "status": "true",
+  "note": "세부담 상한을 150%에서 200%로 올리려던 원안이 철회돼 150% 유지.",
+  "sources": [
+   "https://news.mtn.co.kr/news-detail/2026090114335042821"
+  ]
+ },
+ {
+  "claim_id": 1389,
+  "status": "mostly_true",
+  "note": "국회 심사에서 박물관 운영업과 의료 관련 9개 업종이 추가됐음. 병·의원은 원안에서 빠질 뻔했다가 필수의료 요건을 갖춘 경우로 유지된 것.",
+  "sources": [
+   "https://dailymedi.com/news/news_view.php?wr_id=943252"
+  ]
+ },
+ {
+  "claim_id": 1430,
+  "status": "mostly_true",
+  "note": "XRP 현물 ETF 총자산은 10억 달러대로 보도되어 수백억 달러 규모인 비트코인 ETF보다 훨씬 작음. 솔라나 ETF 규모는 따로 확인 못 함.",
+  "sources": [
+   "https://cryptobriefing.com/xrp-etf-inflows-asset-growth/"
+  ]
+ },
+ {
+  "claim_id": 1436,
+  "status": "mixed",
+  "note": "디파이 예치금(TVL) 기준 이더리움 점유율은 50%대 중반으로 떨어졌다는 집계가 많아 80~90%는 과장. 레이어2를 합치면 더 높아질 수 있음.",
+  "sources": [
+   "https://www.gncrypto.news/news/ethereum-defi-tvl-falls-53-percent-rivals-gain/"
+  ]
+ },
+ {
+  "claim_id": 1524,
+  "status": "true",
+  "note": "미 상원이 11일(현지) 밤 82 대 14로 하원 통과 임시예산안을 가결해 셧다운을 피함.",
+  "sources": [
+   "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+  ]
+ },
+ {
+  "claim_id": 1525,
+  "status": "true",
+  "note": "임시예산은 대부분 기관을 현 수준으로 3월 19일까지 지원.",
+  "sources": [
+   "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+  ]
+ },
+ {
+  "claim_id": 1485,
+  "status": "true",
+  "note": "연준은 12/9 FOMC에서 기준금리를 25bp 올려 4.00~4.25%로 만듦. 영상 게시(12/12) 전에 이미 나온 결과.",
+  "sources": [
+   "https://wisevoter.com/world/2026/12/12/bitcoin-falls-weekly-47649-dec-12"
+  ]
+ },
+ {
+  "claim_id": 1445,
+  "status": "mostly_true",
+  "note": "신용융자 잔고는 6월 말 38.6조 원 최고에서 11/12 25.77조 원으로 10조 원 넘게 줄어 2025년 11월 이후 최저. '올해 초 수준'은 맞는 편이나 바닥권 판단은 의견.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000346351"
+  ]
+ },
+ {
+  "claim_id": 1463,
+  "status": "mixed",
+  "note": "시장 전체 신용융자 잔고는 6월 말 대비 약 33% 줄었음(11/12 기준). 코스닥만 40% 급감했다는 수치는 확인 못 함.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000346351"
+  ]
+ }
+]
