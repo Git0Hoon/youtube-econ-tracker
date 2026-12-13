@@ -73,6 +73,20 @@ class ReportTest(unittest.TestCase):
         self.assertNotIn("VOO", report.render_markdown(d, "## 지수 전망"))
         self.assertIn("<div class='alert'><strong>실행일</strong> 1차</div>",
                       report.render_html(d, "", "## 우리 대응\n\n!! **실행일** 1차"))
+        # 2026-12-13 구성: 영상 수는 첫 화면이 아니라 맨 끝, 비공개 절은 '@비공개' 자리에
+        ed = "## 한 줄 결론\n\n반도체 우세.\n\n## 섹터 우세 순위\n\n- 1\n\n## @비공개: 투자 후보\n\n## 근거: 지수 전망\n\n- 중립\n\n## @비공개: 내 보유 종목"
+        pv = "## 투자 후보\n\n### 후보\n\n- A\n\n## 우리 대응\n\n### 판단\n\n- 유지\n\n## 내 보유 종목\n\n### VOO\n\n- 없음"
+        h4 = report.render_html(d, ed, pv)
+        self.assertNotIn("오늘의 숫자", h4)
+        self.assertLess(h4.index("우리 대응"), h4.index("섹터 우세 순위"))
+        self.assertLess(h4.index("섹터 우세 순위"), h4.index("투자 후보"))
+        self.assertLess(h4.index("투자 후보"), h4.index("근거: 지수 전망"))
+        self.assertLess(h4.index("근거: 지수 전망"), h4.index("내 보유 종목"))
+        self.assertGreater(h4.index("분석 정보"), h4.index("팩트체크에서 걸린 주장"))
+        self.assertNotIn("@비공개", h4)
+        md4 = report.render_markdown(d, ed)
+        self.assertNotIn("@비공개", md4)
+        self.assertGreater(md4.index("분석 정보"), md4.index("근거: 지수 전망"))
 
 
 if __name__ == "__main__":
