@@ -269,7 +269,8 @@ def _inline(s: str) -> str:
 
 
 def _tone_cls(s: str) -> str:
-    if re.search(r"사실 아님|부정|하락|약세|위험|경계|조심", s):
+    s = s.split("(")[0] or s   # 괄호 속 '부정 0' 같은 세부 숫자에 색이 끌려가지 않게
+    if re.search(r"사실 아님|부정|하락|약세|열세|위험|경계|조심", s):
         return "n"
     if re.search(r"긍정|상승|강세|확대|우세", s):
         return "a"
@@ -388,7 +389,7 @@ a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 @media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
 html{scroll-padding-top:72px}
 .sec{border-top:1px solid var(--line)}
-.prose{max-width:78ch}.prose p{margin:8px 0}.prose ul,.card ul{margin:6px 0;padding-left:1.2em}li{margin:3px 0}
+.prose{max-width:78ch}.prose p,.wide p{margin:8px 0}.wide>p,.wide>ul{max-width:78ch}.prose ul,.card ul{margin:6px 0;padding-left:1.2em}li{margin:3px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin:14px 0}
 .card{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
 .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
@@ -451,7 +452,9 @@ def _section_body(title: str, body: str) -> str:
     intro, subs = parts[0], list(zip(parts[1::2], parts[2::2]))
     out = []
     if intro.strip():
-        out.append(f"<div class='prose'>{md_to_html(intro, cards=True)}</div>")
+        # 표(카드 묶음)가 있으면 글 폭 제한(prose)을 풀어 카드가 여러 줄로 나란히 놓이게
+        has_table = any(l.strip().startswith("|") for l in intro.splitlines())
+        out.append(f"<div class='{'wide' if has_table else 'prose'}'>{md_to_html(intro, cards=True)}</div>")
     if subs:
         out.append("<div class='cards'>" + "".join(
             f"<div class='card'><div class='hd'><h3>{_inline(h)}</h3></div>{md_to_html(b)}</div>" for h, b in subs)
