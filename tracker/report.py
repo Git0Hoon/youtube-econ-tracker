@@ -190,9 +190,8 @@ def _md_cell(s) -> str:
 
 def render_markdown(data: ReportData, editorial_md: str = "") -> str:
     out = [f"# 유튜브 경제 채널 일일 리포트 · {data.report_date}", ""]
-    chans = sorted({v["channel"] for v in data.videos})
-    out.append(f"영상 {len(data.videos)}편 · 채널 {len(chans)}곳 · 팩트체크 {len(data.checked)}개")
-    out += ["", f"> {DISCLAIMER}", ""]
+    out += [f"> {DISCLAIMER}", ""]
+    editorial_md = _strip_placeholder(editorial_md)
     if editorial_md.strip():
         out += [editorial_md.strip(), ""]
 
@@ -224,8 +223,29 @@ def _md_factcheck(data: ReportData) -> list[str]:
     return out + [""]
 
 
+# 편집 원고의 '## @비공개: 제목' 줄 = 같은 제목의 비공개 절(예: 투자 후보, 내 보유 종목)이 들어갈 자리.
+# 자리가 없는 비공개 절은 결론 바로 뒤. '우리 대응'은 늘 맨 앞.
+SLOT_RE = re.compile(r"^@비공개\s*:\s*(.+)$")
+PLAN_TITLE = "우리 대응"
+
+
+def _strip_placeholder(md: str) -> str:
+    return "\n".join(l for l in md.splitlines() if not (l.startswith("## ") and SLOT_RE.match(l[3:].strip())))
+
+
+def analysis_info(data: ReportData) -> str:
+    """분석 영상 수·채널·영상 길이(무료 한도 8시간 대비) 한 줄. 사용자 요청(2026-12-13)으로 맨 끝에만."""
+    chans: dict[str, int] = defaultdict(int)
+    for v in data.videos:
+        chans[v["channel"]] += 1
+    hours = sum(v.get("duration_seconds") or 0 for v in data.videos) / 3600
+    per = ", ".join(f"{c} {n}" for c, n in sorted(chans.items(), key=lambda x: (-x[1], x[0])))
+    return (f"영상 {len(data.videos)}편({per}), 영상 길이 합계 {hours:.1f}시간(무료 한도 하루 8시간), "
+            f"팩트체크 {len(data.checked)}개")
+
+
 def _md_details(data: ReportData) -> list[str]:
-    out = ["## 참고", ""]
+    out = ["## 참고", "", f"**분석 정보:** {analysis_info(data)}", ""]
     if data.predictions:
         out.append("적중률 추적용으로 기록한 전망:")
         for p in data.predictions:
@@ -336,7 +356,7 @@ def md_to_html(md: str, cards: bool = False) -> str:
 
 _CSS = """
 /* VOICE 증권사 리서치센터의 아침 하우스뷰: 결론과 숫자가 먼저 (사용자가 고른 12/6 페이지 구성)
-   IDEA 하늘색 띠에 오늘의 결론, 옆 카드에 오늘의 숫자, 아래로 섹션별 카드
+   IDEA 하늘색 띠에 오늘의 결론, 아래로 판단(대응·섹터 순위·후보) 먼저, 근거는 그 아래
    PICTURE 섹터·종목·판정을 한 장씩 카드로
    COLOUR 하늘색 띠, 잉크 남색, 핵심 숫자는 주황 / 밤은 짙은 남색
    TYPE Outfit 숫자·제목 + Noto Sans KR 본문 */
@@ -442,22 +462,31 @@ def _section_body(title: str, body: str) -> str:
 def render_html(data: ReportData, editorial_md: str = "", private_md: str = "") -> str:
     """private_md: 저장소에 남기지 않는 절(예: '내 보유 종목'). 결론 바로 다음에 넣는다."""
     e = html.escape
-    chans: dict[str, int] = defaultdict(int)
-    for v in data.videos:
-        chans[v["channel"]] += 1
     flagged = _flagged(data)
     secs = _sections(editorial_md) if editorial_md.strip() else []
+    priv = [sb for sb in _sections(private_md) if sb[0]] if private_md.strip() else []
 
     # 상단 띠: 한 줄 결론의 첫 문장이 제목, 나머지가 리드
     concl = next((b for t, b in secs if "결론" in t), "")
     secs = [(t, b) for t, b in secs if "결론" not in t]
-    if private_md.strip():
-        secs = [sb for sb in _sections(private_md) if sb[0]] + secs
+    # 비공개 절: '우리 대응'은 맨 앞, 나머지는 편집 원고의 '## @비공개: 제목' 자리(없으면 결론 바로 뒤)
+    by_title = {t: (t, b) for t, b in priv}
+    placed, merged = set(), []
+    for t, b in secs:
+        m = SLOT_RE.match(t)
+        if m:
+            name = m.group(1).strip()
+            if name in by_title:
+                merged.append(by_title[name])
+                placed.add(name)
+        else:
+            merged.append((t, b))
+    plan = [sb for sb in priv if PLAN_TITLE in sb[0]]
+    loose = [sb for sb in priv if PLAN_TITLE not in sb[0] and sb[0] not in placed]
+    secs = plan + loose + merged
     sents = _SENT_END.split(" ".join(l.strip() for l in concl.splitlines() if l.strip()), maxsplit=1)
     h1 = _plain(sents[0]) if sents and sents[0] else "경제 유튜브 일일 리포트"
     lead = f"<p class='lead'>{_inline(sents[1])}</p>" if len(sents) > 1 else ""
-    ch_rows = "".join(f"<tr><td>{e(c)}</td><td>{n}</td></tr>"
-                      for c, n in sorted(chans.items(), key=lambda x: (-x[1], x[0])))
 
     p = [f"<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'>"
          f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
@@ -465,15 +494,10 @@ def render_html(data: ReportData, editorial_md: str = "", private_md: str = "") 
          "<link rel='preconnect' href='https://fonts.googleapis.com'>"
          "<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap'>"
          f"<style>{_CSS}</style></head><body>",
-         "<header class='band top'><div class='wrap grid2'><div>",
+         # 분석 영상 수·한도는 첫 화면에 두지 않고 맨 끝 '참고'에 짧게(사용자 요청 2026-12-13)
+         "<header class='band top'><div class='wrap'>",
          f"<p class='eyebrow'>경제 유튜브 일일 리포트 · {e(data.report_date)}</p>",
-         f"<h1>{e(h1)}</h1>{lead}<p class='note'>{e(DISCLAIMER)}</p></div>",
-         "<div class='alloc'><h3>오늘의 숫자</h3><div class='kpis'>"
-         f"<div><span class='big'>{len(data.videos)}</span><small>분석한 영상(편)</small></div>"
-         f"<div><span class='mid'>{len(data.checked)}</span><small>팩트체크한 주장</small></div>"
-         f"<div><span class='mid'>{len(flagged)}</span><small>사실 아님·일부 사실</small></div></div>"
-         f"<table><thead><tr><th>채널</th><th>편</th></tr></thead><tbody>{ch_rows}</tbody></table>"
-         f"<p class='note'>{e(_fc_counts(data))}</p></div></div></header>"]
+         f"<h1>{e(h1)}</h1>{lead}<p class='note'>{e(DISCLAIMER)}</p></div></header>"]
 
     nav = [(f"s{i}", t) for i, (t, _) in enumerate(secs) if t] + [("fc", "팩트체크"), ("ref", "참고")]
     p.append("<nav class='scroll' aria-label='섹션'>" + "".join(
@@ -500,7 +524,8 @@ def render_html(data: ReportData, editorial_md: str = "", private_md: str = "") 
         f"{' · 전제: ' + e(pr['condition_text']) if pr['condition_text'] else ''}</li>" for pr in data.predictions)
     vids = "".join(f"<li>{e(v['channel'])} · <a href='{yt_link(v['video_id'])}' target='_blank' "
                    f"rel='noopener'>{e(v['title'])}</a></li>" for v in data.videos)
-    p.append("<section class='band sec' id='ref'><div class='wrap'><h2>참고</h2>")
+    p.append("<section class='band sec' id='ref'><div class='wrap'><h2>참고</h2>"
+             f"<p class='note'>분석 정보: {e(analysis_info(data))}</p>")
     if preds:
         p.append(f"<details><summary>적중률 추적용으로 기록한 전망 {len(data.predictions)}개</summary><ul>{preds}</ul></details>")
     p.append(f"<details><summary>분석한 영상 {len(data.videos)}편</summary><ul>{vids}</ul></details>")
