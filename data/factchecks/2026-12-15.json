@@ -1,0 +1,161 @@
+[
+ {
+  "claim_id": 1650,
+  "status": "mostly_true",
+  "note": "테슬라는 12/7 스페이스X와 합병 논의를 끝냈다고 밝혔고, 양사 특별위원회가 교환비율(가치 평가)을 좁히지 못한 게 배경이라는 분석이 나옴. 논의 기간 '1개월 반'은 따로 확인 못 함.",
+  "sources": [
+   "https://m.stock.naver.com/research/industry/47526"
+  ]
+ },
+ {
+  "claim_id": 1655,
+  "status": "mostly_true",
+  "note": "최대주주 주당 13,007원(직전 종가 3,180원 대비 309% 프리미엄), 나머지 대주주 평균 5,511원(73%)은 맞음. 인수 뒤 지분율은 보도상 약 53.5%(영상은 52.26%).",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026120709022391358"
+  ]
+ },
+ {
+  "claim_id": 1660,
+  "status": "mostly_true",
+  "note": "11/30 종가 기준 시총 알테오젠 13.5조, 레인보우로보틱스 11.1조 원으로 격차 약 2.4조 원(영상 수치 12조·10조는 다소 낮지만 격차는 비슷). 1위 교체 여부는 전망이라 판정 안 함.",
+  "sources": [
+   "https://www.mydailybyte.com/post/로봇주-261201"
+  ]
+ },
+ {
+  "claim_id": 1663,
+  "status": "mostly_true",
+  "note": "삼성은 7월 로봇 조직을 꾸려 대표 직속에 두고 로봇 사업을 키우는 중이라는 보도가 있음. '사업부 격상'과 채용 규모는 따로 확인 못 함.",
+  "sources": [
+   "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+  ]
+ },
+ {
+  "claim_id": 1665,
+  "status": "mostly_true",
+  "note": "삼성이 CES 2027(1/6~9)에서 첫 휴머노이드를 공개할 계획이라는 보도(11/29 연합)는 맞음. '2종'은 보도에서 확인 못 함.",
+  "sources": [
+   "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+  ]
+ },
+ {
+  "claim_id": 1671,
+  "status": "mostly_true",
+  "note": "자본시장연구원 비교에서 서울 아파트 장기 세후 연 수익률 11.6%, 코스피 6%로 보도됨. S&P500 7.1%는 기사에서 따로 확인 못 함.",
+  "sources": [
+   "https://news.tf.co.kr/read/economy/2367552.htm"
+  ]
+ },
+ {
+  "claim_id": 1676,
+  "status": "true",
+  "note": "11월 발행분 기준 메타 2056년 만기 달러채 쿠폰 7.5%, 마이크로소프트 2056년물 6.25%. 현재 시장 수익률은 따로 확인 못 함.",
+  "sources": [
+   "https://www.fi-desk.com/microsoft-and-meta-issue-big-in-november/"
+  ]
+ },
+ {
+  "claim_id": 1679,
+  "status": "true",
+  "note": "부동산원 11월 5주(11/30 기준) 서울 아파트 매매가격 -0.01%로 94주 만에 하락 전환. '조정 국면'은 해석.",
+  "sources": [
+   "https://www.metroseoul.co.kr/article/20261203500267"
+  ]
+ },
+ {
+  "claim_id": 1680,
+  "status": "mostly_true",
+  "note": "같은 주 경기 +0.15%로 상승폭 둔화는 맞음. 인천 -0.02%는 이 기사에서 확인 못 함.",
+  "sources": [
+   "https://www.metroseoul.co.kr/article/20261203500267"
+  ]
+ },
+ {
+  "claim_id": 1706,
+  "status": "true",
+  "note": "12월 점도표에서 2027년 말 금리를 18명 중 9명이 2회, 8명이 3회 이상 인상으로 봤고 1명만 인하. 중간값 4.6%로 9월(4.1%, 2027년 동결)에서 상향.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/10/8-fed-officials-now-see-3-more-rate-hikes-in-2027-the-new-dot-plot-shows/"
+  ]
+ },
+ {
+  "claim_id": 1708,
+  "status": "true",
+  "note": "코스피 6/22 고점 9,114.55에서 11/23 장중 저점 4,586.80까지 약 -49.7%로 '고점 대비 -50%' 수준이 맞음. 2008·2001년과의 비교는 해석.",
+  "sources": [
+   "https://thecheck.co.kr/?p=8760"
+  ]
+ },
+ {
+  "claim_id": 1710,
+  "status": "mostly_true",
+  "note": "오라클 5년 CDS는 12/11 400bp를 넘어 사상 최고, 소프트뱅크 CDS도 약 5%(500bp) 수준으로 보도됨. '5년 내 부도 확률 30% 이상'은 따로 확인 못 함.",
+  "sources": [
+   "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning",
+   "https://fourweekmba.com/?p=324409"
+  ]
+ },
+ {
+  "claim_id": 1729,
+  "status": "mostly_true",
+  "note": "66세 이상 상대빈곤율은 2023년 39.8%로 OECD 최고, 2024년은 37.7%로 조금 낮아짐. '40%, OECD 1위'는 대체로 맞음.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000337877"
+  ]
+ },
+ {
+  "claim_id": 1738,
+  "status": "mostly_true",
+  "note": "11월 반도체 수출 629.8억 달러(역대 최대)는 맞음. 10월 560억 달러는 따로 확인 못 함. '피크아웃 아님'은 해석.",
+  "sources": [
+   "https://www.segye.com/newsView/20261201516521"
+  ]
+ },
+ {
+  "claim_id": 1746,
+  "status": "mostly_true",
+  "note": "삼성전자가 4분기 D램 가격을 전분기 대비 약 20% 올렸고 HBM·서버 D램이 상승을 이끌었다는 보도(트렌드포스 12/8)와 맞음. 고정가-현물가 프리미엄 50%는 확인 못 함.",
+  "sources": [
+   "https://trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains"
+  ]
+ },
+ {
+  "claim_id": 1711,
+  "status": "mixed",
+  "note": "거래소 기준 코스피 PBR은 11/23 1.16배(14개월 만의 최저, 6월 2.69배). 0.7배는 내년 3월 장부가를 가정한 MSCI 기준 추정이라 확인 못 함. 신한투자증권은 PBR 0.85~0.9배를 바닥 시나리오(4,500~4,800)로 봄.",
+  "sources": [
+   "https://www.heraldk.com/article/2026112404410509065"
+  ]
+ },
+ {
+  "claim_id": 1759,
+  "status": "mostly_true",
+  "note": "미국 11월 CPI는 전년 대비 3.7%(전월 대비 -0.1%, 핵심 +0.2%)로 맞음. '세부 항목 52%가 3% 이상'은 확인 못 함.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14132"
+  ]
+ },
+ {
+  "claim_id": 1764,
+  "status": "mostly_true",
+  "note": "8,133톤은 약 2.61억 온스라 5.2조 달러를 나누면 온스당 약 2만 달러로 계산은 맞음. 본원통화 5.2조 달러는 따로 확인 못 했고, 이 값을 '적정 가치'로 보는 건 주장.",
+  "sources": []
+ },
+ {
+  "claim_id": 1796,
+  "status": "true",
+  "note": "소비자물가 상승률 8월 3.1%, 9월 2.9%, 10월 2.8%, 11월 2.7%로 3개월 연속 둔화.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453287"
+  ]
+ },
+ {
+  "claim_id": 1797,
+  "status": "true",
+  "note": "11월 농산물 가격 전월 대비 -8.3%(5개월 연속 하락)가 물가 상승률을 0.34%p 낮춤.",
+  "sources": [
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453287"
+  ]
+ }
+]
