@@ -1,0 +1,116 @@
+[
+ {
+  "claim_id": 1810,
+  "status": "true",
+  "note": "삼성전자 3분기 영업이익 107.4조 원(10/29 발표), SK하이닉스 83.3조 원(10/28)으로 합계 약 190.7조 원, 둘 다 사상 최대.",
+  "sources": [
+   "https://news.samsung.com/kr/삼성전자-2026년-3분기-실적-발표",
+   "https://news.mtn.co.kr/article/2026102808371480013"
+  ]
+ },
+ {
+  "claim_id": 1819,
+  "status": "mixed",
+  "note": "3차 입찰(1,194MW)에서 삼성SDI 63%, SK온 37%였고, 1~3차 누적은 삼성SDI 약 60%·SK온 31%·LG엔솔 9%. 'SK 40%'는 3차만의 비중에 가깝고, '약 5조 원' 금액은 확인 못 함.",
+  "sources": [
+   "https://inews24.com/view/2031185",
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1445843"
+  ]
+ },
+ {
+  "claim_id": 1818,
+  "status": "mostly_true",
+  "note": "중국 제외 시장 기준으로 K배터리 3사 점유율이 30% 후반에서 20% 중후반(올해 1월 25.5%)으로 떨어진 것은 맞음. 중국을 포함한 전 세계 기준은 이보다 훨씬 낮음.",
+  "sources": [
+   "https://www.inews24.com/view/1947115",
+   "https://biz.sbs.co.kr/amp/article/20000333596"
+  ]
+ },
+ {
+  "claim_id": 1816,
+  "status": "mixed",
+  "note": "금양은 실질심사를 거쳐 2026년 상장폐지가 이미 결정됨(지금 심사 중이 아님). 엔켐 회생절차는 확인 못 함.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1647105/%EA%BF%88%EC%9D%98-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%99%B8%EC%B3%A4%EB%8D%98-%EA%B8%88%EC%96%91-%EA%B2%B0%EA%B5%AD-%EC%83%81%ED%8F%90%EB%B0%B0-2026"
+  ]
+ },
+ {
+  "claim_id": 1809,
+  "status": "mixed",
+  "note": "크네세트가 12/9 판사 임명 관련 사법개혁법을 폐지한 것은 맞지만, 그 밖의 사법개혁 법안은 '다음 대상'으로 거론되는 단계라 '전면 폐지'는 확인 안 됨.",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy"
+  ]
+ },
+ {
+  "claim_id": 1799,
+  "status": "true",
+  "note": "12/10 이스라엘 의회가 가디 아이젠코트를 총리로 선출해 네타냐후 정권이 끝남.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14139"
+  ]
+ },
+ {
+  "claim_id": 1824,
+  "status": "true",
+  "note": "12/7 합병 논의 중단 발표 뒤 테슬라는 10% 넘게 급락했고 스페이스X(SPCX)는 올랐음.",
+  "sources": [
+   "https://www.techtimes.com/articles/332334/20261208/tesla-spacex-merger-talks-end-over-valuation-tesla-stock-falls-104-takeover-premium-vanishes.htm",
+   "https://stocktwits.com/news-articles/markets/equity/tsla-stock-falls-spcx-shares-rise-after-elon-musk-companies-scrap-merger-plans-over-valuation/cN5W0y8R9MJ"
+  ]
+ },
+ {
+  "claim_id": 1835,
+  "status": "mostly_true",
+  "note": "엔스케일 데이터센터 공사 중단 뒤 엔비디아가 네오클라우드 대출을 보증·지원하는 구조('젠슨 풋')의 부담이 시장 우려로 떠오른 것은 맞음. 보증 규모는 보도마다 다름.",
+  "sources": [
+   "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/",
+   "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net"
+  ]
+ },
+ {
+  "claim_id": 1833,
+  "status": "mostly_true",
+  "note": "유진투자증권도 CES 2027 삼성 휴머노이드 공개와 공급망 편입 기대가 로봇주 관심의 중심이라고 봄. 12/15 레인보우로보틱스 7%대 상승.",
+  "sources": [
+   "https://m.stock.naver.com/research/industry/47548",
+   "https://news.mtn.co.kr/article/2026121516010691197"
+  ]
+ },
+ {
+  "claim_id": 1850,
+  "status": "mostly_true",
+  "note": "젠슨 황은 사생활·중국 연루 의혹으로 CEO에서 물러났다가 11일 만(11/23)에 복귀했고, 엔비디아는 분기보고서(10-Q)를 미뤘다가 12/9에 제출함. '20분기 만'이라는 횟수는 확인 못 함.",
+  "sources": [
+   "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/",
+   "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+  ]
+ },
+ {
+  "claim_id": 1849,
+  "status": "false",
+  "note": "최근 보도는 반대 방향: 12/14 기술·데이터센터 부채 CDS가 이번 사이클 최고 수준이었고, 오라클 CDS도 약 400bp까지 오름(유진투자증권). 코어웨이브 CDS는 11월 1,200bp대로 확대.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41157",
+   "https://aiweekly.co/alerts/coreweave-five-year-cds-blows-out-to-1233bp-as-ai-credit-trade-cracks-oracle"
+  ]
+ },
+ {
+  "claim_id": 1872,
+  "status": "mostly_true",
+  "note": "한국은행 금 보유량은 약 104톤으로 오랫동안 늘지 않았고 외환보유액 대비 비중이 낮음. 2026년 13년 만에 매입 재개 보도가 있어 지금 수치는 조금 더 많을 수 있음.",
+  "sources": [
+   "https://news.metal.com/ko/newscontent/104042537-한국은행-13년-만에-금-매입-재개",
+   "https://biz.sbs.co.kr/amp/article/20000216272"
+  ]
+ },
+ {
+  "claim_id": 1867,
+  "status": "mostly_true",
+  "note": "국제 금값은 2022년 온스당 1,800달러 안팎에서 2026년 1월 5,100달러를 넘어 약 2.8배 올랐고, 12/14에는 3,664달러로 고점에서 크게 내려옴. 하락 이유가 차익 실현이라는 해석은 의견.",
+  "sources": [
+   "https://magazine.hankyung.com/business/article/202601290891b",
+   "https://www.riotimesonline.com/global-economy-briefing-december-15-2026"
+  ]
+ }
+]
