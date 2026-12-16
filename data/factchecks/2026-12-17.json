@@ -1,0 +1,127 @@
+[
+ {
+  "claim_id": 1948,
+  "status": "mixed",
+  "note": "외국인이 올해 코스피에서 대규모 순매도한 것은 맞지만 키움증권 집계는 약 228조 원(12/16 기사)으로 '260조 원 이상'은 과장. '4월 순매수' 여부는 확인 못 함.",
+  "sources": [
+   "https://www.fnnews.com/news/202612161005499814",
+   "https://m.news.nate.com/view/20261118n15098"
+  ]
+ },
+ {
+  "claim_id": 1945,
+  "status": "mostly_true",
+  "note": "미국 상장 EWY의 연말 분배금이 주당 약 16달러, 총 약 3.1조 원(작년의 8배)이고 이를 마련하려는 매도가 외국인 매도 배경으로 거론됨. 다만 매도 전체를 설명하는지는 해석이 갈림.",
+  "sources": [
+   "https://www.fnnews.com/news/202612161005499814",
+   "https://www.hankyung.com/article/202612163518i"
+  ]
+ },
+ {
+  "claim_id": 1944,
+  "status": "mostly_true",
+  "note": "12/15 외국인은 코스피에서 약 2.8조 원(일부 집계 3.1조)을 순매도했고 코스피는 장중 4% 넘게 빠졌다가 -2.36%로 마감. '장중 3조 원 이상'은 집계에 따라 다름.",
+  "sources": [
+   "https://news.bizwatch.co.kr/article/market/2026/12/15/0028",
+   "https://www.fnnews.com/news/202612151633539974"
+  ]
+ },
+ {
+  "claim_id": 1953,
+  "status": "true",
+  "note": "12/9 FOMC 점도표에서 2027년 말 중간값이 4.6%(9월 4.1%)로 올라 추가 2회 인상을 시사했고, 장기 중립금리도 3.2%에서 3.4%로 상향.",
+  "sources": [
+   "https://www.vlsi.kr/en/fomc-december-2026-en/",
+   "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+  ]
+ },
+ {
+  "claim_id": 1946,
+  "status": "mostly_true",
+  "note": "인상 직후 2년물은 약 2bp 올랐고 10년물은 그날 하락 마감했다는 보도. 이후 며칠 동안 10년물도 4.8%대 후반으로 다시 올라 '하락'은 결정 당일 기준.",
+  "sources": [
+   "https://www.vlsi.kr/en/fomc-december-2026-en/"
+  ]
+ },
+ {
+  "claim_id": 1952,
+  "status": "mostly_true",
+  "note": "오라클 2분기 매출은 예상을 웃돌았고(주가 +9.9%), 설비투자 308억 달러로 잉여현금흐름 -244억 달러가 불안 요인이라는 증권사 분석과 같음.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41176",
+   "https://m.stock.naver.com/research/invest/41166"
+  ]
+ },
+ {
+  "claim_id": 1951,
+  "status": "true",
+  "note": "삼성전자·SK하이닉스 합산 시총 비중이 한때 50%를 넘었다가 12월 중순 44%대로 내려가 7개월 만에 최저라는 보도.",
+  "sources": [
+   "https://www.sankyungtoday.com/news/articleView.html?idxno=64765",
+   "https://supple.kr/news/cmxky7fvvjqqvvrxh4x8h9b47"
+  ]
+ },
+ {
+  "claim_id": 1890,
+  "status": "mostly_true",
+  "note": "원/달러는 12월 중순 1,320원 안팎으로 2년 2개월 만의 최저(12/16 1,322.3원). 연초 1,450원대에서 크게 내려온 것은 맞음.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000352680",
+   "https://etoday.co.kr/news/view/2656584"
+  ]
+ },
+ {
+  "claim_id": 1891,
+  "status": "true",
+  "note": "테슬라가 수입차 첫 연간 10만 대를 넘었고 수입차 판매는 역대 최대 전망, 국산차 내수는 금융위기 뒤 최저라는 보도.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261203102305",
+   "https://www.viva100.com/article/20261208500414"
+  ]
+ },
+ {
+  "claim_id": 1893,
+  "status": "true",
+  "note": "미국 하원 'AI 군비경쟁' 청문회에 보스턴다이내믹스가 로봇 업계 유일 증인으로 출석해 중국 로봇 추격을 경고.",
+  "sources": [
+   "https://www.creditnews.kr/news/articleView.html?idxno=33511",
+   "https://biz.heraldcorp.com/article/10964908"
+  ]
+ },
+ {
+  "claim_id": 1928,
+  "status": "mostly_true",
+  "note": "다올·키움 등이 SK하이닉스 4분기 영업이익을 100조~105조 원으로 전망(10월 말 기준). '보수적으로 90조 원대 중반'은 확인 못 함.",
+  "sources": [
+   "https://www.hankyung.com/article/2026102920986",
+   "https://bbn.kiwoom.com/rfSN3773"
+  ]
+ },
+ {
+  "claim_id": 1878,
+  "status": "mostly_true",
+  "note": "트럼프 대통령이 12/10 중대 폭력 범죄 미성년자를 성인으로 기소하도록 '주(州)에 촉구'하는 행정명령에 서명. 연방이 직접 형사 절차를 바꾼 것은 아님.",
+  "sources": [
+   "https://www.nbcnews.com/politics/donald-trump/trump-seeks-adult-prosecution-minors-violent-crimes-executive-order-rcna614028",
+   "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant"
+  ]
+ },
+ {
+  "claim_id": 1880,
+  "status": "true",
+  "note": "법무부가 촉법소년 상한을 만 13세 미만으로 낮추고 가석방 없는 무기형 도입을 추진한다고 12/9 발표.",
+  "sources": [
+   "https://www.khan.co.kr/article/202612091000011/",
+   "https://www.hidomin.com/news/articleView.html?idxno=732956"
+  ]
+ },
+ {
+  "claim_id": 1961,
+  "status": "true",
+  "note": "산업통상부 발표로 11월 수출은 1,216억 달러로 월간 사상 최대, 반도체 비중이 처음 50%를 넘음. 12월 최대 경신은 전망.",
+  "sources": [
+   "https://etoday.co.kr/news/view/2655232",
+   "https://inews24.com/view/2032247"
+  ]
+ }
+]
