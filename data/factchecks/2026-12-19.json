@@ -1,0 +1,37 @@
+[
+ {
+  "claim_id": 2167,
+  "status": "true",
+  "note": "IATA 12월 전망: 고유가로 2026년 항공업계 순이익이 절반 수준으로 줄고 2027년 139억 달러로 36% 더 감소할 것으로 봤다.",
+  "sources": [
+   "https://www.flightglobal.com/airlines/2026/12/iata-sees-airline-profits-falling-further-to-13-9bn-in-2027-on-fuel-cost-impact/",
+   "https://qz.com/iata-airline-profits-fall-2027-fuel-bill-record-120826"
+  ]
+ },
+ {
+  "claim_id": 2168,
+  "status": "mostly_true",
+  "note": "젯블루가 약 80억 달러 부채로 파산 우려를 받는다는 보도는 사실. 유럽 12개 항공사 파산 신청 수치는 확인 못 함.",
+  "sources": [
+   "https://aviationa2z.com/index.php/2026/12/12/jetblue-faces-bankruptcy-fears-as-8-billion-debt-threatens-recovery-plan/"
+  ]
+ },
+ {
+  "claim_id": 2173,
+  "status": "true",
+  "note": "총급여 5,500만 원 이하는 연금저축·IRP 합산 900만 원 한도에 16.5% 공제율이 적용돼 최대 148만 5천 원.",
+  "sources": [
+   "https://www.banksalad.com/articles/소득공제-세액공제-개인연금-연봉별-비교",
+   "https://kbam.co.kr/pension/guide/pension-tax-deduction-refund-guide"
+  ]
+ },
+ {
+  "claim_id": 2177,
+  "status": "mostly_true",
+  "note": "삼성자산운용이 2025년 하반기부터 KODEX 미국 지수 ETF의 유보 배당금을 나눠 분배한다고 밝힌 것은 사실. '2029년 1월까지'라는 기간과 분배율 수치는 확인 못 함.",
+  "sources": [
+   "https://www.mt.co.kr/stock/2025/05/13/2025051316163465664",
+   "https://www.asiae.co.kr/en/article/2025050709294866758"
+  ]
+ }
+]
