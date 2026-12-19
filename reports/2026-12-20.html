@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>경제 유튜브 일일 리포트 2026-12-20</title><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap'><style>
+/* VOICE 증권사 리서치센터의 아침 하우스뷰: 결론과 숫자가 먼저 (사용자가 고른 12/6 페이지 구성)
+   IDEA 하늘색 띠에 오늘의 결론, 아래로 판단(대응·섹터 순위·후보) 먼저, 근거는 그 아래
+   PICTURE 섹터·종목·판정을 한 장씩 카드로
+   COLOUR 하늘색 띠, 잉크 남색, 핵심 숫자는 주황 / 밤은 짙은 남색
+   TYPE Outfit 숫자·제목 + Noto Sans KR 본문 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--sky:light-dark(#4fb3e8,#16466b);
+--soft:light-dark(#eef6fc,#12233a);--line:light-dark(#d7e3ee,#24384f);--mute:light-dark(#4d6079,#9fb2c8);--or:#ff7a1a;
+--neg:light-dark(#c2410c,#ff9d5c);--pos:light-dark(#0b6bb0,#7cc8f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:light-dark(#10223a,#f2f7fc)}
+.eyebrow{font:600 14px "Outfit","Noto Sans KR",sans-serif;letter-spacing:.02em;margin:0 0 10px;opacity:.85}
+h1{font:700 clamp(28px,4.2vw,46px)/1.12 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h2{font:700 clamp(22px,2.6vw,30px)/1.2 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h3{font-size:19px;margin:0}h4{font-size:16px;margin:14px 0 4px}
+.lead{max-width:70ch;font-size:17px;margin:0 0 18px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+.alloc{background:light-dark(#ffffff,#0f2236);color:var(--ink);border-radius:14px;padding:20px}
+.alloc table{width:100%;border-collapse:collapse;font-size:15px}
+.alloc td,.alloc th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
+.alloc td:first-child,.alloc th:first-child{text-align:left}.alloc th{font-weight:500;color:var(--mute)}
+.big{font:700 clamp(30px,4vw,44px)/1 "Outfit",sans-serif;color:var(--or)}
+.mid{font:700 26px/1 "Outfit",sans-serif}
+.kpis{display:flex;flex-wrap:wrap;gap:18px 30px;margin:10px 0 14px}.kpis small{display:block;font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}.top .note{color:inherit;opacity:.85}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;min-height:40px;display:inline-flex;align-items:center}
+a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+html{scroll-padding-top:72px}
+.sec{border-top:1px solid var(--line)}
+.prose{max-width:78ch}.prose p,.wide p{margin:8px 0}.wide>p,.wide>ul{max-width:78ch}.prose ul,.card ul{margin:6px 0;padding-left:1.2em}li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
+.hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+.grade{font:600 13px "Outfit","Noto Sans KR",sans-serif;padding:3px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}
+.grade.a{background:var(--or);color:#10223a}.grade.n{background:var(--neg);color:#fff}
+.card p{margin:8px 0}.k{display:inline-block;font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mute)}td{overflow-wrap:anywhere}
+.cal{max-width:860px}.cal td{padding:10px 8px}
+.cal td:first-child{white-space:nowrap;font-weight:700;font-family:"Outfit","Noto Sans KR",sans-serif;width:8em}
+a{color:var(--pos)}
+.alert{background:var(--or);color:#10223a;font-weight:700;border-radius:12px;padding:12px 16px;margin:12px 0;max-width:860px}
+.alert a{color:#10223a}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:10px 0;max-width:860px}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}.cal td:first-child{width:auto;white-space:normal}}
+</style></head><body>
+<header class='band top'><div class='wrap'>
+<p class='eyebrow'>경제 유튜브 일일 리포트 · 2026-12-20</p>
+<h1>한미 정상회담이 새 합의 없이 &#x27;주한미군 철수&#x27; 압박만 남겨 월요일 장의 첫 변수가 됐습니다.</h1><p class='lead'>주말이라 한국·미국 증시는 12/18(금) 마감 그대로이고(코스피 5,150.48, S&amp;P 500 7,292.94), 섹터 순위도 큰 변화는 없습니다. 주말 영상들은 반도체 대형주에 대해 '많이 빠졌다, 분할로 모을 구간'과 '회복에 3년 넘게 걸릴 수 있다'로 엇갈렸고, 미국 인허가 개혁법 발효를 근거로 전력기기를 다시 꼽은 의견이 새로 나왔습니다. 비트코인은 숏 청산에 하루 5~7% 반등해 4만 7천 달러대를 회복했습니다.</p><p class='note'>유튜브 경제 채널들의 의견을 모아 검증한 판단 재료입니다. 종목은 영상에서 언급된 것을 정리했을 뿐 매수·매도 권유가 아니며, 투자 결정과 책임은 본인에게 있습니다.</p></div></header>
+<nav class='scroll' aria-label='섹션'><a href='#s0'>한국 섹터 우세 순위</a><a href='#s1'>미국 섹터·종목 후보</a><a href='#s2'>뉴스 이벤트와 수혜</a><a href='#s3'>근거: 지수 전망</a><a href='#s4'>근거: 섹터별</a><a href='#s5'>근거: 미국 증시</a><a href='#s6'>근거: 가상자산</a><a href='#s7'>근거: 기관 시각</a><a href='#s8'>방향을 가를 일정</a><a href='#s9'>공통 리스크</a><a href='#fc'>팩트체크</a><a href='#ref'>참고</a></nav><main>
+<section class='band sec' id='s0'><div class='wrap'><h2>한국 섹터 우세 순위</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>1. 반도체 대형</h3><span class='grade a'>우세</span></div><p><span class='k'>좋은 종목</span> SK하이닉스, 삼성전자</p><p><span class='k'>한 줄 이유</span> 업황(마이크론 사상 최대 실적·다음 분기 680억 달러 안내)은 그대로, 주가는 '메모리 고점론'으로 쉬는 중. 주말 영상은 박현상(신사임당) "코스피 6,500~7,000 기술적 반등 가능", 성상현(김작가 TV) "코스피 7,000 회복 가능, 지금은 분할 매수 구간"으로 긍정 3, 김경필(김작가 TV) "회복에 3년 이상 걸릴 수 있다"로 신중 1. 'PBR 1배' 주장은 사실 아님(아래 팩트체크)</p></div><div class='card'><div class='hd'><h3>2. 조선</h3><span class='grade a'>우세(주의)</span></div><p><span class='k'>좋은 종목</span> HD현대중공업, HD한국조선해양</p><p><span class='k'>한 줄 이유</span> 정상회담에서 군함 포함 조선 협력을 '구체적 성과 가속'하기로 했지만 새 합의·수주는 없음. 12/18 MOU 기대로 이미 +4~6% 오른 뒤라 월요일 되돌림 가능</p></div><div class='card'><div class='hd'><h3>3. 전력기기</h3><span class='grade a'>우세(새로)</span></div><p><span class='k'>좋은 종목</span> 효성중공업, HD현대일렉트릭, LS일렉트릭</p><p><span class='k'>한 줄 이유</span> 변영인(한국증권TV): 미국 인허가 개혁법(BAAJA, 12/3 발효, 확인)으로 송전망 착공이 빨라지고, 3사 주가는 고점 대비 약 50% 빠졌지만 수주잔고는 사상 최대. LS일렉트릭 3분기 누적 이익이 이미 작년 연간 초과(확인)</p></div><div class='card'><div class='hd'><h3>4. 자동차·로봇 부품</h3><span class='grade '>중립(내려옴)</span></div><p><span class='k'>좋은 종목</span> 현대모비스, 기아</p><p><span class='k'>한 줄 이유</span> 변영인(한국증권TV): 현대차는 고점 대비 -66%(확인)로 로봇 프리미엄이 다 빠졌고 4분기 실적 전망은 하향 중, 반등 계기는 CES(1/6~9) 아틀라스 실증. 박현상(신사임당)은 CES 테마는 행사 1~2주 전에 정리하라고 조언. 12/18 현대모비스 +5.9% 뒤라 추격 주의</p></div><div class='card'><div class='hd'><h3>5. 건설·원전</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목</span> 삼성E&amp;A, 현대건설</p><p><span class='k'>한 줄 이유</span> 12/18 증권사 목표가 상향(유안타·하나) 뒤 주말 새 재료 없음. 채널 언급 없음</p></div><div class='card'><div class='hd'><h3>6. 2차전지·ESS</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목</span> 삼성SDI</p><p><span class='k'>한 줄 이유</span> 변영인(한국증권TV, 12/18) ESS 버팀목 의견 유지. 주말 새 근거 없음</p></div><div class='card'><div class='hd'><h3>7. 손해보험</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목</span> 현대해상, DB손해보험</p><p><span class='k'>한 줄 이유</span> 해약환급금준비금 완화 확정 발표 대기</p></div><div class='card'><div class='hd'><h3>8. 항공(저가항공)</h3><span class='grade n'>열세</span></div><p><span class='k'>좋은 종목</span> -</p><p><span class='k'>한 줄 이유</span> 고유가 부담(슈카월드, 12/18) 유지</p></div></div>
+<p>판단 재료이고 매수 지시가 아닙니다. 근거는 아래, 결정은 본인.</p></div></div></section>
+<section class='band sec' id='s1'><div class='wrap'><h2>미국 섹터·종목 후보</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>1. 미국 지수</h3><span class='grade a'>우세</span></div><p><span class='k'>좋은 종목·ETF</span> VOO, TIGER 미국S&amp;P500</p><p><span class='k'>한 줄 이유</span> 12/18 S&amp;P 500 +1.34%로 사흘 연속 상승. 주말 새 거래 없음. 김형철(신사임당)은 원/달러가 상대적으로 강해 미국 투자에 나쁘지 않은 환경이라고 봄</p></div><div class='card'><div class='hd'><h3>2. 사이버 보안</h3><span class='grade a'>우세(추격 주의)</span></div><p><span class='k'>좋은 종목·ETF</span> 크라우드스트라이크, 팔로알토, 보안 ETF</p><p><span class='k'>한 줄 이유</span> 12/18 6~9% 급등 뒤 첫 주. 김형철(신사임당)은 크라우드스트라이크 신고가가 국내 보안주 상승을 앞서 이끌었다고 언급</p></div><div class='card'><div class='hd'><h3>3. AI 반도체</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목·ETF</span> SMH, 엔비디아, 브로드컴</p><p><span class='k'>한 줄 이유</span> 반도체지수 12/18 -0.2% 숨고르기. 성상현(김작가 TV)은 닷컴 시기에도 반도체지수가 50% 넘게 세 번 빠졌다며 'AI 2차 랠리 전 조정'으로 봄</p></div><div class='card'><div class='hd'><h3>4. AI 응용·자율주행</h3><span class='grade '>중립(새로)</span></div><p><span class='k'>좋은 종목·ETF</span> 테슬라, 알파벳</p><p><span class='k'>한 줄 이유</span> 이경일(와이스트릿): AI 에이전트가 스스로 복제·협업하는 단계, 테슬라 엔드투엔드 FSD를 혁신 사례로. 주가 근거보다 산업 흐름 이야기</p></div><div class='card'><div class='hd'><h3>5. 미국 채권</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목·ETF</span> 미국 장기 국채</p><p><span class='k'>한 줄 이유</span> 다음 주 11월 PCE 물가가 금리 방향을 가름. 김경필(김작가 TV)은 미 10년물 4.5% 넘는 금리가 주식을 누른다고 봄</p></div></div>
+<p>추적 채널이 국내 위주라 미국 판단은 채널 밖 자료 비중이 큽니다.</p></div></div></section>
+<section class='band sec' id='s2'><div class='wrap'><h2>뉴스 이벤트와 수혜</h2><div class='cards'><div class='card'><div class='hd'><h3>한미 정상회담: 새 합의 없이 '무역적자 안 풀리면 주한미군 철수' 압박</h3></div><ul>
+<li><strong>무슨 일:</strong> 12/18(현지) 플로리다 마러라고에서 이재명 대통령과 트럼프 대통령이 약 2시간 회담했습니다. 트럼프는 대한국 무역적자를 900억 달러로 들며 "적자를 보면서 군대까지 지켜줄 수는 없다, 안 되면 떠나야 한다"고 말했습니다. 이 대통령은 국방비를 GDP 3.5%로 늘리겠다고 했고, 양측은 군함을 포함한 조선 협력을 '구체적 성과를 위해 가속'하고 무역적자·주둔비 협의를 이어 가기로 했습니다. 공동선언·새 합의는 없었고 핵잠·원자력 협정은 요청만 했습니다(<a href="https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258" target="_blank" rel="noopener">코리아중앙데일리</a>, <a href="https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit" target="_blank" rel="noopener">알자지라</a>, <a href="https://newspim.com/news/view/20261219000104" target="_blank" rel="noopener">뉴스핌</a>, <a href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190033" target="_blank" rel="noopener">한국경제TV</a>).</li>
+<li><strong>시장 반응:</strong> 회담이 한국 장 마감 뒤(토요일 새벽)라 <strong>월요일 12/21에 처음 반영</strong>됩니다. 관세 변경 발표는 없었습니다.</li>
+<li><strong>1차 수혜(이미 오름):</strong> 조선 HD현대중공업·HD한국조선해양(12/18 +4~6%, 페루 MOU·정상회담 기대). 이번 회담은 '협력 가속' 문구만 나와 기대를 새로 키운 재료는 아닙니다.</li>
+<li><strong>2차 수혜(덜 오름):</strong> 국방비 3.5% 증액 약속은 방산(한화에어로스페이스·LIG넥스원) 쪽 재료입니다. 다만 이미 알려진 목표라 새 재료로 보기는 약합니다(Claude 판단).</li>
+<li><strong>피해:</strong> 대미 수출 비중이 큰 자동차·부품(현대차·기아·현대모비스). 무역적자 시정 요구가 관세나 대미 투자 압박으로 이어질 수 있습니다. 외국인 매도가 11거래일째인 상황이라 '주한미군' 발언은 원화와 외국인 수급에 심리적 부담입니다.</li>
+<li><strong>추격 위험:</strong> 조선은 기대 단계에서 하루 크게 올랐고 회담에서 숫자가 나오지 않아 월요일 되돌림 가능성이 있습니다.</li>
+<li><strong>오래갈지:</strong> 주한미군 철수는 트럼프 1기에도 협상 카드로 쓰였던 발언이라 실제 철수보다 <strong>방위비·무역 협상 압박용일 가능성이 크다</strong>고 봅니다(Claude 판단). 다음 신호: 방위비 분담금 협상 일정, 미국 측 대한국 관세 언급, 12월 1~20일 수출(12/21 발표).</li>
+<li><strong>채널 언급:</strong> 조의준(신사임당, 12/18)이 "주한미군 완전 철수 가능성은 낮지만 감축은 열려 있다, 한미동맹 현대화는 방위비 증액 요구"라고 한 것과 같은 방향입니다. SBS 뉴스도 12/19 8뉴스 머리기사로 다뤘습니다(분석 대기).</li>
+</ul></div><div class='card'><div class='hd'><h3>비트코인 하루 5~7% 반등, 숏 3억 달러 청산</h3></div><ul>
+<li><strong>무슨 일:</strong> 비트코인은 12/19(현지) 24시간 새 5~7% 올라 약 47,100~47,300달러로 4만 7천 달러를 회복했습니다. 하락에 베팅한 포지션이 비트코인 1.7억 달러·이더리움 1.4억 달러, 합계 3억 달러 넘게 강제 청산됐고, 미국 현물 비트코인 ETF는 12/18 7거래일 만에 순유입(1,260만 달러)으로 돌아섰습니다. 이더리움은 7~10% 올랐습니다(<a href="https://econotimes.com/Bitcoin-Price-Stands-at-47-213-in-Dec-19-Spot-Observation-1788137" target="_blank" rel="noopener">econotimes</a>, <a href="https://newstodayworld.org/entertainment-news/2026/12/19/daily-crypto-news-december-19-2026/" target="_blank" rel="noopener">News Today World</a>, <a href="https://www.blockmedia.co.kr/archives/1181492" target="_blank" rel="noopener">블록미디어</a>, <a href="https://www.wikitree.co.kr/articles/1184699" target="_blank" rel="noopener">위키트리</a>).</li>
+<li><strong>1차 수혜:</strong> 가상자산 자체와 관련 미국 주식(코인 거래소·채굴주). 월요일 국내 가상자산 관련주로 번질 수 있습니다.</li>
+<li><strong>2차 수혜:</strong> 뚜렷하지 않습니다. 코인 추천은 하지 않습니다.</li>
+<li><strong>피해:</strong> 없음.</li>
+<li><strong>추격 위험:</strong> 큼. 이번 반등은 숏 청산이 주도했고, ETF 유입은 하루 1,260만 달러로 직전 6일 유출(11.5억 달러)에 비하면 작습니다. 위키트리는 '추세 전환은 불확실'하다고 짚었습니다.</li>
+<li><strong>오래갈지:</strong> 12월에만 20% 넘게 빠진 뒤의 기술적 반등으로 봅니다(Claude 판단). 다음 신호: ETF 순유입이 며칠 이어지는지, 다음 주 PCE.</li>
+<li><strong>채널 언급:</strong> 김창익(신사임당)이 "4년 주기로 보면 지금은 장기 보유 관점의 매수 구간"이라고 했고, 이경일(와이스트릿)은 AI 해킹이 RSA 암호를 예상보다 빨리 위협할 수 있다며 부정적 맥락으로 언급했습니다.</li>
+</ul></div><div class='card'><div class='hd'><h3>지난주 사건 점검</h3></div><p>뉴스 이벤트 절은 12/17부터 시작해 7일 전 사건이 없습니다. 12/17 사건(미중 칩 발언·보안 로봇 급락)은 12/24에 점검합니다.</p>
+<p>판단 재료이고 매수 지시가 아닙니다. 결정은 본인.</p></div></div></div></section>
+<section class='band sec' id='s3'><div class='wrap'><h2>근거: 지수 전망</h2><div class='prose'><ul>
+<li><strong>현재:</strong> 주말이라 12/18(금) 마감 그대로입니다. 코스피 5,150.48(-0.06%), 외국인 11거래일 연속 순매도. 미국 S&amp;P 500 7,292.94(+1.34%) 사흘 연속 상승(채널 밖 정보).</li>
+<li><strong>긍정 쪽:</strong> 성상현(김작가 TV, ABP자산운용): 하반기 하락은 연준의 9월·12월 기습 인상(확인) 탓이고, 생산성 중심의 'AI 2차 사이클' 전 조정이라 코스피 5,000 초반은 팔 때가 아니라 분할로 모을 구간, 기초체력상 7,000 회복 가능. 연준 인상은 2027년 1월에 끝날 가능성이 높다고 봤습니다(전망). 박현상(신사임당): 금리 피벗과 배당·주주환원이 맞물리면 6,500~7,000 기술적 반등 가능. 외국인이 돌아올 선결 조건은 미국 금리 안정.</li>
+<li><strong>신중 쪽:</strong> 김경필(김작가 TV): 사상 최대 실적에도 '지속 가능한가' 의심으로 멀티플이 급락했고, 2007·2018·2021년 고점에 물린 개인은 원금 회복에 30~36개월 걸렸는데 이번은 더 걸릴 수 있다. 단기 자금은 반등 때 손절 검토, 물타기 대신 저축으로 손실 비중 줄이기.</li>
+<li><strong>분포:</strong> 직전 '바닥·반등 기대 4, 신중 2'에 주말 긍정 2, 신중 1이 더해졌습니다. 모두 정상회담 전 녹화입니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s4'><div class='wrap'><h2>근거: 섹터별</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>반도체 대형</h3><span class='grade a'>긍정 3, 신중 1</span></div><p><span class='k'>근거</span> 박현상(신사임당): 삼성전자·SK하이닉스는 'PBR 1배 수준'(사실 아님: 네이버 기준 1.9배·2.8배)까지 빠진 저평가, 배당·주주환원 발표가 반등 계기. 김형철(같은 영상): 국내 메모리 PER '2.5배'(일부 사실: 선행 PER 3.5~3.9배) vs 미국 필수소비재 40배. 성상현(김작가 TV): 반도체지수는 닷컴 시기 50% 넘는 하락을 세 번 겪으며 올랐다. 김경필(김작가 TV): 실적 지속성 의심으로 멀티플 하락, 회복 3년 이상</p><p><span class='k'>위험</span> 1월 삼성전자 잠정실적, 외국인 매도</p></div><div class='card'><div class='hd'><h3>전력기기</h3><span class='grade a'>긍정 1</span></div><p><span class='k'>근거</span> 변영인(한국증권TV): 미국 인허가 개혁법(BAAJA) 12/3 발효(확인, 상원 11/19·하원 12/1 통과)로 인허가·소송 기간 단축. 3사 주가 고점 대비 약 -50%인데 수주잔고(3사 약 38조 원, 확인 못 함)는 사상 최대. 3분기 둔화는 환율 하락·조업일수 탓 일시적. 효성중공업 이연 매출 약 2,700억 원 4분기 반영(확인 못 함), HD현대일렉트릭 올해 첫 영업이익 1조 원(대체로 확인), LS일렉트릭 3분기 누적 이익 5,386억 원으로 작년 연간 초과(확인). 최선호 효성중공업</p><p><span class='k'>위험</span> AI 데이터센터 프로젝트 지연 노이즈, 환율</p></div><div class='card'><div class='hd'><h3>자동차·로봇</h3><span class='grade '>중립 2</span></div><p><span class='k'>근거</span> 변영인(한국증권TV): 현대차 고점 대비 -66%(확인), 본업 가치만으로도 부담 없는 가격이지만 4분기 전망 하향·수급 공백. 반등 계기는 CES 아틀라스 공정 실증과 2027년 양산 로드맵. 기아는 실적이 더 견조, 현대오토에버는 스마트팩토리 수혜. 박현상(신사임당): 현대차는 로봇보다 자동차 업황·자율주행 경쟁력을 보고 분할 매도·관리</p><p><span class='k'>위험</span> 대미 무역 압박, CES 전 기대 선반영</p></div><div class='card'><div class='hd'><h3>로봇·보안 테마</h3><span class='grade '>신중 1</span></div><p><span class='k'>근거</span> 박현상(신사임당): 테마주는 실체·밸류 확인 필수, CES 같은 이벤트 1~2주 전 미리 정리. 레인보우로보틱스·로보티즈는 단기 매매 대상으로만</p><p><span class='k'>위험</span> 하루 ±10~30% 변동</p></div><div class='card'><div class='hd'><h3>AI 산업</h3><span class='grade a'>긍정 1</span></div><p><span class='k'>근거</span> 이경일(와이스트릿, 솔트룩스): AI 에이전트 자기 복제·장시간 협업, 프런티어 랩 코드의 90%를 AI가 작성, 기술 전환기마다 새 수익 모델을 찾은 기업이 부를 장악. 한국은 독자 파운데이션 모델·'모두의 AI'로 주권 확보 필요</p><p><span class='k'>위험</span> 앤트로픽 '1년 13,873회' 공격 수치는 확인 못 함</p></div></div>
+<p>종목별로 어느 채널이 어떤 방향으로 말했는지:</p>
+<ul>
+<li><strong>반도체:</strong> 삼성전자·SK하이닉스(긍정: 신사임당 박현상, 김작가 TV 성상현 / 부정 사례: 김작가 TV 김경필), 엔비디아(긍정: 신사임당 김형철 '실적으로 고PER 정당화')</li>
+<li><strong>전력기기:</strong> 효성중공업(긍정·최선호), HD현대일렉트릭(긍정), LS일렉트릭(혼조: AI 데이터센터 지연 노이즈) — 한국증권TV 변영인</li>
+<li><strong>자동차·로봇:</strong> 현대차(중립: 변영인 / 혼조: 박현상 '분할 매도·관리'), 기아·현대모비스·현대오토에버(긍정: 변영인), 레인보우로보틱스·로보티즈(중립: 박현상 '단기 매매만')</li>
+<li><strong>AI·통신:</strong> 솔트룩스·KT(긍정: 와이스트릿 이경일, 출연자 본인 회사), 테슬라·마이크로소프트·아마존(긍정 사례: 같은 영상)</li>
+<li><strong>미국:</strong> 크라우드스트라이크(긍정: 김형철), 월마트·코스트코(중립: '필수소비재 PER 40배' 비교)</li>
+<li><strong>조심하라고 한 것:</strong> CES 직전 로봇 테마 추격, 단일 종목 레버리지 ETF(김경필: 고점 대비 -93% 상품 존재, 확인 못 함), 대출로 산 주식</li>
+</ul></div></div></section>
+<section class='band sec' id='s5'><div class='wrap'><h2>근거: 미국 증시</h2><div class='prose'><ul>
+<li><strong>12/18(금) 마감(채널 밖 정보):</strong> 다우 49,605.84(+1.29%), S&amp;P 500 7,292.94(+1.34%), 나스닥 24,798.46(+1.55%), 반도체지수 -0.2%, 마이크론 -6.3%. 주말이라 새 거래는 없습니다(<a href="https://wtbx.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/" target="_blank" rel="noopener">wtbx/로이터</a>).</li>
+<li><strong>일본은행(12/18):</strong> 정책금리를 1.25% → 1.5%로 올렸습니다(1995년 이후 최고, 7대 2). 추가 인상을 이어 가겠다고 했지만 시점은 말하지 않았고, 엔화는 잠깐 올랐다가 달러당 161엔대로 되돌아갔습니다(<a href="https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18" target="_blank" rel="noopener">Babypips</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents" target="_blank" rel="noopener">Bloomberg</a>). 엔저가 이어지면 한국 수출주(자동차·조선)와 경쟁하는 일본 기업에 유리합니다. 신사임당 김창익의 '엔화 160엔' 영상은 분석 대기 중입니다.</li>
+<li><strong>채널 의견:</strong> 김형철(신사임당): 미국에서 먼저 주도한 섹터·테마가 4~5개월 뒤 한국으로 옮겨 온다(보안주 사례). 성상현(김작가 TV): 연준이 긴축을 이어 갈지 볼 핵심 지표는 단위노동비용(임금 상승률 - 생산성).</li>
+</ul></div><div class='cards'><div class='card'><div class='hd'><h3>미국 보안주</h3></div><p>12/18 6~9% 급등 뒤 첫 거래일(12/21)이 시험대입니다. 김형철(신사임당)이 크라우드스트라이크 신고가를 국내 보안주 상승의 선행 신호로 들었습니다.</p></div><div class='card'><div class='hd'><h3>ETF</h3></div><p>오늘 영상에서 새 ETF 비교는 없습니다. 김형철(신사임당)은 초보일수록 지수 ETF·우량주 중심 배분을 권했고, 김경필(김작가 TV)은 단일 종목 레버리지 ETF의 큰 손실 위험을 경고했습니다.</p></div></div></div></section>
+<section class='band sec' id='s6'><div class='wrap'><h2>근거: 가상자산</h2><div class='prose'><ul>
+<li><strong>채널 전망:</strong> 김창익(신사임당): 미국이 비트코인을 뒷받침하는 목적은 달러 패권 유지와 디지털·AI 환경의 '최종 담보물' 확보. 4년 주기를 보면 4년 이상 장기 보유라면 지금은 저점 매수 구간(전망, 확인 대상 아님). 한국은 제도화가 뒤처졌다고 비판. 이경일(와이스트릿): AI 해킹이 암호 체계를 예상보다 빨리 위협할 수 있다(부정 맥락).</li>
+<li><strong>가격(채널 밖 정보):</strong> 12/19 약 47,100~47,300달러, 24시간 +5~7%, 숏 3억 달러 이상 청산, 현물 ETF 12/18 순유입 1,260만 달러(7거래일 만). 위 뉴스 이벤트 참고.</li>
+<li>코인 추천은 하지 않습니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s7'><div class='wrap'><h2>근거: 기관 시각</h2><div class='prose'><ul>
+<li><strong>증권사 리포트(네이버 증권 리서치):</strong> 주말이라 12/19 이후 새 자료 없음.</li>
+<li><strong>한국은행·KDI:</strong> 시장 관련 새 자료 없음. 한은은 지방 이전을 두고 대통령실의 '국가정책 협조' 요구에 '공개 토론'으로 맞서는 중입니다(SBS 8뉴스 제목 기준, 분석 대기).</li>
+<li><strong>일본은행:</strong> 위 미국 증시 절 참고(1.5%로 인상).</li>
+</ul></div></div></section>
+<section class='band sec' id='s8'><div class='wrap'><h2>방향을 가를 일정</h2><table class='cal'><tbody><tr><td>12/21(월)</td><td>한미 정상회담 뒤 첫 한국 장(주한미군·무역 압박 반영), 12월 1~20일 수출, 미국 보안주 급등 뒤 첫 거래일.</td></tr><tr><td>12/22~24</td><td>미국 11월 PCE 물가, 3분기 GDP 확정치. 한은 금융안정회의.</td></tr><tr><td>12월 중</td><td>금융위 해약환급금준비금 개편안(보험주). 방위비 분담·무역 후속 협의 일정.</td></tr><tr><td>12/24~25</td><td>크리스마스 휴장(미국 12/25, 한국 12/25).</td></tr><tr><td>12월 말</td><td>배당락, 연금저축·IRP 세액공제 납입 마감(12/31).</td></tr><tr><td>1월 초</td><td>삼성전자 4분기 잠정실적. <strong>1/6~9</strong> CES 2027(현대차그룹 아틀라스·로봇 부품).</td></tr></tbody></table></div></section>
+<section class='band sec' id='s9'><div class='wrap'><h2>공통 리스크</h2><div class='prose'><ul>
+<li><strong>대미 통상·안보 압박:</strong> 무역적자 시정 요구가 관세나 투자 압박으로 이어지면 자동차·조선·반도체 수출주가 함께 흔들릴 수 있고, 외국인 매도를 늘릴 수 있습니다.</li>
+<li><strong>외국인 매도와 메모리 고점론:</strong> 11거래일 연속 매도, 마이크론 '좋은 실적에도 하락'. 1월 삼성전자 실적이 다음 시험대입니다.</li>
+<li><strong>글로벌 긴축:</strong> 연준(내년 두 번 추가 인상 점도표), ECB 인상, 일본은행 1.5%. 다음 주 PCE가 높으면 기술주·장기채가 함께 흔들립니다.</li>
+<li><strong>이 자료의 한계:</strong> 주말 영상은 정상회담 전 녹화가 대부분이고, 신사임당의 월요일 전망 영상 여러 편과 SBS 뉴스는 분석 대기 중입니다. 채널 전망 적중률은 아직 쌓이는 중입니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='fc'><div class='wrap'><h2>팩트체크에서 걸린 주장</h2><p class='note'>주요 주장 10개 확인: 사실 5, 대체로 사실 2, 일부 사실 1, 사실 아님 1, 확인 불가 1, 미확인 43개는 다음으로</p><div class='cards'><div class='card'><div class='hd'><h3>신사임당</h3><span class='grade n'>사실 아님</span></div><p><strong>삼성전자와 SK하이닉스는 PBR 1배 수준까지 급락해 역사적 저점 구간에 도달했다.</strong></p><p class='note'>네이버 증권 기준 PBR은 삼성전자 1.91배, SK하이닉스 2.82배로 &#x27;1배 수준&#x27;이 아님. 주가는 52주 고점 대비 각각 약 -53%, -59%. · <a href='https://m.stock.naver.com/domestic/stock/005930/total' target='_blank' rel='noopener'>출처</a></p></div><div class='card'><div class='hd'><h3>신사임당</h3><span class='grade '>일부 사실</span></div><p><strong>미국의 대표 필수소비재 기업들은 PER이 40배에 달하는 반면 국내 메모리 반도체 기업은 PER 2.5배 수준으로 극단적 저평가 상태다.</strong></p><p class='note'>국내 메모리 대형주가 매우 낮은 PER인 것은 맞지만, 네이버 증권 컨센서스 선행 PER은 삼성전자 3.9배, SK하이닉스 3.5배로 &#x27;2.5배&#x27;보다 높음. 미국 필수소비재 PER 40배는 확인 못 함. · <a href='https://m.stock.naver.com/domestic/stock/005930/total' target='_blank' rel='noopener'>출처</a></p></div></div></div></section>
+<section class='band sec' id='ref'><div class='wrap'><h2>참고</h2><p class='note'>분석 정보: 영상 9편(신사임당 3, 김작가 TV 2, 와이스트릿 2, 한국증권TV 2), 영상 길이 합계 5.1시간(무료 한도 하루 8시간), 팩트체크 10개</p>
+<details><summary>적중률 추적용으로 기록한 전망 3개</summary><ul><li>김작가 TV · 코스피 7,000포인트 상승 · 기한 2027-03-19</li><li>신사임당 · 코스피 6,500~7,000포인트 · 기한 2027-12-31 · 전제: 기술적 반등 국면 전개 및 금리 피벗 가시화 시</li><li>와이스트릿 · 글로벌 AI 에이전트 시장 139.1210억 달러 이상 · 기한 2033-12-31</li></ul></details>
+<details><summary>분석한 영상 9편</summary><ul><li>김작가 TV · <a href='https://youtu.be/EzpsXUIYf6w' target='_blank' rel='noopener'>대출 받아 주식 산 3040, 정말 비참한 삶 시작됐다 (김경필 머니트레이너)</a></li><li>김작가 TV · <a href='https://youtu.be/Z_esYCpE7EY' target='_blank' rel='noopener'>2027년을 주도할 기업, 저는 &#x27;이 기업&#x27;을 보고 있습니다 (성상현 전무)</a></li><li>신사임당 · <a href='https://youtu.be/OxP6m8Ti_U8' target='_blank' rel='noopener'>&quot;이때 현금 챙기세요&quot; 삼성전자, SK하이닉스 월요일부터 무시무시한 가격 나올 겁니다  (박현상 대표, 김형철 팀장 / 다큐임당 풀버전)</a></li><li>신사임당 · <a href='https://youtu.be/kHcbAdBG1kc' target='_blank' rel='noopener'>&quot;러시아 본토 폭격 미쳤다&quot; 러시아가 발칵 뒤집혔다 (조의준 대표 / 2부)</a></li><li>신사임당 · <a href='https://youtu.be/RK2XgHBZ4v8' target='_blank' rel='noopener'>워렌버핏 경고에 전세계 발칵 뒤집혔다, 금 비트코인 180도 뒤집힐 겁니다 (김창익 대표 / 1부)</a></li><li>와이스트릿 · <a href='https://youtu.be/_dbpj6X-QJM' target='_blank' rel='noopener'>운 좋은 사람만 몰래 쓰는 마음 뇌 세팅 방법 / &#x27;베끼고 배우고 바꾸고&#x27; / 이대호 와이스트릿 대표 [성공예감 별책부록]</a></li><li>와이스트릿 · <a href='https://youtu.be/Wrpouo1M9XA' target='_blank' rel='noopener'>&#x27;모두가 적군&#x27; 핵 실험과 똑같아진 AI 개발...AI가 AI를 낳는 시대에 우리는 무엇을 해야 하나 / 이경일 대표 (풀버전)</a></li><li>한국증권TV · <a href='https://youtu.be/HIw58-wM42I' target='_blank' rel='noopener'>현대차 주가 대반전 드디어 시작되나? 1주라도 있다면 꼭 &#x27;이렇게&#x27; 하세요ㅣ기업공시연구소 변영인 대표ㅣ예민수의 경제TALK</a></li><li>한국증권TV · <a href='https://youtu.be/BwGjaTRqVqI' target='_blank' rel='noopener'>&quot;반토막 난 전력설비 재평가 신호 떴다&quot; 2027년 &#x27;이것&#x27; 터지면 날아간다ㅣ기업공시연구소 변영인 대표ㅣ예민수의 경제TALK</a></li></ul></details>
+</div></section></main></body></html>

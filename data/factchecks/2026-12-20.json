@@ -1,0 +1,90 @@
+[
+ {
+  "claim_id": 2240,
+  "status": "mostly_true",
+  "note": "미국 에너지 인허가 개혁법(BAAJA, H.R.2347)은 상원 11/19, 하원 12/1 통과, 12/3 트럼프 서명으로 발효. 최종 평가서 뒤 45일 안 결정, 소송 150일 안 제기 등 기간 단축은 맞음. '국내 전력설비 구조적 수혜'는 해석.",
+  "sources": [
+   "https://www.esnews.kr/news/articleView.html?idxno=7744",
+   "https://www.industrynews.co.kr/news/articleView.html?idxno=90622"
+  ]
+ },
+ {
+  "claim_id": 2244,
+  "status": "mostly_true",
+  "note": "HD현대일렉트릭이 2026년 국내 전력기기 업계 처음으로 영업이익 1조 원을 넘길 것이 유력하다는 보도는 맞음(3분기 3,220억·4분기 3,700억 원대 전망). 내년 1.4조 원 추정치는 확인 못 함.",
+  "sources": [
+   "https://news.bizwatch.co.kr/article/industry/2026/10/02/0001",
+   "https://www.businesspost.co.kr/BP?command=article_view&num=449335"
+  ]
+ },
+ {
+  "claim_id": 2245,
+  "status": "true",
+  "note": "LS일렉트릭 2026년 3분기 누적 영업이익 5,386억 원으로 2025년 연간 4,270억 원을 26% 넘김. 3분기 영업이익 2,335억 원 역대 최대.",
+  "sources": [
+   "https://www.datanews.co.kr/news/article.html?no=147096",
+   "https://zdnet.co.kr/view/?no=20261021113150"
+  ]
+ },
+ {
+  "claim_id": 2250,
+  "status": "true",
+  "note": "연준은 2026년 9월과 12월 두 차례 올려 12/9 기준금리 4.00~4.25%. 점도표는 2027년 두 번 추가 인상.",
+  "sources": [
+   "https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html",
+   "https://journalarta.com/en/2026/12/10/fomc-december-2026-fed-rate-hike-dot-plot/"
+  ]
+ },
+ {
+  "claim_id": 2263,
+  "status": "true",
+  "note": "러시아 중앙은행 거시 설문에서 2026년 성장률 전망 0.7%(0.6%에서 상향). 경제부 전망은 0.6% 이상, 중앙은행 자체 전망 0.0~1.0%.",
+  "sources": [
+   "https://tass.com/economy/2231991",
+   "https://interfax.com/newsroom/top-stories/119910/"
+  ]
+ },
+ {
+  "claim_id": 2264,
+  "status": "true",
+  "note": "EU·영국은 2026년 2월부터 러시아산 원유 가격 상한을 배럴당 44.10달러로 낮춤(동적 상한제).",
+  "sources": [
+   "https://finance.ec.europa.eu/news/new-dynamic-mechanism-lower-price-cap-russian-crude-oil-4410-barrel-2026-01-15_en",
+   "https://www.brusselstimes.com/1922034/eu-lowers-russian-oil-cap-to-under-45-using-dynamic-pricing-system"
+  ]
+ },
+ {
+  "claim_id": 2236,
+  "status": "unverifiable",
+  "note": "앤트로픽은 AI 에이전트를 이용한 사이버 공격 사례(중국 연계 조직의 자동화 첩보 공격 등)를 공개했지만, '1년 13,873회' 수치는 공개 자료에서 찾지 못함.",
+  "sources": [
+   "https://anthropic.com/news/disrupting-AI-espionage"
+  ]
+ },
+ {
+  "claim_id": 2274,
+  "status": "true",
+  "note": "네이버 증권 기준 현대차 52주 최고 787,000원, 최근 종가 265,000원으로 고점 대비 약 -66%.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2286,
+  "status": "false",
+  "note": "네이버 증권 기준 PBR은 삼성전자 1.91배, SK하이닉스 2.82배로 '1배 수준'이 아님. 주가는 52주 고점 대비 각각 약 -53%, -59%.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2291,
+  "status": "mixed",
+  "note": "국내 메모리 대형주가 매우 낮은 PER인 것은 맞지만, 네이버 증권 컨센서스 선행 PER은 삼성전자 3.9배, SK하이닉스 3.5배로 '2.5배'보다 높음. 미국 필수소비재 PER 40배는 확인 못 함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ }
+]
