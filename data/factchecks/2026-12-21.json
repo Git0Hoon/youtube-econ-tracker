@@ -1,0 +1,53 @@
+[
+ {
+  "claim_id": 2297,
+  "status": "mostly_true",
+  "note": "버크셔 해서웨이 현금은 2026년 3분기 말 3,774억 달러로 맞음(2분기 3,655억 달러에서 증가). '자기자본의 약 50%' 비율은 확인 못 함.",
+  "sources": [
+   "https://en.ilsole24ore.com/art/berkshire-hathaway-cresce-377-miliardi-dollari-montagna-liquidita-AJc4sY8B"
+  ]
+ },
+ {
+  "claim_id": 2299,
+  "status": "mostly_true",
+  "note": "애플은 2012년 말부터 2026년 2분기까지 8,800억 달러 넘게 자사주를 사들였고 유통 주식 수는 44% 넘게 줄었음(모틀리풀). '9,010억 달러·약 45%'는 최근 분기를 더하면 근접. '주가 14배의 핵심 동력'은 해석.",
+  "sources": [
+   "https://www.fool.com/investing/2026/09/13/apple-bought-back-880-billion-stock-tim-cook/"
+  ]
+ },
+ {
+  "claim_id": 2306,
+  "status": "true",
+  "note": "현대차 2026년 3분기 영업이익 2조 6,772억 원으로 전년 대비 5.5% 증가, 매출은 파업·판매 부진으로 3.4% 감소. 말한 수치와 맞음.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000342998",
+   "https://www.koreancenter.or.kr/news/articleView.html?idxno=1431882"
+  ]
+ },
+ {
+  "claim_id": 2305,
+  "status": "mostly_true",
+  "note": "수입차 1~11월 누적 등록 34만 3,871대(+23.4%)로 이미 지난해 연간(30만 7,377대)을 넘어 연간 37만 대 안팎이 될 흐름은 맞음. 테슬라는 단일 브랜드 첫 연 10만 대. 국산차 내수 129만 대는 확인 못 함.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261203102305"
+  ]
+ },
+ {
+  "claim_id": 2337,
+  "status": "true",
+  "note": "SNE리서치 집계로 K배터리 3사의 중국 제외 시장 점유율은 37.6%에서 27.2%로 떨어졌고, 글로벌 점유율도 CATL·BYD 확대로 하락 추세. 말한 방향과 맞음.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000333596",
+   "https://mobile.newsis.com/view/NISX20260508_0003621922"
+  ]
+ },
+ {
+  "claim_id": 2366,
+  "status": "mixed",
+  "note": "두 회사가 매우 낮은 PER인 것은 맞지만, 네이버 증권 컨센서스 기준 12개월 선행 PER은 삼성전자 약 3.9배, SK하이닉스 약 3.5배(12/19 확인)로 '2배'보다 높음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ }
+]
