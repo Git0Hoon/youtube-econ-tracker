@@ -1,0 +1,152 @@
+[
+ {
+  "claim_id": 2385,
+  "status": "mostly_true",
+  "note": "올해 사이드카가 코스피 65회·코스닥 42회로 합계 107회(12/19 보도)인 것은 맞음. '6월 19일까지 122% 급등'은 확인 못 함.",
+  "sources": [
+   "https://www.speconomy.com/news/articleView.html?idxno=421163"
+  ]
+ },
+ {
+  "claim_id": 2387,
+  "status": "true",
+  "note": "오라클 2분기(회계) 잉여현금흐름 -244억 달러, 2028 회계연도 하반기 흑자 전환 전망, 고객 선급금 400억 달러 예상은 회사 발표와 맞음.",
+  "sources": [
+   "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+  ]
+ },
+ {
+  "claim_id": 2388,
+  "status": "mixed",
+  "note": "매출 636억 달러와 다음 거래일 주가 약 -6.2%는 맞음. 다만 유안타증권에 따르면 다음 분기 안내(680억 달러)는 시장 평균 예상을 웃돌았고, 하락 이유는 이익률 정체와 가격 상승 둔화 우려로 봄. 자사주 360억 달러는 확인 못 함.",
+  "sources": [
+   "https://m.stock.naver.com/research/industry/47613"
+  ]
+ },
+ {
+  "claim_id": 2389,
+  "status": "mostly_true",
+  "note": "12/17 러트닉 상무장관 청문회 뒤 엔비디아 약 10~12%, 필라델피아 반도체지수 +8.65%는 맞음. SOXL +43.2%는 확인 못 함.",
+  "sources": [
+   "https://finance.biggo.com/news/44a9f773-7fcd-4dc4-a55a-a2e922d691d4",
+   "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197"
+  ]
+ },
+ {
+  "claim_id": 2391,
+  "status": "mostly_true",
+  "note": "장관의 '해외 유료 AI 90%' 발언과 성능 논란은 맞음(반크 분석에서 응답 40%에 사실 오류). 학회의 '낙제점' 평가는 확인 못 함.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1728181/%EB%AC%B4%EB%A3%8C-%EB%B2%84%EC%A0%84%EC%97%90%EB%8F%84-%EB%B0%80%EB%A6%AC%EB%8A%94-%E2%80%98%EB%AA%A8%EB%91%90-AI%E2%80%992-2026"
+  ]
+ },
+ {
+  "claim_id": 2392,
+  "status": "true",
+  "note": "뉴욕 연준이 넉 달 멈췄던 단기국채 매입(준비금 관리)을 12/14~1/14 약 100억 달러 규모로 재개함.",
+  "sources": [
+   "https://www.tokenpost.com/news/regulation/76530"
+  ]
+ },
+ {
+  "claim_id": 2394,
+  "status": "true",
+  "note": "미 재무부는 현금 잔고를 12월 말 8,500억 달러에서 1월 말 약 1조 250억 달러까지 늘리는 것으로 가정함(±500억 달러).",
+  "sources": [
+   "https://cryptoslate.com/bitcoins-liquidity-hopes-sit-between-two-projected-treasury-cash-peaks/"
+  ]
+ },
+ {
+  "claim_id": 2395,
+  "status": "mostly_true",
+  "note": "동일가중 S&P 500(RSP)은 올해 +8.3%로 시총가중(SPY) +1.0%를 앞섬(12/15 기준). 10/6 고점 이후에도 -2.3% 대 -11.6%. 가치주 지수 비교는 확인 못 함.",
+  "sources": [
+   "https://www.leadlagreport.com/equal-weight-sp500-beat-spy-731-bps-2026-credit-defensive-rotation/"
+  ]
+ },
+ {
+  "claim_id": 2398,
+  "status": "mostly_true",
+  "note": "오라클 5년 CDS가 12월 초 400bp를 넘은 것과 데이터센터 채권 스프레드 확대는 맞음. 165bp·590bp 수치는 확인 못 함.",
+  "sources": [
+   "https://www.tokenpost.com/news/investing/74798",
+   "https://www.apollo.com/wealth/insights-news/insights/daily-spark/credit-is-signaling-an-ai-capex-slowdown"
+  ]
+ },
+ {
+  "claim_id": 2404,
+  "status": "mostly_true",
+  "note": "현대차그룹이 12/18 새만금 AI 데이터센터(약 5.8조→10조 원) 투자협약을 맺은 것은 맞음. 다만 12/21 급등 이유로 기사들이 주로 꼽은 것은 CES 아틀라스 기대.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2663158",
+   "https://www.hankyung.com/article/2026122135571"
+  ]
+ },
+ {
+  "claim_id": 2425,
+  "status": "mostly_true",
+  "note": "한국은행 금 보유량은 12월 매입 뒤 104.75톤, 외환보유액의 약 3.4%(시가)로 '100톤 수준'은 맞음. 독일 비중 70%는 확인 못 함. 한은은 13년 만에 실물 금 매입을 재개함.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000352706"
+  ]
+ },
+ {
+  "claim_id": 2428,
+  "status": "mostly_true",
+  "note": "스테이블코인 발행사가 단기국채 수요를 늘린 것은 맞음(상위 2곳의 보유액이 5년간 약 2,000억 달러 증가). 다만 샌프란시스코 연준은 미국 정부 자금 수요에 비하면 아직 작다고 평가. '달러 패권 강화'는 해석.",
+  "sources": [
+   "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/09/stablecoin-issuers-growing-appetite-for-treasury-securities/"
+  ]
+ },
+ {
+  "claim_id": 2436,
+  "status": "mixed",
+  "note": "아폴로가 AI 투자가 미국 실질 성장의 약 65%를 설명한다고 한 것은 맞음. 다만 수입을 빼지 않은 총액 기준이고, 공식 통계의 핵심 두 항목만으로 계산하면 약 38%라는 반론이 있음.",
+  "sources": [
+   "https://fourweekmba.com/ai-apollo-ai-drove-65-of-us-growth-bea-core-lines-show-38/"
+  ]
+ },
+ {
+  "claim_id": 2437,
+  "status": "mostly_true",
+  "note": "2026년 약 110%에서 2027년 40~45%, 2028년 한 자릿수로 둔화한다는 전망이 있어 방향은 맞음. 제시한 47%·13%와는 기관마다 수치가 조금 다름.",
+  "sources": [
+   "https://cryptobriefing.com/hyperscaler-capex-growth-to-slow-from-40-in-2027-to-single-digits-in-2028/",
+   "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-capex-growth-slows-45-152450859.html"
+  ]
+ },
+ {
+  "claim_id": 2441,
+  "status": "true",
+  "note": "12/14 유럽의회 3개 상임위가 수정안을 통과시켰고(찬성 106), 한국산 자동차 부품은 유럽산으로 인정하되 완성차와 배터리는 뺌. 최종 확정 전 단계이고, 이후 한국 부품 인정을 뒤집으려는 움직임도 보도됨.",
+  "sources": [
+   "https://www.greened.kr/news/articleView.html?idxno=357629",
+   "https://www.fnnews.com/news/202612171451057978"
+  ]
+ },
+ {
+  "claim_id": 2445,
+  "status": "mixed",
+  "note": "2027년 미국 데이터센터가 계획보다 덜 지어질 수 있다는 논쟁은 있음. 다만 세미애널리시스의 최근 공개 글은 2027년 약 38GW 완공을 예상하고, 25GW는 다른 투자자가 내놓아 세미애널리시스가 반박한 수치에 가까움. 인용한 보고서는 찾지 못함.",
+  "sources": [
+   "https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums",
+   "https://finance.biggo.com/news/0db40fc05db8e3a3"
+  ]
+ },
+ {
+  "claim_id": 2457,
+  "status": "mostly_true",
+  "note": "지난주 증시 전망 기사에서 코스피 12개월 선행 PBR은 5,150선에서 0.96배로 집계돼 1배는 약 5,360. '약 5,330'과 비슷함. 거래소 기준 수치 자체는 확인 못 함.",
+  "sources": [
+   "https://www.viva100.com/article/20261219500267"
+  ]
+ },
+ {
+  "claim_id": 2459,
+  "status": "mostly_true",
+  "note": "하나증권은 현재 주가가 이익 추정치 삼성전자 -70%, SK하이닉스 -64%를 반영한 수준이라고 계산해 방향이 맞음. 다만 같은 자료의 12개월 선행 PBR은 1.05배와 1.16배로 '0.8~1.0배'보다 높음.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41209"
+  ]
+ }
+]
