@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>경제 유튜브 일일 리포트 2026-12-23</title><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap'><style>
+/* VOICE 증권사 리서치센터의 아침 하우스뷰: 결론과 숫자가 먼저 (사용자가 고른 12/6 페이지 구성)
+   IDEA 하늘색 띠에 오늘의 결론, 아래로 판단(대응·섹터 순위·후보) 먼저, 근거는 그 아래
+   PICTURE 섹터·종목·판정을 한 장씩 카드로
+   COLOUR 하늘색 띠, 잉크 남색, 핵심 숫자는 주황 / 밤은 짙은 남색
+   TYPE Outfit 숫자·제목 + Noto Sans KR 본문 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--sky:light-dark(#4fb3e8,#16466b);
+--soft:light-dark(#eef6fc,#12233a);--line:light-dark(#d7e3ee,#24384f);--mute:light-dark(#4d6079,#9fb2c8);--or:#ff7a1a;
+--neg:light-dark(#c2410c,#ff9d5c);--pos:light-dark(#0b6bb0,#7cc8f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sky);color:light-dark(#10223a,#f2f7fc)}
+.eyebrow{font:600 14px "Outfit","Noto Sans KR",sans-serif;letter-spacing:.02em;margin:0 0 10px;opacity:.85}
+h1{font:700 clamp(28px,4.2vw,46px)/1.12 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h2{font:700 clamp(22px,2.6vw,30px)/1.2 "Outfit","Noto Sans KR",sans-serif;margin:0 0 14px;text-wrap:balance}
+h3{font-size:19px;margin:0}h4{font-size:16px;margin:14px 0 4px}
+.lead{max-width:70ch;font-size:17px;margin:0 0 18px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+.alloc{background:light-dark(#ffffff,#0f2236);color:var(--ink);border-radius:14px;padding:20px}
+.alloc table{width:100%;border-collapse:collapse;font-size:15px}
+.alloc td,.alloc th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
+.alloc td:first-child,.alloc th:first-child{text-align:left}.alloc th{font-weight:500;color:var(--mute)}
+.big{font:700 clamp(30px,4vw,44px)/1 "Outfit",sans-serif;color:var(--or)}
+.mid{font:700 26px/1 "Outfit",sans-serif}
+.kpis{display:flex;flex-wrap:wrap;gap:18px 30px;margin:10px 0 14px}.kpis small{display:block;font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}.top .note{color:inherit;opacity:.85}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;min-height:40px;display:inline-flex;align-items:center}
+a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+html{scroll-padding-top:72px}
+.sec{border-top:1px solid var(--line)}
+.prose{max-width:78ch}.prose p,.wide p{margin:8px 0}.wide>p,.wide>ul{max-width:78ch}.prose ul,.card ul{margin:6px 0;padding-left:1.2em}li{margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
+.hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+.grade{font:600 13px "Outfit","Noto Sans KR",sans-serif;padding:3px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}
+.grade.a{background:var(--or);color:#10223a}.grade.n{background:var(--neg);color:#fff}
+.card p{margin:8px 0}.k{display:inline-block;font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mute)}td{overflow-wrap:anywhere}
+.cal{max-width:860px}.cal td{padding:10px 8px}
+.cal td:first-child{white-space:nowrap;font-weight:700;font-family:"Outfit","Noto Sans KR",sans-serif;width:8em}
+a{color:var(--pos)}
+.alert{background:var(--or);color:#10223a;font-weight:700;border-radius:12px;padding:12px 16px;margin:12px 0;max-width:860px}
+.alert a{color:#10223a}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:10px 0;max-width:860px}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}.cal td:first-child{width:auto;white-space:normal}}
+</style></head><body>
+<header class='band top'><div class='wrap'>
+<p class='eyebrow'>경제 유튜브 일일 리포트 · 2026-12-23</p>
+<h1>미국 반도체 급락의 충격이 오늘 한국 장에 넘어올 차례입니다.</h1><p class='lead'>간밤 필라델피아 반도체지수가 4.57% 빠졌습니다. 중국향 수출통제법의 하원 통과에 S&amp;P의 엔비디아 신용등급 강등이 겹쳤기 때문입니다. 코스피는 12/22 이미 2.21% 내린 5,173.41로 마감했고 외국인은 13거래일째 팔았습니다. 하락장에서 버틴 쪽은 방산·우주와 기아 같은 비반도체이고, 반도체 대형주는 중립으로, 장비주는 계속 조심으로 봅니다. 오늘 밤 10시 30분 미국 PCE가 다음 고비입니다.</p><p class='note'>유튜브 경제 채널들의 의견을 모아 검증한 판단 재료입니다. 종목은 영상에서 언급된 것을 정리했을 뿐 매수·매도 권유가 아니며, 투자 결정과 책임은 본인에게 있습니다.</p></div></header>
+<nav class='scroll' aria-label='섹션'><a href='#s0'>한국 섹터 우세 순위</a><a href='#s1'>미국 섹터·종목 후보</a><a href='#s2'>뉴스 이벤트와 수혜</a><a href='#s3'>근거: 지수 전망</a><a href='#s4'>근거: 섹터별</a><a href='#s5'>근거: 미국 증시</a><a href='#s6'>근거: 가상자산</a><a href='#s7'>근거: 기관 시각</a><a href='#s8'>방향을 가를 일정</a><a href='#s9'>공통 리스크</a><a href='#fc'>팩트체크</a><a href='#ref'>참고</a></nav><main>
+<section class='band sec' id='s0'><div class='wrap'><h2>한국 섹터 우세 순위</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>1. 방산</h3><span class='grade a'>우세(올라옴, 추격 주의)</span></div><p><span class='k'>좋은 종목</span> LIG디펜스앤에어로스페이스, 한화에어로스페이스, 한국항공우주</p><p><span class='k'>한 줄 이유</span> 코스피가 2.2% 빠진 12/22에도 한국항공우주 +6.9%, 한화에어로스페이스 +3.9%, LIG +2.8%. 한화투자증권은 LIG를 '비중 확대에 매력적'으로 봄. 반대로 차영주(신사임당)는 수주잔고 감소를 들어 관망 의견</p></div><div class='card'><div class='hd'><h3>2. 자동차·로봇 부품</h3><span class='grade a'>우세(추격 주의)</span></div><p><span class='k'>좋은 종목</span> 현대모비스, 현대오토에버, 기아</p><p><span class='k'>한 줄 이유</span> 12/22 기아 +3.7%. 염정(한국증권TV)은 모비스와 오토에버를 그룹 로봇·AI의 핵심으로 꼽되, 낮아진 목표가를 상단으로 나눠 사고팔라고 함. 차영주는 로봇주는 반등 때 정리하라고 해 의견이 갈림</p></div><div class='card'><div class='hd'><h3>3. 전력기기</h3><span class='grade '>중립(내려옴)</span></div><p><span class='k'>좋은 종목</span> 효성중공업, HD현대일렉트릭</p><p><span class='k'>한 줄 이유</span> 차영주의 최선호는 효성중공업. 3사 수주잔고 38조 원(확인). 다만 AI 투자 걱정에 12/22 HD현대일렉트릭 -4.2%, 효성중공업 -1.9%</p></div><div class='card'><div class='hd'><h3>4. 반도체 대형</h3><span class='grade '>중립(내려옴)</span></div><p><span class='k'>좋은 종목</span> 삼성전자, SK하이닉스</p><p><span class='k'>한 줄 이유</span> 12/22 삼성전자 -3.6%, SK하이닉스 -5.2%. 간밤 SK하이닉스 ADR도 -4.6%. 싸다는 데는 채널과 증권사가 같지만, 외국인이 하루 1조 1,357억 원을 팔아 살 주체가 부족함. 1월 초 삼성전자 잠정실적이 분기점</p></div><div class='card'><div class='hd'><h3>5. 조선</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목</span> HD현대중공업, 한화오션</p><p><span class='k'>한 줄 이유</span> HD현대중공업 +1.1%, 한화오션 -0.8%. DS투자증권은 미국발 LNG선 발주로 2027년부터 배값 상승을 예상해 매수 의견. 차영주는 관망</p></div><div class='card'><div class='hd'><h3>6. 2차전지·ESS</h3><span class='grade '>중립</span></div><p><span class='k'>좋은 종목</span> 삼성SDI, LG에너지솔루션</p><p><span class='k'>한 줄 이유</span> 차영주는 ESS 수혜로 두 종목에 긍정적. 그러나 삼성SDI는 12/22 저녁 기준 -6.8%로 약함</p></div><div class='card'><div class='hd'><h3>7. 반도체 장비</h3><span class='grade n'>열세</span></div><p><span class='k'>좋은 종목</span> 조심: 주성엔지니어링, 원익IPS, 한미반도체</p><p><span class='k'>한 줄 이유</span> 12/22 주성 -8.5%, 원익IPS -6.9%, 한미반도체 약 -7%. 이미 납품한 장비의 정비까지 허가 대상이 될 수 있다는 걱정</p></div></div>
+<p>판단 재료이고 매수 지시가 아닙니다. 근거는 아래, 결정은 본인.</p></div></div></section>
+<section class='band sec' id='s1'><div class='wrap'><h2>미국 섹터·종목 후보</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>1. 미국 지수(반도체 비중 낮은 쪽)</h3><span class='grade a'>우세</span></div><p><span class='k'>좋은 종목·ETF</span> VOO, 동일가중 S&amp;P 500(RSP)</p><p><span class='k'>한 줄 이유</span> 반도체가 4.6% 빠진 날 S&amp;P 500은 -0.42%, 다우는 -0.04%에 그침. 하나증권도 VOO를 중심에 두고 반도체 비중을 조절하며 RSP를 곁들이라고 제안</p></div><div class='card'><div class='hd'><h3>2. AI 플랫폼</h3><span class='grade a'>우세</span></div><p><span class='k'>좋은 종목·ETF</span> 아마존, 메타, 알파벳</p><p><span class='k'>한 줄 이유</span> 12/22 메타 +1.3%, 아마존 +1.2%, 알파벳 -0.1%로 버팀. 칩을 파는 쪽보다 쓰는 쪽이 규제에서 멂(Claude 판단)</p></div><div class='card'><div class='hd'><h3>3. 미국 에너지</h3><span class='grade '>중립(올라옴)</span></div><p><span class='k'>좋은 종목·ETF</span> 셰브론, 엑슨모빌</p><p><span class='k'>한 줄 이유</span> 브렌트유 93.90달러(+3.6%)로 3주 만의 최고 수준. 셰브론 +2.0%, 엑슨모빌 +1.8%. 중동 공격이 멈추면 되돌림</p></div><div class='card'><div class='hd'><h3>4. 사이버 보안</h3><span class='grade '>중립(추격 주의)</span></div><p><span class='k'>좋은 종목·ETF</span> BUG(글로벌X 보안 ETF), 크라우드스트라이크</p><p><span class='k'>한 줄 이유</span> 이효석(김작가 TV)은 개별주 대신 BUG를 나눠 모으라고 제안. 팔로알토는 올해 +168%, 예상이익의 약 112배로 비쌈</p></div><div class='card'><div class='hd'><h3>5. AI 반도체</h3><span class='grade n'>열세(내려옴)</span></div><p><span class='k'>좋은 종목·ETF</span> 조심: 엔비디아, AMD, 마벨</p><p><span class='k'>한 줄 이유</span> 엔비디아 -4.6%, AMD -5.8%, 마벨은 장중 -9% 안팎. 신용등급 강등과 대통령 서명 여부가 부담</p></div></div>
+<p>추적 채널이 국내 위주라 미국 판단은 채널 밖 자료 비중이 큽니다.</p></div></div></section>
+<section class='band sec' id='s2'><div class='wrap'><h2>뉴스 이벤트와 수혜</h2><div class='cards'><div class='card'><div class='hd'><h3>수출통제법 후폭풍과 엔비디아 신용등급 강등</h3></div><ul>
+<li><strong>무슨 일(새 전개):</strong> 어제 전한 수출통제법에 시장이 본격 반응했습니다. 12/22 S&amp;P는 엔비디아 신용등급을 AA에서 AA-로 낮추고 전망도 '부정적'으로 뒀습니다. 중국 수출통제 위반 조사와 경영 관리 문제가 이유이고, 사업과 재무의 기본 체력은 견고하다고 했습니다(<a href="https://supple.kr/news/cmxz4bn5twt5wcmlotnuiccgo" target="_blank" rel="noopener">서플/연합</a>, <a href="https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html" target="_blank" rel="noopener">야후파이낸스</a>). 필라델피아 반도체지수는 -4.57%였습니다(<a href="https://seoul.co.kr/news/economy/2026/12/23/20261223500005" target="_blank" rel="noopener">서울신문</a>).</li>
+<li><strong>서명은 아직:</strong> 백악관은 서명 여부를 밝히지 않았습니다. 이송된 뒤 일요일을 빼고 10일 안에 결정해야 하고, 의회 회기는 1/3에 끝납니다(<a href="https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html" target="_blank" rel="noopener">야후파이낸스</a>, <a href="https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/" target="_blank" rel="noopener">VLSI코리아</a>).</li>
+<li><strong>피해:</strong> 엔비디아 -4.6%, AMD -5.8%, ASML -4.2%, 마이크론 -3.3%. 한국은 주성엔지니어링 -8.5%, 원익IPS -6.9%, SK하이닉스 -5.2%, 삼성전자 -3.6%.</li>
+<li><strong>1차 수혜:</strong> 희토류(다음 카드).</li>
+<li><strong>2차 수혜(덜 반영):</strong> 삼성전자·SK하이닉스. 이미 돌아가는 중국 공장은 새 장비 규제에서 예외가 될 수 있고(<a href="https://www.voakorea.com/a/8238807.html" target="_blank" rel="noopener">VOA</a>), 중국 메모리 증설이 막히면 하반기 가격에 도움이 됩니다. 씨티도 이를 하반기 회복 근거로 들었지만, 상반기는 약세로 보고 두 회사 목표가를 낮췄습니다(<a href="https://www.ajunews.com/view/20261218153841276" target="_blank" rel="noopener">아주경제</a>).</li>
+<li><strong>추격 위험:</strong> 떨어지는 중이라 추격보다 '너무 일찍 사는' 위험이 큽니다. 어제 한국 장은 간밤 미국 하락을 다 반영하지 못했습니다.</li>
+<li><strong>오래갈지:</strong> 규제는 구조적, 하루 낙폭은 과한 면도 있습니다(Claude 판단). 엔비디아의 분기 매출 전망에는 원래 중국 데이터센터 매출이 빠져 있습니다. 다음 신호: 대통령 서명, 중국의 대응.</li>
+<li><strong>채널 언급:</strong> 김장열(신사임당)은 메모리 가격 전망 하향이 규제에 따른 일시적 조정이고 하반기 반등 가능성이 있다고 봤습니다.</li>
+</ul></div><div class='card'><div class='hd'><h3>희토류 급등, 중국 보복 우려</h3></div><ul>
+<li><strong>무슨 일:</strong> 중국 상무부가 "단호히 대응 조치를 하겠다"고 하자 희토류주가 뛰었습니다. 다만 <strong>중국은 희토류를 직접 언급하지 않았습니다.</strong> 미중 휴전과 희토류 통제 유예는 1/10에 끝납니다(<a href="https://www.financialmarkets.com/article/rare-earth-stocks-surged-after-beijing-threatened-to-answer-the-chip-bill-china" target="_blank" rel="noopener">파이낸셜마켓</a>, <a href="https://www.newspim.com/news/view/20261222000386" target="_blank" rel="noopener">뉴스핌</a>).</li>
+<li><strong>1차 수혜(이미 오름):</strong> 미국 MP머티리얼즈 장중 +16%, USA레어어스 장중 +9%. 한국 유니온머티리얼 +17.8%, 유니온 +15.7%.</li>
+<li><strong>2차 수혜(덜 오름):</strong> 고려아연(+0.9%). 중국 밖에서 희소금속을 만드는 대형주라는 논리지만 희토류와 직접 연결은 약합니다(Claude 판단).</li>
+<li><strong>피해:</strong> 실제로 통제하면 자석을 쓰는 전기차·로봇·방산이 원가와 조달에서 부담을 받습니다.</li>
+<li><strong>추격 위험:</strong> 매우 높음. 유니온머티리얼은 12/22 장 초반 +29%에서 +17.8%로 밀렸습니다. 올해 1/7에도 같은 테마로 상한가(1,747원)를 쳤지만 일주일 만에 1,510원으로 약 14% 내렸습니다(<a href="https://m.stock.naver.com/domestic/stock/047400/price" target="_blank" rel="noopener">네이버 증권</a>).</li>
+<li><strong>오래갈지:</strong> 한국 관련주는 일회성 테마로 봅니다(Claude 판단). 다음 신호: 중국의 구체적 조치, 1/10 휴전 연장.</li>
+<li><strong>채널 언급:</strong> 없음.</li>
+</ul></div><div class='card'><div class='hd'><h3>우주항공 급등, 위성 계약과 정부 투자</h3></div><ul>
+<li><strong>무슨 일:</strong> AP위성이 한국항공우주연구원과 위성 장비 개발 계약을 맺고 상한가를 쳤습니다. 정부가 12/16 내놓은 국가전략기술 계획(내년 예산 13.7조 원, 재사용 발사체·위성통신 포함)도 거론됩니다(<a href="https://cbci.co.kr/news/articleView.html?idxno=638449" target="_blank" rel="noopener">CBC뉴스</a>, <a href="https://www.newspim.com/news/view/20261222000457" target="_blank" rel="noopener">뉴스핌</a>).</li>
+<li><strong>1차 수혜(이미 오름):</strong> AP위성 +30.0%, 루미르 +17.9%, 인텔리안테크 약 +10%.</li>
+<li><strong>2차 수혜(덜 오름):</strong> 쎄트렉아이(+1.0%), 한화시스템(+0.4%). 위성 사업이 있지만 아직 덜 움직였습니다.</li>
+<li><strong>피해:</strong> 뚜렷한 피해 업종 없음.</li>
+<li><strong>추격 위험:</strong> 높음. 계약 하나로 하루 30%가 올랐습니다. IBK투자증권은 인텔리안테크를 '위성통신 랠리의 숨은 진주'로 봤습니다(<a href="https://m.stock.naver.com/research/company/98869" target="_blank" rel="noopener">리포트</a>).</li>
+<li><strong>오래갈지:</strong> 정부 투자라는 방향은 길지만 개별 종목 급등은 단기 재료로 봅니다(Claude 판단). 다음 신호: 루미르 위성 발사(2027년 2월), 정부 과제 발주.</li>
+<li><strong>채널 언급:</strong> 없음.</li>
+</ul></div><div class='card'><div class='hd'><h3>지난주 사건 점검</h3></div><p>7일 전(12/16) 리포트에는 이 절이 없었습니다. 첫 점검은 내일(12/24)입니다.</p>
+<p>판단 재료이고 매수 지시가 아닙니다. 결정은 본인.</p></div></div></div></section>
+<section class='band sec' id='s3'><div class='wrap'><h2>근거: 지수 전망</h2><div class='prose'><ul>
+<li><strong>현재:</strong> 코스피 12/22 5,173.41(-2.21%), 코스닥 744.27(-1.97%). 외국인 -1조 1,357억 원(13거래일 연속), 개인 +1조 44억 원, 기관 +61억 원. 원/달러 1,339.3원(+6.9원). 하락은 반도체에 몰렸고, 오른 종목(486개)이 내린 종목(377개)보다 많았습니다(<a href="https://supple.kr/news/cmxydjc124wuk11etbaj2dxgq" target="_blank" rel="noopener">서플/연합</a>).</li>
+<li><strong>반등이 약한 이유:</strong> 김장열(신사임당)은 외국인이 팔 때 받아 줄 국내 자금이 없고, 급하게 움직이는 환율보다 천천히 이어지는 원화 강세가 필요하다고 했습니다. 박정호(김작가 TV)는 해외 기관이 목표 수익을 채우고 장부를 닫아 산타랠리가 사라졌다고 봤습니다.</li>
+<li><strong>반등을 보는 쪽:</strong> 염정(한국증권TV)은 1월 삼성전자 잠정실적을 계기로 반도체가 주도주로 돌아올 수 있다고 했습니다.</li>
+<li><strong>김장열의 조건:</strong> 브렌트유가 80달러 아래에 자리 잡아야 미국 금리가 안정된다고 했습니다. 지금은 93.90달러라 거꾸로 가고 있습니다.</li>
+<li><strong>정부 전망:</strong> 2027년 성장률 3.9%, 물가 2.4%. 국내 주식 장기투자 세제 혜택과 코스닥 상장폐지 기준 개편도 추진합니다. 혜택의 구체적 내용은 아직 없습니다(<a href="https://www.etnews.com/20261222000129" target="_blank" rel="noopener">전자신문</a>, <a href="https://www.newspim.com/news/view/20261221000813" target="_blank" rel="noopener">뉴스핌</a>).</li>
+</ul></div></div></section>
+<section class='band sec' id='s4'><div class='wrap'><h2>근거: 섹터별</h2><div class='wide'><div class='cards'><div class='card'><div class='hd'><h3>반도체 대형</h3><span class='grade a'>긍정 1, 혼조 2</span></div><p><span class='k'>근거</span> 염정: 2027년에도 주도주. 옴디아의 2027년 D램 가격 +40.9% 전망(대체로 확인)과 AI 에이전트 수요가 근거. 김장열: 외국인은 메모리 중 마이크론을 먼저 고름, 다만 HBM이 일반 D램 생산을 3~4배 잠식해(확인) 공급 과잉을 막음. 김광석·박정호(김작가 TV): 전면 붕괴 가능성은 낮지만 하위 업체 정리는 불가피</p><p><span class='k'>위험</span> 외국인 매도, 씨티의 상반기 가격 약세 전망, 오늘 미국 하락 반영</p></div><div class='card'><div class='hd'><h3>자동차·로봇</h3><span class='grade n'>긍정 1, 부정 1</span></div><p><span class='k'>근거</span> 염정: 모비스는 램프사업을 떼어 로봇에 집중(확인), 오토에버는 AI 데이터센터 합작법인 지분 약 26%(확인). 차영주: 로봇은 실적까지 오래 걸려 반등 때 매도</p><p><span class='k'>위험</span> 급등 뒤 되돌림, 과거 고점 회복 기대</p></div><div class='card'><div class='hd'><h3>전력기기</h3><span class='grade a'>긍정 1</span></div><p><span class='k'>근거</span> 차영주: 전력 부족이 길어지고 수주가 쌓임. 효성중공업 최선호</p><p><span class='k'>위험</span> AI 데이터센터 투자 지연. 앤트로픽용 450억 달러 데이터센터 공사가 자금 문제로 멈춘 상태(확인)</p></div><div class='card'><div class='hd'><h3>방산·조선</h3><span class='grade '>중립 1</span></div><p><span class='k'>근거</span> 차영주: 방산 4사 수주잔고가 100조 원 아래로 줄어(확인) 새 수주를 확인할 때까지 관망</p><p><span class='k'>위험</span> 이틀 연속 급등 뒤 추격, 내년 수주가 실제로 나오는지</p></div><div class='card'><div class='hd'><h3>2차전지·ESS</h3><span class='grade a'>긍정 1</span></div><p><span class='k'>근거</span> 차영주: ESS로 LG에너지솔루션·삼성SDI 수혜, 소재주 에코프로비엠은 신중</p><p><span class='k'>위험</span> 어제 한국증권TV 변영인은 4분기 이익 감소를 예상</p></div><div class='card'><div class='hd'><h3>사이버 보안</h3><span class='grade a'>긍정 1</span></div><p><span class='k'>근거</span> 이효석(김작가 TV): AI가 퍼질수록 필수 비용. 국내 테마주보다 미국 대표주나 ETF</p><p><span class='k'>위험</span> 크라우드스트라이크 매출 성장률 28%(확인)로 AI 효과가 숫자로는 아직 크지 않음</p></div></div>
+<p>종목별로 어느 채널이 어떤 방향으로 말했는지:</p>
+<ul>
+<li><strong>반도체:</strong> 삼성전자·SK하이닉스(중립: 한국증권TV 염정, 혼조: 신사임당 김장열), 마이크론(긍정: 김장열), 엔비디아(혼조: 김광석·박정호)</li>
+<li><strong>자동차·로봇:</strong> 현대모비스·현대오토에버(긍정: 염정), 현대차(중립: 염정·차영주), 레인보우로보틱스(부정: 차영주)</li>
+<li><strong>전력·2차전지:</strong> 효성중공업(긍정·최선호), LG에너지솔루션·삼성SDI(긍정), 에코프로비엠(부정) — 차영주</li>
+<li><strong>기타:</strong> SK텔레콤(긍정: 박정호, 울산 AI 데이터센터)</li>
+<li><strong>조심하라고 한 것:</strong> 레버리지(이효석), 국내 보안 테마주(이효석), 반등한 로봇·기판주를 계속 들고 가는 것(차영주)</li>
+<li><strong>현금 비중:</strong> 차영주는 1억 원 기준 현금 30%를 남기라고 했습니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s5'><div class='wrap'><h2>근거: 미국 증시</h2><div class='prose'><ul>
+<li><strong>12/22 마감(채널 밖 정보):</strong> S&amp;P 500 7,318.07(-0.42%), 나스닥 24,745.98(-1.08%), 다우 49,781.23(-0.04%). 나흘 연속 상승이 끝났습니다. 필라델피아 반도체지수 9,662.64(-4.57%)(<a href="https://seoul.co.kr/news/economy/2026/12/23/20261223500005" target="_blank" rel="noopener">서울신문</a>, <a href="https://www.blockmedia.co.kr/archives/1182532" target="_blank" rel="noopener">블록미디어</a>).</li>
+<li><strong>오늘 밤 PCE:</strong> 근원 물가 예상은 전월 대비 +0.2%, 전년 대비 3.2~3.3%입니다. 전체 물가는 3.7%로 0.1%포인트 낮아질 전망입니다(<a href="https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/" target="_blank" rel="noopener">인베스팅라이브</a>).</li>
+<li><strong>유가:</strong> 브렌트유 93.90달러(+3.6%), WTI 84.34달러(+3.3%). 후티의 사우디 공격과 호르무즈·이라크 바스라 유조선 피격이 겹쳤습니다(<a href="https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566" target="_blank" rel="noopener">글로벌아이</a>, <a href="https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks" target="_blank" rel="noopener">코리아타임스</a>). 이번 PCE에는 들어가지 않지만 다음 물가에 부담입니다.</li>
+<li><strong>채널 의견:</strong> 김광석(김작가 TV)은 AI 기업끼리 얽힌 대출과 보증이 부실을 금융으로 옮길 수 있다고 경고했습니다. 12월 OECD 전망의 '완충장치가 얇아졌다'는 제목(확인)을 근거로 들었습니다.</li>
+</ul></div><div class='cards'><div class='card'><div class='hd'><h3>미국 보안주</h3></div><p>팔로알토는 12/21 사상 최고가 493.26달러로 마감했고 올해 167.8% 올랐습니다. 예상이익의 약 112배입니다(<a href="https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/" target="_blank" rel="noopener">24/7월스트리트</a>). 12/22 종가는 확인하지 못했습니다. 이효석(김작가 TV)은 방향은 맞지만 실적 발표 때 변동이 크니 나눠서 접근하라고 했습니다.</p></div><div class='card'><div class='hd'><h3>ETF</h3></div><p>이효석(김작가 TV)은 보안 ETF인 BUG를 적립식 대안으로 들었습니다. 하나증권은 VOO와 우량주를 중심에 두고 반도체 비중은 조절하며, 동일가중(RSP)·전력망(GRID)·에너지 인프라(MLPX)를 골라 담으라고 했습니다(채널 밖 정보, <a href="https://m.stock.naver.com/research/invest/41217" target="_blank" rel="noopener">리포트</a>).</p></div></div></div></section>
+<section class='band sec' id='s6'><div class='wrap'><h2>근거: 가상자산</h2><div class='prose'><ul>
+<li><strong>채널 전망:</strong> 김창익(와이스트릿)은 가격 전망보다 제도를 이야기했습니다. S&amp;P가 블록체인 위험 평가에서 이더리움을 가장 안전한 등급으로 매긴 것(대체로 확인)을 들어, 월가가 이더리움을 중심으로 시장을 잡아 가고 있다고 봤습니다. 제목의 '비트코인 급락은 시작일 뿐'을 뒷받침하는 가격 근거는 분석된 내용에 없었습니다.</li>
+<li><strong>가격(채널 밖 정보):</strong> 비트코인 12/22 약 45,300달러로 보합. 현물 ETF에서는 12/21 하루 2억 1,660만 달러, 12월 들어 약 19억 달러가 빠졌습니다(<a href="https://altcoinbuzz.io/bitcoin-holds-45k-etf-outflows-pce-data" target="_blank" rel="noopener">알트코인버즈</a>).</li>
+<li>코인 추천은 하지 않습니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='s7'><div class='wrap'><h2>근거: 기관 시각</h2><div class='prose'><ul>
+<li><strong>지수가 싸다는 의견:</strong> SK증권은 코스피의 12개월 예상이익 대비 주가가 3.5배로 역사적 저점 부근이라고 했습니다(<a href="https://m.stock.naver.com/research/invest/41221" target="_blank" rel="noopener">리포트</a>). 채널의 '하단은 단단하다'는 의견과 같은 방향입니다.</li>
+<li><strong>산타랠리는 미국 이야기:</strong> 유안타증권에 따르면 2000년 이후 이 기간의 상승 확률은 S&amp;P 500 73%, 코스피 54%입니다. 코스피는 연중 낙폭이 컸던 해에 오히려 확률이 낮았습니다(<a href="https://m.stock.naver.com/research/invest/41220" target="_blank" rel="noopener">리포트</a>). 박정호의 의견과 맞습니다.</li>
+<li><strong>1월 초가 승부처:</strong> 신한투자증권은 2023년 이후 1월 초에 치고 나간 종목이 상반기를 이끈 경우가 많았다고 했습니다(<a href="https://m.stock.naver.com/research/invest/41215" target="_blank" rel="noopener">리포트</a>).</li>
+<li><strong>수출통제법:</strong> 키움증권은 장비주의 정비 매출 지연과, 삼성전자·SK하이닉스 중국 공장이 예외 요건을 채우는지를 핵심으로 꼽았습니다(<a href="https://m.stock.naver.com/research/invest/41214" target="_blank" rel="noopener">리포트</a>).</li>
+<li><strong>그 밖:</strong> DS투자증권 조선 매수(<a href="https://m.stock.naver.com/research/industry/47629" target="_blank" rel="noopener">리포트</a>), 신한투자증권 화학 비중확대(<a href="https://m.stock.naver.com/research/industry/47626" target="_blank" rel="noopener">리포트</a>).</li>
+<li><strong>한국은행:</strong> 금리가 1%포인트 오르면 기업의 순부담은 부가가치의 0.49%만큼 늘고, 이자 수입이 부담의 절반가량을 막아 준다고 분석했습니다. 부담은 빚 많은 기업에 몰립니다(<a href="https://www.fnnews.com/news/202612221104121036" target="_blank" rel="noopener">파이낸셜뉴스</a>).</li>
+</ul></div></div></section>
+<section class='band sec' id='s8'><div class='wrap'><h2>방향을 가를 일정</h2><table class='cal'><tbody><tr><td>12/23(수)</td><td>오늘 한국 장이 미국 반도체 급락을 얼마나 반영하는지. 한국은행 금융안정보고서, 공공기관 지방 이전 계획 발표. 밤 10시 30분 미국 11월 PCE와 3분기 GDP.</td></tr><tr><td>12/24(목)</td><td>미국 증시 조기 폐장, 산타랠리 구간 시작(1/5까지).</td></tr><tr><td>12/25(금)</td><td>한국·미국 휴장, 비트코인 파생상품 대규모 만기.</td></tr><tr><td>12월 말</td><td>배당락, 연금저축·IRP 납입 마감(12/31), 삼성전자·SK하이닉스 중국 공장 장비 허가 만료(12/31).</td></tr><tr><td>1/3까지</td><td>수출통제법 서명 여부. 의회 회기가 끝나기 전에 법이 되지 않으면 폐기됩니다.</td></tr><tr><td>1월 초</td><td>삼성전자 4분기 잠정실적, CES 2027(1/6~9, 기아 로봇·물류 전략), 미중 휴전 만료(1/10).</td></tr></tbody></table></div></section>
+<section class='band sec' id='s9'><div class='wrap'><h2>공통 리스크</h2><div class='prose'><ul>
+<li><strong>반도체 연쇄 하락:</strong> 외국인이 계속 파는 가운데 미국 반도체가 더 빠지면 코스피 전체가 밀립니다. 전력기기도 AI 투자에 묶여 함께 흔들립니다.</li>
+<li><strong>물가와 유가:</strong> PCE가 높게 나오고 유가가 90달러대에 머물면 1월 인상 기대가 굳어져 기술주, 장기채, 비트코인이 같이 약해질 수 있습니다.</li>
+<li><strong>미중 맞대응:</strong> 서명과 보복이 이어지면 반도체에서 전기차·로봇·방산 부품까지 번질 수 있습니다.</li>
+<li><strong>이 자료의 한계:</strong> Gemini 응답이 느려 새 영상 일부만 분석했습니다. 대부분 12/22 장 마감 전후의 영상이라 간밤 미국 급락은 반영되지 않았습니다. 채널 전망 적중률은 아직 쌓이는 중입니다.</li>
+</ul></div></div></section>
+<section class='band sec' id='fc'><div class='wrap'><h2>팩트체크에서 걸린 주장</h2><p class='note'>주요 주장 23개 확인: 사실 11, 대체로 사실 11, 일부 사실 1, 미확인 23개는 다음으로</p><div class='cards'><div class='card'><div class='hd'><h3>신사임당</h3><span class='grade '>일부 사실</span></div><p><strong>닛케이 지수는 2024년 2월에 1989년 버블 고점(39,098)을 35년 만에 겨우 회복했을 정도로 오랜 기간 정체되어 있었다.</strong></p><p class='note'>2024년 2월 22일 닛케이가 1989년 고점을 넘은 것은 맞음. 다만 39,098은 그날의 종가이고, 1989년 12월 29일 고점은 장중 38,957.44임. · <a href='https://www.dawn.com/news/1816218' target='_blank' rel='noopener'>출처</a></p></div></div></div></section>
+<section class='band sec' id='ref'><div class='wrap'><h2>참고</h2><p class='note'>분석 정보: 영상 9편(신사임당 3, 김작가 TV 2, 한국증권TV 2, 슈카월드 1, 와이스트릿 1), 영상 길이 합계 2.7시간(무료 한도 하루 8시간), 팩트체크 23개</p>
+<details><summary>적중률 추적용으로 기록한 전망 1개</summary><ul><li>신사임당 · 국내 변압기 3사 합산 수주잔고 40조 원 이상 · 기한 2027-12-31</li></ul></details>
+<details><summary>분석한 영상 9편</summary><ul><li>김작가 TV · <a href='https://youtu.be/gUQVdWMadfU' target='_blank' rel='noopener'>불안해진 AI 투자, 어떻게 판단할지 어렵다면? 여기서 말해주는 신호를 체크하세요 (김광석, 박정호 교수)</a></li><li>김작가 TV · <a href='https://youtu.be/U5lNSVX0Z3k' target='_blank' rel='noopener'>점점 주목받는 사이버 보안, 내년이 기대되는 투자 방법이 있습니다 | 이효석 대표 | 주식프리미어리그</a></li><li>슈카월드 · <a href='https://youtu.be/nb6ZPXSXMA4' target='_blank' rel='noopener'>?? 누가 미국의 동맹인건가요?</a></li><li>신사임당 · <a href='https://youtu.be/Je1poEsjT7M' target='_blank' rel='noopener'>월가에 퍼진 무서운 소문 외국인들이 한국 시장 떠나는 진짜 이유 (김장열 센터장 / 2부)</a></li><li>신사임당 · <a href='https://youtu.be/lpa7v1jMhvw' target='_blank' rel='noopener'>&quot;현금 1억원, &#x27;이 주식&#x27; 사라&quot; 하늘이 내린 기회 왔습니다 (차영주 소장 / 4부)</a></li><li>신사임당 · <a href='https://youtu.be/kxH0sagbyQk' target='_blank' rel='noopener'>&quot;엔화 170엔 지옥문 열렸습니다&quot; 일본 국민들 &#x27;줄줄이 파산에 통곡&#x27; 일본 열도 초비상 실제 상황 (조현승 박사 / 3부)</a></li><li>와이스트릿 · <a href='https://youtu.be/SxJXDBSXFVI' target='_blank' rel='noopener'>비트코인 급락은 시작일 뿐! 제2의 IMF 터진다. 내 자식까지 바보가 됩니다 / 김창익 작가 (2부)</a></li><li>한국증권TV · <a href='https://youtu.be/JyNT3SXNlGM' target='_blank' rel='noopener'>외국인 매도 폭탄 쏟아지는 진짜 이유 있었다, 삼성전자·SK하이닉스 1월 &#x27;이것&#x27; 나오면 판 달라집니다ㅣ인벡스자산운용 염정 이사ㅣ예민수의 경제TALK</a></li><li>한국증권TV · <a href='https://youtu.be/IDBqMS4xTS4' target='_blank' rel='noopener'>&quot;고점 기억하면 아무것도 못 합니다&quot; 현대차그룹주 고점에서 물렸다면 이제 &#x27;이렇게&#x27; 하세요ㅣ인벡스자산운용 염정 이사ㅣ예민수의 경제TALK</a></li></ul></details>
+</div></section></main></body></html>
