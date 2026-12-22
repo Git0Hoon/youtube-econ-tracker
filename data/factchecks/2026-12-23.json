@@ -1,0 +1,192 @@
+[
+ {
+  "claim_id": 2461,
+  "status": "true",
+  "note": "남아공은 주최국 미국의 결정으로 초청받지 못함.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+  ]
+ },
+ {
+  "claim_id": 2465,
+  "status": "true",
+  "note": "트럼프 대통령이 '푸틴은 합의를 원하지만 젤렌스키는 그렇지 않은 것 같다'는 취지로 말한 것은 보도와 맞음.",
+  "sources": [
+   "https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738"
+  ]
+ },
+ {
+  "claim_id": 2468,
+  "status": "true",
+  "note": "라이트 에너지장관이 12/17 미국산 원유를 중국에 보내 정제하는 방안을 초기 협의 중이라고 밝힘. 정부 간 합의가 아니라 기업 간 거래 형태.",
+  "sources": [
+   "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380"
+  ]
+ },
+ {
+  "claim_id": 2469,
+  "status": "true",
+  "note": "11월 27일로 끝난 주의 미국 정유 가동률은 97.8%로 맞음. 이후 주간 수치는 확인하지 않음.",
+  "sources": [
+   "https://econotimes.com/U-S-Refinery-Utilization-Rose-to-97-8-in-Week-Ended-Nov-27-1782937"
+  ]
+ },
+ {
+  "claim_id": 2471,
+  "status": "mostly_true",
+  "note": "선언문에서 기후변화와 우크라이나 전쟁 언급이 빠졌고 브라질이 지지를 거부한 것은 맞음. 다만 선언문(도랄 선언) 자체는 나머지 국가의 지지로 발표됨.",
+  "sources": [
+   "https://ukrmedia.news/en/world/g20-miami-doral-declaration-summary/"
+  ]
+ },
+ {
+  "claim_id": 2478,
+  "status": "mostly_true",
+  "note": "S&P가 12/16 온체인 볼트용 블록체인 위험 평가를 내고 이더리움을 가장 안전한 1점으로 매긴 것은 맞음. 볼트 규모 100억 달러와 '줄세우기' 의도는 확인 못 함.",
+  "sources": [
+   "https://finance.yahoo.com/markets/crypto/articles/p-ranks-ethereum-lowest-risk-182909168.html"
+  ]
+ },
+ {
+  "claim_id": 2483,
+  "status": "true",
+  "note": "현대모비스는 1조 6,000억 원의 주식매수청구에도 12/18 이사회에서 램프사업 물적분할을 예정대로 하기로 함.",
+  "sources": [
+   "https://www.businesspost.co.kr/BP?command=article_view&num=454826"
+  ]
+ },
+ {
+  "claim_id": 2484,
+  "status": "mostly_true",
+  "note": "현대모비스가 아틀라스에 액추에이터를 공급하는 것은 맞음. '제조원가 60% 이상'은 액추에이터 비중으로 알려진 수치이며 원출처는 확인 못 함.",
+  "sources": [
+   "https://ceoscoredaily.com/page/view/2026030610572089406",
+   "https://news.tf.co.kr/read/economy/2278395.htm"
+  ]
+ },
+ {
+  "claim_id": 2485,
+  "status": "true",
+  "note": "현대오토에버는 새만금 AI 데이터센터 합작법인에 1,146억 원을 출자해 지분 약 26%를 확보했고 GPU 공급도 맡음.",
+  "sources": [
+   "https://www.newsway.co.kr/news/view?ud=2026121110355797773",
+   "https://zdnet.co.kr/view/?no=20261030165943"
+  ]
+ },
+ {
+  "claim_id": 2488,
+  "status": "true",
+  "note": "크라우드스트라이크 회계 3분기 매출은 15.8억 달러로 전년보다 28% 증가. 20~30%대 성장이라는 설명과 맞음.",
+  "sources": [
+   "https://grafa.com/en/news/united-states/crowdstrike-q3-fy2027-revenue-arr-earnings-results"
+  ]
+ },
+ {
+  "claim_id": 2492,
+  "status": "mostly_true",
+  "note": "자금 문제는 실제로 나타남. 엔스케일이 앤트로픽용 450억 달러 데이터센터 공사를 자금 조달 문제로 멈춤. 부도까지 간 것은 아님.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/22/what-the-partial-collapse-of-a-45-billion-anthropic-data-center-signals-for-the-ai-buildout",
+   "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/"
+  ]
+ },
+ {
+  "claim_id": 2494,
+  "status": "mostly_true",
+  "note": "2025년 일본 실질임금 -1.3%, 4년 연속 감소는 맞음. 2023년·2024년 개별 수치는 확인하지 않음.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2554734"
+  ]
+ },
+ {
+  "claim_id": 2499,
+  "status": "mostly_true",
+  "note": "2026년 4~9월 인력난 도산 240건(역대 최다), 인건비 원인 130건은 맞음. 구인난 43건과 대표 고령화 수치는 확인 못 함.",
+  "sources": [
+   "https://www.jk-daily.co.kr/news/articleView.html?idxno=42203"
+  ]
+ },
+ {
+  "claim_id": 2497,
+  "status": "mixed",
+  "note": "2024년 2월 22일 닛케이가 1989년 고점을 넘은 것은 맞음. 다만 39,098은 그날의 종가이고, 1989년 12월 29일 고점은 장중 38,957.44임.",
+  "sources": [
+   "https://www.dawn.com/news/1816218"
+  ]
+ },
+ {
+  "claim_id": 2502,
+  "status": "true",
+  "note": "두 종목의 코스피 시총 비중은 12/11 기준 44.6%로 7개월 만에 최저.",
+  "sources": [
+   "https://supple.kr/news/cmxl62fokso1evrxh8cyup2ao"
+  ]
+ },
+ {
+  "claim_id": 2504,
+  "status": "mostly_true",
+  "note": "마이크론 분기 매출총이익률 87.0%와 시간외 급락은 맞음. 시간외 하락 폭은 보도마다 4~6%로, 7~8%는 확인 못 함.",
+  "sources": [
+   "https://www.vlsi.kr/en/micron-fq1-record-earnings-beat-but-down-en/",
+   "https://www.bloter.net/news/articleView.html?idxno=681752"
+  ]
+ },
+ {
+  "claim_id": 2506,
+  "status": "mostly_true",
+  "note": "옴디아가 2027년 D램 평균 가격 상승률을 40.9%로 올린 것은 맞음. 다만 이전 전망은 38%가 아니라 31.5%(9월)로 보도됨. 올해 상승률은 244.8%라 오름폭은 크게 줄어듦.",
+  "sources": [
+   "https://m.sedaily.com/article/20128927"
+  ]
+ },
+ {
+  "claim_id": 2509,
+  "status": "mostly_true",
+  "note": "올해 사이드카가 107회(12/19 보도)로 전례 없이 많았던 것은 맞음. 연간 고점과 저점 차이 4,800포인트는 확인 못 함.",
+  "sources": [
+   "https://www.speconomy.com/news/articleView.html?idxno=421163"
+  ]
+ },
+ {
+  "claim_id": 2511,
+  "status": "true",
+  "note": "12월 OECD 경제전망의 제목이 '성장은 유지되지만 완충장치는 얇아졌다'로 발언과 맞음.",
+  "sources": [
+   "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/editorial-growth-holds-but-with-thinner-buffers_1b0ae3ad.html"
+  ]
+ },
+ {
+  "claim_id": 2524,
+  "status": "mostly_true",
+  "note": "씨티는 2027년 D램 계약가격을 분기별 -3~+7%로 낮추고(이전 +1~11%) 하반기 회복을 예상함. 하향 이유에는 수출 규제뿐 아니라 중국 기업의 해외 데이터센터 수요 둔화도 있음.",
+  "sources": [
+   "https://www.ajunews.com/view/20261218153841276"
+  ]
+ },
+ {
+  "claim_id": 2525,
+  "status": "true",
+  "note": "HBM은 같은 용량의 일반 D램보다 웨이퍼를 HBM3E 약 3배, HBM4E 약 4배 쓰는 것으로 알려짐.",
+  "sources": [
+   "https://www.vlsi.kr/en/micron-fq1-record-earnings-beat-but-down-en/"
+  ]
+ },
+ {
+  "claim_id": 2526,
+  "status": "mostly_true",
+  "note": "효성중공업·HD현대일렉트릭·LS일렉트릭의 수주잔고 합계가 38조 원을 넘은 것은 맞음(3분기 기준). 내년 40조 원 돌파는 전망이라 확인 대상 아님.",
+  "sources": [
+   "https://news.bizwatch.co.kr/article/industry/2026/11/04/0040",
+   "https://sateconomy.co.kr/news/view/1065577086302724"
+  ]
+ },
+ {
+  "claim_id": 2529,
+  "status": "true",
+  "note": "방산 빅4 수주잔고가 1분기 100조 원대에서 95조 원대로 3개 분기 연속 줄었다는 보도와 맞음.",
+  "sources": [
+   "https://www.kukinews.com/article/view/kuk202612020212",
+   "http://www.newstomato.com/ReadNews.aspx?no=1320376"
+  ]
+ }
+]
