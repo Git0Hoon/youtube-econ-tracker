@@ -1,0 +1,250 @@
+[
+ {
+  "claim_id": 2530,
+  "status": "mostly_true",
+  "note": "리튬 현물가는 5월 고점에서 11월 말 저점까지 58% 하락, 앨버말은 4월 고점보다 약 61% 낮음. 다만 리튬은 11월 말 이후, 앨버말은 12/15 저점 이후 반등 중.",
+  "sources": [
+   "https://m.stock.naver.com/research/industry/47647",
+   "https://www.riotimesonline.com/lithium-markets-latam-monday-december-21-2026/"
+  ]
+ },
+ {
+  "claim_id": 2531,
+  "status": "mostly_true",
+  "note": "엔켐과 하나기술이 12월 회생절차 개시를 신청해 거래가 정지된 것은 맞음. 두 회사 사례이고 업종 전체로 넓히는 것은 해석.",
+  "sources": [
+   "https://www.thelec.kr/news/articleView.html?idxno=66948",
+   "https://www.fntoday.co.kr/news/articleView.html?idxno=405325"
+  ]
+ },
+ {
+  "claim_id": 2533,
+  "status": "mixed",
+  "note": "배터리 팩 2개가 들어간다는 보도는 있음. 다만 다음 달 CES에서 처음 공개되는 로봇에는 리튬이온 배터리가 들어가고, 전고체는 2027년 하반기 양산 이후 같은 자리에 바꿔 끼우는 방식.",
+  "sources": [
+   "https://www.thelec.kr/news/articleView.html?idxno=66253",
+   "https://supple.kr/news/cmxcw561k59f4dgw027a0xvuu"
+  ]
+ },
+ {
+  "claim_id": 2543,
+  "status": "mostly_true",
+  "note": "네이버 증권 종가로 계산한 코스피 200일 평균은 12/23 기준 약 6,483으로 '6,500 부근'이 맞음. 그 수준까지 회복한다는 부분은 전망.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/index/KOSPI/price"
+  ]
+ },
+ {
+  "claim_id": 2542,
+  "status": "mostly_true",
+  "note": "코스피 공매도 잔고는 12/2 기준 약 15.2조 원으로 닷새 만에 약 1조 원 늘었음. 이후 수치는 확인 못 함. 숏커버링 반등은 전망.",
+  "sources": [
+   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060006"
+  ]
+ },
+ {
+  "claim_id": 2541,
+  "status": "mixed",
+  "note": "물가가 높다는 배경은 맞음(11월 근원 PCE 3.4%). 그러나 외국인은 연준 전환 없이도 12/23에 소폭 순매수로 돌아섬. 하루 59억 원이라 본격 매수로 보기는 이름.",
+  "sources": [
+   "https://supple.kr/news/cmxztbuak4sob14fx5ikzxj3k",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  ]
+ },
+ {
+  "claim_id": 2544,
+  "status": "mostly_true",
+  "note": "10월 이후 헤지펀드가 기술주에서 월마트·P&G 같은 방어주로 옮겨 간 것은 보도로 확인. 한국 매도의 원인이라는 연결은 해석.",
+  "sources": [
+   "https://hedgeweek.com/news/hedge-funds-turn-defensive-as-concerns-over-ai-valuations-drive-equity-rotation"
+  ]
+ },
+ {
+  "claim_id": 2548,
+  "status": "true",
+  "note": "12/22 코스피가 2.2% 내린 날에도 방산과 기아가 올랐고, 12/23에는 오른 종목이 684개로 내린 종목 190개를 크게 앞섬.",
+  "sources": [
+   "https://supple.kr/news/cmxztbuak4sob14fx5ikzxj3k"
+  ]
+ },
+ {
+  "claim_id": 2552,
+  "status": "mixed",
+  "note": "2분기부터 마이너스라는 시점은 다름. MS·알파벳·아마존·메타·오라클 합산이 처음 마이너스가 된 것은 2026년 3분기이고, 마이크로소프트는 약 186억 달러 플러스.",
+  "sources": [
+   "https://lanceroberts.substack.com/p/hyperscaler-free-cash-flow-is-nearing"
+  ]
+ },
+ {
+  "claim_id": 2553,
+  "status": "mostly_true",
+  "note": "미국 3분기 성장률은 연율 4.3%로 확정(12/23 발표). 투자와 소비, 정부 지출이 성장을 이끎.",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  ]
+ },
+ {
+  "claim_id": 2555,
+  "status": "mixed",
+  "note": "모건스탠리가 CXMT의 HBM3E 초기 수율을 40%로 추정한 것은 맞음. 다만 격차는 약 2년이라는 중국 매체 평가도 있고, 삼성·SK하이닉스의 양산 초기 수율은 10~20%였다는 보도가 있어 '3년 이상'은 확인되지 않음.",
+  "sources": [
+   "https://www.mt.co.kr/world/2026/12/07/2026120719274515574"
+  ]
+ },
+ {
+  "claim_id": 2558,
+  "status": "mostly_true",
+  "note": "네이버 증권 기준 현대차 PBR은 317,000원에서 0.71배라 30만 원 미만이면 0.7배 아래가 맞음. 낙폭이 지나쳤다는 부분은 의견.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2559,
+  "status": "mostly_true",
+  "note": "삼성전자가 텍사스 투자를 1,330억 달러로 늘린다고 12/16(현지) 발표. 테일러 2공장 생산이 2030년이라 장기 투자인 것도 맞음.",
+  "sources": [
+   "https://www.starnewskorea.com/business-life/2026/12/17/2026121714004850814"
+  ]
+ },
+ {
+  "claim_id": 2562,
+  "status": "true",
+  "note": "신세계백화점이 12/17 강남점 올해 누적 매출 4조 원 돌파를 발표. 국내 백화점 단일 점포로는 처음.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2662145"
+  ]
+ },
+ {
+  "claim_id": 2563,
+  "status": "mostly_true",
+  "note": "이세탄 신주쿠점 약 4조 1,050억 원, 해러즈 약 4조 1,800억 원과 비슷한 규모. 강남점 연간 수치는 회사 전망치.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2662145"
+  ]
+ },
+ {
+  "claim_id": 2565,
+  "status": "true",
+  "note": "팰리서가 신세계 지분 약 3%를 보유하고 총주주환원율 70%, 삼성생명 지분 매각 등을 요구한 것이 보도로 확인됨.",
+  "sources": [
+   "https://www.insight.co.kr/news/586641"
+  ]
+ },
+ {
+  "claim_id": 2573,
+  "status": "mixed",
+  "note": "11월 근원 PCE는 전월 대비 +0.2%(반올림)로 나왔지만 1월 인상 확률은 85%로 오히려 올라, 0.25% 기준대로 움직이지 않음. 전년 대비 3.4%가 예상을 넘은 영향. 발표도 12/24가 아니라 한국 시간 12/23 밤.",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "https://www.newspim.com/news/view/20261224000013"
+  ]
+ },
+ {
+  "claim_id": 2574,
+  "status": "mostly_true",
+  "note": "대신증권 추정 코스피200 이론 배당락은 1.24%, 삼성전자가 자사주를 더 사면 0.93%. 5,200선에서 약 50~65포인트라 58포인트와 맞음.",
+  "sources": [
+   "https://www.segye.com/newsView/20261216503418"
+  ]
+ },
+ {
+  "claim_id": 2575,
+  "status": "mostly_true",
+  "note": "현물가는 고점 대비 낸드 56%, D램(DDR5) 12% 넘게 하락(12/15 보도). 방향은 맞고 낸드 낙폭은 말한 것보다 더 큼.",
+  "sources": [
+   "https://www.news1.kr/industry/general-industry/6387409"
+  ]
+ },
+ {
+  "claim_id": 2577,
+  "status": "mostly_true",
+  "note": "SK하이닉스는 잉여현금흐름의 50% 이상 환원 방침을 밝혔고, 2026년 약 100조 원 중 60조 원 이상이 자사주 매입·소각. 비율은 70%가 아니라 60%대.",
+  "sources": [
+   "https://www.segye.com/newsView/20261028507330"
+  ]
+ },
+ {
+  "claim_id": 2583,
+  "status": "true",
+  "note": "금융감독원 집계로 2024년 말 6.5조 원에서 2026년 10월 말 25.9조 원으로 증가.",
+  "sources": [
+   "https://www.dt.co.kr/article/12098177"
+  ]
+ },
+ {
+  "claim_id": 2585,
+  "status": "mostly_true",
+  "note": "하락 시 프리미엄만큼만 완충되고 급등 시 이익이 제한되는 구조는 맞음. 다만 금감원은 급등락장에서 기초자산보다 크게 뒤처지거나 원금이 줄 수 있다고 경고해 '변동성이 크면 유리'는 단순화.",
+  "sources": [
+   "https://www.dt.co.kr/article/12098177"
+  ]
+ },
+ {
+  "claim_id": 2590,
+  "status": "mostly_true",
+  "note": "순자산 5조 원 돌파는 5월에 확인됨. 12월 현재 순위와 금액은 따로 확인하지 못함.",
+  "sources": [
+   "https://www.sedaily.com/article/20041247"
+  ]
+ },
+ {
+  "claim_id": 2598,
+  "status": "mostly_true",
+  "note": "한국은행 집계로 올해 12/9까지 외국인 주식 자금 순유출은 약 1,747억 달러. 원/달러 1,339원으로 환산하면 약 234조 원이라 '230조 원가량'과 맞음.",
+  "sources": [
+   "https://www.g-enews.com/article/Economy/2026/12/202612231215249359bb91c46fcd_1"
+  ]
+ },
+ {
+  "claim_id": 2605,
+  "status": "mixed",
+  "note": "방향은 맞지만 폭이 다름. IMF 10월 전망 기준 2026년 중국 GDP는 미국의 약 66%(21.5조/32.6조 달러)로 60%까지 내려가지 않음.",
+  "sources": [
+   "https://statisticstimes.com/economy/projected-world-gdp-ranking.php"
+  ]
+ },
+ {
+  "claim_id": 2606,
+  "status": "mixed",
+  "note": "공장별 생산 비중(삼성 시안 낸드 30~35%, SK하이닉스 다롄 낸드 40~45%, 우시 D램 35~40%)은 보도와 맞음. '전체 매출의 20~30%'라는 비율은 확인하지 못함.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2663431"
+  ]
+ },
+ {
+  "claim_id": 2610,
+  "status": "mostly_true",
+  "note": "코스피는 1월 첫 거래일 종가 4,309.63에서 12/23 5,223.44로 약 21% 상승. 작년 말 종가를 기준으로 하면 25%에 가까움. 쏠림이 심했다는 것은 해석.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/index/KOSPI/price"
+  ]
+ },
+ {
+  "claim_id": 2613,
+  "status": "mostly_true",
+  "note": "대형 증권사가 리포트 4건 중 1건을 중소형주로 내게 하는 의무화가 1월 시행 예정인 것은 맞음. 시장이 나아진다는 부분은 전망.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261218000841",
+   "https://www.wolyo.co.kr/news/articleView.html?idxno=322411"
+  ]
+ },
+ {
+  "claim_id": 2620,
+  "status": "true",
+  "note": "중국은 4/1부터 배터리 수출 부가세 환급률을 9%에서 6%로 낮췄고 2027년부터 폐지할 예정.",
+  "sources": [
+   "https://www.keei.re.kr/boardDownload.es?bid=0014&list_no=126735&seq=1",
+   "https://news.nate.com/view/20260111n11173"
+  ]
+ },
+ {
+  "claim_id": 2626,
+  "status": "true",
+  "note": "현대차 11월 판매는 33만 1,494대로 5.9% 감소(국내 -6.9%, 해외 -5.7%), 14개월 연속 감소.",
+  "sources": [
+   "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-november-2026-sales",
+   "https://imnews.imbc.com/news/2026/econo/article/6870105_36932.html"
+  ]
+ }
+]
