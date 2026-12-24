@@ -1,0 +1,270 @@
+[
+ {
+  "claim_id": 2628,
+  "status": "mostly_true",
+  "note": "마이크론이 역대 최대 실적(매출 636억 달러, 매출총이익률 약 87%)을 내고도 12/18 정규장에서 6.3% 내린 것은 맞음. 다만 다음 분기 매출 안내(680억 달러)는 시장 예상(674억)을 넘어 '예상치 소폭 미달'은 아님.",
+  "sources": [
+   "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html",
+   "https://www.asktraders.com/analysis/micron-revenue-jumps-to-63-6bn-shares-dip-after-hours/"
+  ]
+ },
+ {
+  "claim_id": 2629,
+  "status": "mostly_true",
+  "note": "네이버 증권 기준 PBR은 삼성전자 1.98배, SK하이닉스 2.71배. '2배 초반'은 삼성전자에 맞고 SK하이닉스는 더 높음. 마이크론 4배는 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2634,
+  "status": "true",
+  "note": "코어위브 회사채 수익률이 11월 초 16%를 넘었고, 부도 위험 지표인 CDS는 12월에도 약 1,294bp로 높음. AI 투자 자금 걱정의 대표 사례로 보도됨.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html",
+   "https://slicast.com/commentary/coreweave-2026-12-18"
+  ]
+ },
+ {
+  "claim_id": 2635,
+  "status": "mostly_true",
+  "note": "법안 통과 뒤 미국 장비주가 크게 내렸고 12/24에도 ASML -1.4%, 어플라이드 -1.5%, 램리서치 -1.1%. 다만 12/23에는 반도체지수가 1.75% 반등해 계속 급락한 것은 아님.",
+  "sources": [
+   "https://www.mediapen.com/news/view/1147160",
+   "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500009"
+  ]
+ },
+ {
+  "claim_id": 2636,
+  "status": "mixed",
+  "note": "40%는 가격이 아니라 사용량. 구글이 12월 공개한 '제미나이 헬륨'은 같은 일을 할 때 출력 토큰을 40% 이상 덜 쓴다고 발표. 비용이 줄어드는 방향은 맞지만 '토큰 가격 40% 인하'는 아님.",
+  "sources": [
+   "https://www.news1.kr/it-science/internet-platform/6393314",
+   "https://wowtale.net/2026/12/21/269986/"
+  ]
+ },
+ {
+  "claim_id": 2637,
+  "status": "mostly_true",
+  "note": "이비덴 AI 기판 생산능력이 2035년까지 대부분 예약됐다는 보도는 있음('완판'보다는 약한 표현). D램 공급이 빠듯한 것도 맞지만 낸드는 현물가가 급락해 메모리 전체가 부족한 것은 아님.",
+  "sources": [
+   "https://economybloc.com/news/131700/",
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718078"
+  ]
+ },
+ {
+  "claim_id": 2642,
+  "status": "mostly_true",
+  "note": "12월 1~20일 수출은 789억 달러로 역대 최대, 반도체 수출은 237% 증가. 금액 기준 기록이고 물량 기록인지는 확인하지 못함. IBK투자증권은 4분기 이익 전망을 낮춤.",
+  "sources": [
+   "https://m.news.nate.com/view/20261221n06809",
+   "https://m.stock.naver.com/research/company/98886"
+  ]
+ },
+ {
+  "claim_id": 2643,
+  "status": "false",
+  "note": "PBR은 삼성전자 1.98배, SK하이닉스 2.71배로 '1배 수준'이 아님. 말한 주가대(17~18만 원, 100~110만 원)는 실제와 비슷함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2644,
+  "status": "true",
+  "note": "삼성전자는 2027년 1월 말 이사회 뒤 새 주주환원 방안을 내놓을 예정으로 보도됨.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2664649",
+   "https://www.etoday.co.kr/news/view/2664882"
+  ]
+ },
+ {
+  "claim_id": 2647,
+  "status": "mostly_true",
+  "note": "D램 고정가가 떨어지지 않은 것은 맞음(오르는 폭은 줄어드는 중). 다만 DDR5 현물가가 11월 고정가 아래로 내려와 앞으로는 부담. SK하이닉스 사장 인터뷰는 확인하지 못함.",
+  "sources": [
+   "https://www.bntnews.co.kr/article/view/bnt202612210017",
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718078",
+   "https://zdnet.co.kr/view/?no=20261223155005"
+  ]
+ },
+ {
+  "claim_id": 2648,
+  "status": "unverifiable",
+  "note": "SK하이닉스 주가는 이미 117만 원대라 '25만 원'은 종목이나 숫자가 잘못 옮겨진 것으로 보임. 전망 적중률 계산에 쓰면 안 됨.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2656,
+  "status": "mostly_true",
+  "note": "KODEX 로봇액티브가 12월 중순 순자산 1조 원을 다시 넘었고 한 달 수익률은 19.5%. 이 돈이 코스닥 로봇주 상승을 이끌었다는 연결은 해석.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261216000239"
+  ]
+ },
+ {
+  "claim_id": 2658,
+  "status": "true",
+  "note": "관세청 집계 12월 1~20일 수출 789억 달러는 역대 최대이고 반도체가 약 절반, 증가율은 237%로 보도됨.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150059.html",
+   "https://m.news.nate.com/view/20261221n06809"
+  ]
+ },
+ {
+  "claim_id": 2659,
+  "status": "mostly_true",
+  "note": "본사가 우려국 밖에 있는 기업의 기존 중국 공장은 예외가 될 가능성이 큰 것으로 보도됨. 다만 새 공장은 예외가 아니고, 장비 반입에는 매년 미국 허가가 필요하며 올해분은 12/31에 끝남.",
+  "sources": [
+   "https://marketin.edaily.co.kr/News/ReadE?newsId=05467766645681472",
+   "https://www.sidae.com/article/2026122314103496179"
+  ]
+ },
+ {
+  "claim_id": 2660,
+  "status": "mostly_true",
+  "note": "삼성전자는 12/28까지 사야 결산배당을 받고, SK하이닉스는 정관을 바꿔 2027년 초에 정해지는 기준일까지 사면 됨. 정확한 SK하이닉스 기준일은 아직 확인하지 못함.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2664649",
+   "https://www.coxnews.co.kr/news/articleView.html?idxno=7303"
+  ]
+ },
+ {
+  "claim_id": 2663,
+  "status": "mostly_true",
+  "note": "12/18 예탁금은 85.3조 원으로 맞고, 신용잔고는 13거래일 연속 늘어 12/21 25.8조 원. 예탁금은 12/21에 87.2조 원으로 조금 회복. 반대매매로 이어진다는 부분은 위험 경고.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2664564"
+  ]
+ },
+ {
+  "claim_id": 2666,
+  "status": "true",
+  "note": "12/23(현지) 마감 수치가 보도와 일치.",
+  "sources": [
+   "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500009"
+  ]
+ },
+ {
+  "claim_id": 2667,
+  "status": "mostly_true",
+  "note": "베선트 재무장관이 2027년 7월 10일까지 연장한다고 발표. 다만 미국 쪽은 이번 연장에 수출통제는 들어가지 않는다고 밝힘.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2664846",
+   "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01298886645682128"
+  ]
+ },
+ {
+  "claim_id": 2668,
+  "status": "true",
+  "note": "11월 근원 PCE 전년 대비 3.4%, 약 3년 만에 최고.",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  ]
+ },
+ {
+  "claim_id": 2670,
+  "status": "true",
+  "note": "상원·하원 모두 반대 없이 통과(하원 331대 0).",
+  "sources": [
+   "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+  ]
+ },
+ {
+  "claim_id": 2671,
+  "status": "true",
+  "note": "12/23 코스피 +0.97%, 기관 +9,596억 원, 외국인 +59억 원. 다만 외국인은 12/24에 다시 약 3,900억 원을 팜.",
+  "sources": [
+   "https://supple.kr/news/cmxztbuak4sob14fx5ikzxj3k",
+   "https://www.segyebiz.com/newsView/20261224512434"
+  ]
+ },
+ {
+  "claim_id": 2676,
+  "status": "true",
+  "note": "11월 제조업 PMI 49.4로 두 달째 50을 밑돎.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2654644"
+  ]
+ },
+ {
+  "claim_id": 2678,
+  "status": "mostly_true",
+  "note": "수출 789억 달러(+83.5%)와 반도체 237% 급증은 보도와 일치. 소수점까지는 확인하지 못함.",
+  "sources": [
+   "https://m.news.nate.com/view/20261221n06809"
+  ]
+ },
+ {
+  "claim_id": 2680,
+  "status": "mostly_true",
+  "note": "미래대응기금의 주식 투자 계획은 19.6조 원으로 보도와 맞음. 이번 첫 위탁분 39.4조 원 가운데 주식은 약 6조 원. 12/24 기관은 1조 5,443억 원 순매수. 기금 돈이 실제로 들어온 것인지는 확인하지 못함.",
+  "sources": [
+   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170149",
+   "https://www.segyebiz.com/newsView/20261224512434"
+  ]
+ },
+ {
+  "claim_id": 2682,
+  "status": "mostly_true",
+  "note": "외국인이 11거래일 연속 12.1조 원을 순매도한 것은 맞음. 선물 3조 원 이상 매수 포지션은 확인하지 못함.",
+  "sources": [
+   "https://www.ajunews.com/view/20261220141542171"
+  ]
+ },
+ {
+  "claim_id": 2684,
+  "status": "mostly_true",
+  "note": "휴전 연장에 수출통제는 들어 있지 않고, 이후 트럼프 대통령이 법안에 서명하겠다고 밝혀 장비주 불확실성이 남았다는 진단이 맞았음.",
+  "sources": [
+   "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01298886645682128"
+  ]
+ },
+ {
+  "claim_id": 2685,
+  "status": "mostly_true",
+  "note": "DDR5 16Gb 현물가는 12월 들어 약 16% 내렸고 낸드 웨이퍼는 27% 급락해 수치가 맞음. 반등 여부가 현물가에 달렸다는 부분은 의견.",
+  "sources": [
+   "https://www.hankyung.com/article/2026122412871"
+  ]
+ },
+ {
+  "claim_id": 2691,
+  "status": "mostly_true",
+  "note": "중국 클라우드 기업의 메모리 주문 축소와 계약 물량 축소 요구는 보도로 확인. 서버용 D램은 북미 수요가 상당 부분 메우고, 타격은 서버용 낸드(eSSD)가 더 큼.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261223155005",
+   "https://m.stock.naver.com/research/invest/41237"
+  ]
+ },
+ {
+  "claim_id": 2696,
+  "status": "mostly_true",
+  "note": "낸드가 먼저, 더 크게 내리는 것은 맞음(12월 낸드 -27%). 다만 D램 현물도 12월에 16% 내려 '타이트함 유지'는 계약가 기준으로만 맞음.",
+  "sources": [
+   "https://www.hankyung.com/article/2026122412871",
+   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718078"
+  ]
+ },
+ {
+  "claim_id": 2697,
+  "status": "true",
+  "note": "마이크론 12/17 실적 발표에서 일반 D램 대비 웨이퍼 투입이 HBM3E 약 3배, HBM4E 약 4배, HBM5 5배 이상이라고 밝힘.",
+  "sources": [
+   "https://www.tikr.com/blog/each-hbm-generation-is-an-increasing-headwind-to-supply-growth-says-microns-ceo-a-dram-glut-keeps-receding"
+  ]
+ },
+ {
+  "claim_id": 2699,
+  "status": "mixed",
+  "note": "2027년 투자 1.5조~1.6조 달러는 모건스탠리 등의 전망과 맞음. 그러나 회사채 비중은 골드만삭스 추정 약 35%로 '절반'보다 낮음(투자액 1.14조 달러 기준의 10월 추정).",
+  "sources": [
+   "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-goldman-see-1-142244482.html",
+   "https://www.aol.com/articles/big-tech-fund-more-third-145136000.html"
+  ]
+ }
+]
