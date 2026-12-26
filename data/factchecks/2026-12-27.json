@@ -1,0 +1,354 @@
+[
+ {
+  "claim_id": 2771,
+  "status": "mostly_true",
+  "note": "네이버 증권 기준 PBR은 12/24 현재 0.73배(주당 순자산 443,872원). 52주 최저가 240,500원으로 계산하면 약 0.54배여서 '0.6배 수준까지 빠졌다'는 대체로 맞음. 추가 하락 가능성이 낮다는 부분은 의견.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2772,
+  "status": "unverifiable",
+  "note": "본업 적정가 34만~35만 원은 본인 추정. 12/24 종가는 326,000원, 증권사 평균 목표가는 473,333원이라 증권사들은 더 높게 봄.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2774,
+  "status": "true",
+  "note": "현대모비스는 9월 30일 프랑스 OP모빌리티와 램프사업 매각 본계약을 맺었고, CES 2027에서 액추에이터와 로봇 손 등 로봇 부품 전략을 공개함.",
+  "sources": [
+   "https://news.mtn.co.kr/news-detail/2026093015471296374",
+   "https://www.epnc.co.kr/news/articleView.html?idxno=410683"
+  ]
+ },
+ {
+  "claim_id": 2775,
+  "status": "mostly_true",
+  "note": "현대차그룹의 새만금 AI 데이터센터 등 9조 원 투자와 2027년 착공 계획은 확인. 9조 원은 늘리는 금액이 아니라 총투자 규모이고, 현대오토에버의 몫은 확인하지 못함.",
+  "sources": [
+   "https://www.thelec.kr/news/articleView.html?idxno=64600",
+   "https://www.etoday.co.kr/news/view/2642225"
+  ]
+ },
+ {
+  "claim_id": 2776,
+  "status": "true",
+  "note": "6,500대급 자동차운반선 1년 용선료가 하루 10만 달러로 1년 전 4만 2,500달러의 약 2.4배. 현대글로비스 3분기 영업이익은 5,665억 원으로 최대. 단 용선료는 배를 빌려 쓰는 회사에는 비용이기도 함.",
+  "sources": [
+   "https://www.hankyung.com/article/2026112459751"
+  ]
+ },
+ {
+  "claim_id": 2777,
+  "status": "unverifiable",
+  "note": "화신이 로봇 몸체 프레임을 맡았다는 공식 발표나 공시는 찾지 못함. 보스턴다이내믹스가 공장을 찾아 부품 공급 가능성을 점검했다고 보도된 곳은 계열사로 알려진 화신정공이고, 어떤 부품인지는 공개되지 않음.",
+  "sources": [
+   "https://www.dt.co.kr/article/12066255"
+  ]
+ },
+ {
+  "claim_id": 2779,
+  "status": "mostly_true",
+  "note": "KB증권과 한화투자증권이 모두 2027년 연간 흑자를 기대함. 다만 올해 3분기는 적자 전환이었고 아직 전망 단계.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2645527",
+   "https://www.etoday.co.kr/news/view/2649520"
+  ]
+ },
+ {
+  "claim_id": 2781,
+  "status": "mostly_true",
+  "note": "트렌드포스가 12/21에 2027년 D램 전망을 0.6% 부족에서 약 3% 공급 과잉으로 바꿈. 바뀐 이유의 약 90%는 공급 증가가 아니라 수요 전망 하향. '팹 18개에서 28개', '공급 최대 11배'는 확인하지 못함.",
+  "sources": [
+   "https://www.kmjournal.net/news/articleView.html?idxno=14758"
+  ]
+ },
+ {
+  "claim_id": 2782,
+  "status": "mixed",
+  "note": "SK하이닉스의 HBM4 베이스다이를 TSMC가 만드는 것은 맞음. 그러나 삼성전자는 자사 파운드리 4나노로 직접 만들어 오히려 파운드리 일감이 늘고 있어, 메모리 업체 전체의 부가가치가 낮아진다고 보기는 어려움.",
+  "sources": [
+   "https://dealsite.co.kr/articles/164829",
+   "https://supple.kr/news/cmubm5s0t001u6dwmo3flvr0h"
+  ]
+ },
+ {
+  "claim_id": 2783,
+  "status": "mostly_true",
+  "note": "현물가가 내리고 있고 트렌드포스도 2027년 D램을 공급 과잉으로 바꿔 봄. 고정가가 급락할지는 전망의 영역.",
+  "sources": [
+   "https://www.kmjournal.net/news/articleView.html?idxno=14758",
+   "https://www.news1.kr/industry/general-industry/6387409"
+  ]
+ },
+ {
+  "claim_id": 2786,
+  "status": "true",
+  "note": "계산이 맞음. 5,200에 이익 20% 증가를 곱하면 6,240이라 7,000까지는 평가 배수도 올라야 함.",
+  "sources": [
+   "https://www.fnnews.com/news/202611302000550351"
+  ]
+ },
+ {
+  "claim_id": 2787,
+  "status": "true",
+  "note": "모건스탠리의 2027년 말 코스피 목표는 기본 7,000, 강세 9,000, 약세 4,000. 기본 목표는 기존 9,000에서 낮춘 값이고 향후 3~6개월 범위는 4,000~6,500으로 제시함.",
+  "sources": [
+   "https://www.daily25news.com/news/articleView.html?idxno=9632",
+   "https://www.fnnews.com/news/202611302000550351"
+  ]
+ },
+ {
+  "claim_id": 2793,
+  "status": "mostly_true",
+  "note": "미국 10년물 금리는 5.03%로 이미 5%를 넘었음. 그래도 S&P 500은 그 주에 1.8% 올라, 5%를 넘으면 곧바로 주식에서 돈이 빠진다고 보기는 어려움.",
+  "sources": [
+   "https://www.financialmarkets.com/article/traders-quants-saturday-recap-8fc6"
+  ]
+ },
+ {
+  "claim_id": 2798,
+  "status": "true",
+  "note": "LG에너지솔루션은 사이버 공격으로 멈춘 세계 15개 공장을 87시간 만에 모두 재가동함. 침입 경로와 경찰 수사 결과는 아직 나오지 않음.",
+  "sources": [
+   "https://www.huffingtonpost.kr/article/262804"
+  ]
+ },
+ {
+  "claim_id": 2800,
+  "status": "true",
+  "note": "김치프리미엄은 12/4에 4.81%로 올해 최고였고 이후에도 3%대. 급락 때 국내 거래대금이 약 2.3배로 늘어남.",
+  "sources": [
+   "https://www.hankyung.com/article/2026120853127"
+  ]
+ },
+ {
+  "claim_id": 2801,
+  "status": "mostly_true",
+  "note": "연준의 12월 인상과 추가 긴축 우려가 비트코인에 부담이라는 해석은 여러 매체와 일치. 다만 이번 급락은 양자·AI 암호 해독 우려가 함께 작용함.",
+  "sources": [
+   "https://www.wikitree.co.kr/articles/1186609"
+  ]
+ },
+ {
+  "claim_id": 2803,
+  "status": "mixed",
+  "note": "1920년대 신기술 열풍과의 비교는 여러 전문가가 함. 다만 다우지수는 1921년 저점 약 64에서 1929년 고점 381로 약 6배 올라 '8배'는 과장.",
+  "sources": [
+   "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+  ]
+ },
+ {
+  "claim_id": 2806,
+  "status": "true",
+  "note": "경제학자 어빙 피셔의 '영원히 높은 고원' 발언은 폭락 직전인 1929년 10월에 나온 기록된 발언.",
+  "sources": [
+   "https://www.wikipedia.org/wiki/1929_crash"
+  ]
+ },
+ {
+  "claim_id": 2809,
+  "status": "mostly_true",
+  "note": "엔비디아의 고객 보증 한도는 7월 말 기준 1,085억 달러로 보도됨. AI 대출 상당 부분이 장부 밖에 있다는 경고도 확인됨.",
+  "sources": [
+   "https://maily.so/insidestrategy/posts/wjzdnp15o3p",
+   "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/12/16/ais-15-trillion-debt-boom-obscures-who-bears-the-risk/"
+  ]
+ },
+ {
+  "claim_id": 2813,
+  "status": "mostly_true",
+  "note": "마이크론은 1995년 고점에서 1996년 7월까지 약 82% 하락해 '50% 이상'은 맞고 실제로는 더 컸음. 이 기간 주력 메모리 값은 78% 떨어짐.",
+  "sources": [
+   "https://investorplace.com/?p=3366485"
+  ]
+ },
+ {
+  "claim_id": 2816,
+  "status": "true",
+  "note": "12/10 기준 올해 러셀 1000 가치주 ETF는 약 +20%, 성장주 ETF는 약 -10.5%.",
+  "sources": [
+   "https://ozarab.media/value-stocks-extend-2026-lead-over-growth/"
+  ]
+ },
+ {
+  "claim_id": 2817,
+  "status": "mixed",
+  "note": "아폴로 자료에 65%라는 수치가 있는 것은 맞음. 그러나 미국 상무부의 정보처리장비·소프트웨어 두 항목만으로 계산하면 약 38%이고, 수입을 빼지 않은 값이라 실제 기여는 더 작을 수 있음.",
+  "sources": [
+   "https://fourweekmba.com/ai-apollo-ai-drove-65-of-us-growth-bea-core-lines-show-38/"
+  ]
+ },
+ {
+  "claim_id": 2818,
+  "status": "mostly_true",
+  "note": "아폴로는 빅테크 설비투자가 2026년 약 1조 달러에서 2030년 약 2조 달러로 늘지만 증가율은 2027년에 크게 꺾인다고 봄. +110%, +47%, +13%라는 연도별 수치는 직접 확인하지 못함.",
+  "sources": [
+   "https://www.apollo.com/wealth/insights-news/insights/daily-spark/peak-growth-in-ai-capex-may-be-behind-us"
+  ]
+ },
+ {
+  "claim_id": 2819,
+  "status": "true",
+  "note": "뉴욕 연준은 12/14부터 1/14까지 약 100억 달러의 단기 국채를 사들임. 8월 이후 처음이며 연말 자금 관리용이라 양적완화와는 다름.",
+  "sources": [
+   "https://en.econreporter.com/58680/fed-restart-rmp-dec2026/",
+   "https://fminsiders.com/new-york-fed-treasury-reserve-purchases-december-2026/"
+  ]
+ },
+ {
+  "claim_id": 2820,
+  "status": "mixed",
+  "note": "만기가 긴 기술기업 채권의 가산금리가 1.6%포인트 부근까지 오른 것은 맞음. 다만 최근 석 달 상승 폭은 대형 클라우드 기업이 0.18%포인트에 그치고 데이터센터 사업 채권은 1.18%포인트라, 부담은 약한 쪽에 몰려 있음.",
+  "sources": [
+   "https://advisoranalyst.com/2026/12/18/the-concrete-is-still-wet-apollo-maps-the-cracks-in-the-ai-buildout.html/",
+   "https://www.financialmarkets.com/article/ais-debt-bill-is-splitting-in-two-hyperscalers-barely-moved-while-data-center-pr"
+  ]
+ },
+ {
+  "claim_id": 2823,
+  "status": "unverifiable",
+  "note": "국내 장비주가 12/22에 7~9% 빠진 것은 확인. 그러나 서명 방침은 12/24 밤에 나와 한국 장은 12/28에 처음 반영하므로 '이미 반영됐다'고 단정할 수 없음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/042700/total"
+  ]
+ },
+ {
+  "claim_id": 2824,
+  "status": "mostly_true",
+  "note": "SK하이닉스 용인 1기 팹은 2027년 2월 첫 클린룸 가동이 목표이고 장비 발주도 시작됨. 어느 국내 업체가 얼마나 받을지는 공시로 확인할 일.",
+  "sources": [
+   "https://news.nate.com/view/20260225n37602",
+   "https://www.polytimes.co.kr/news/articleView.html?idxno=698"
+  ]
+ },
+ {
+  "claim_id": 2828,
+  "status": "mostly_true",
+  "note": "정부의 2027년 경제정책방향에 지역사랑상품권 32조 6천억 원 발행이 들어 있음. 토큰증권과 가상화폐가 정책 수혜라는 부분은 따로 확인하지 못함.",
+  "sources": [
+   "https://www.kado.net/news/articleView.html?idxno=2093330",
+   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514626"
+  ]
+ },
+ {
+  "claim_id": 2830,
+  "status": "true",
+  "note": "미국 하원은 수출통제현대화법을 331 대 0으로 통과시킴. 트럼프 대통령은 서명하겠다고 했지만 12/26 보도까지 서명은 확인되지 않음.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/26/trump-wont-veto-congresss-ai-chip-bill-now-china-is-warning-of-economic-chaos/",
+   "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+  ]
+ },
+ {
+  "claim_id": 2826,
+  "status": "mostly_true",
+  "note": "추진체가 발사 비용에서 차지하는 비중은 머스크가 2018년 약 60%, 2013년 75%라고 말한 바 있어 '70% 이상'은 다소 높게 잡은 값. 재사용으로 비용이 크게 줄었다는 방향은 맞음.",
+  "sources": [
+   "https://inverse.com/innovation/spacex-elon-musk-falcon-9-economics"
+  ]
+ },
+ {
+  "claim_id": 2829,
+  "status": "unverifiable",
+  "note": "백화점이 편의점보다 더 오른다는 것은 전망. 신세계는 12/18 254,500원에서 12/24 288,000원으로 한 주 동안 13% 올랐고 증권사 평균 목표가는 403,667원.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/004170/total"
+  ]
+ },
+ {
+  "claim_id": 2831,
+  "status": "true",
+  "note": "2026년부터 대학생 자녀의 소득 요건이 없어져, 자녀가 아르바이트로 100만 원 넘게 벌어도 부모가 등록금 공제를 받을 수 있음.",
+  "sources": [
+   "https://www.junggi.co.kr/news/articleView.html?idxno=38991"
+  ]
+ },
+ {
+  "claim_id": 2832,
+  "status": "mostly_true",
+  "note": "10만 원까지 전액 공제와 기부액 30% 안의 답례품은 맞음. 낼 세금이 있어야 돌려받으며, 10만 원 초과 20만 원 이하 구간 공제율은 올해부터 40%.",
+  "sources": [
+   "https://www.junggi.co.kr/news/articleView.html?idxno=38991"
+  ]
+ },
+ {
+  "claim_id": 2836,
+  "status": "mixed",
+  "note": "필라델피아 반도체지수는 12/22 -4.57% 뒤 12/23 +1.75%, 12/24 -0.90%로 반등이 이어지지 못함. 서명 방침도 아직 한국 장에 반영되지 않아 '겁먹을 필요 없다'고 하기에는 이름.",
+  "sources": [
+   "https://www.kbmaeil.com/article/20261227500048"
+  ]
+ },
+ {
+  "claim_id": 2837,
+  "status": "unverifiable",
+  "note": "외국인이 현물을 판 것은 확인(12/21~24 약 2조 3천억 원 순매도). 선물과 주식선물을 각각 약 3조 원 샀다는 수치는 공개 기사에서 확인하지 못함.",
+  "sources": [
+   "https://fnnews.com/news/202612251502439136"
+  ]
+ },
+ {
+  "claim_id": 2839,
+  "status": "mostly_true",
+  "note": "최근 10년(2017~2026년) 1월에 코스피가 7번 오르고 3번 내려 70%는 맞음. 내린 해에는 2022년 -10.6%처럼 폭이 컸고, 1월 말까지 들고 있어야 이익이라는 보장은 없음.",
+  "sources": [
+   "https://www.kbmaeil.com/article/20261227500055"
+  ]
+ },
+ {
+  "claim_id": 2842,
+  "status": "mostly_true",
+  "note": "현대모비스는 12/24 461,000원으로 45만 원을 넘었고 CES 로봇 부품 공개도 확인됨. 현대오토에버는 498,500원으로 증권사 평균 목표가 478,125원을 이미 넘어섬.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/307950/total",
+   "https://m.stock.naver.com/domestic/stock/012330/total"
+  ]
+ },
+ {
+  "claim_id": 2843,
+  "status": "mostly_true",
+  "note": "IBK투자증권은 피에스케이홀딩스의 2027년 영업이익을 1,957억 원(+78%)으로 보고 목표가 25만 원을 제시함. 3분기 영업이익은 출하 지연으로 15% 줄었고, 리플로우 매출 비중 68%는 확인하지 못함.",
+  "sources": [
+   "https://supple.kr/news/cmx5bxm7eef7qqv7ihv90va2r"
+  ]
+ },
+ {
+  "claim_id": 2844,
+  "status": "mostly_true",
+  "note": "삼성전자가 내년 하반기 제조 현장에 휴머노이드를 시험 투입할 계획인 것은 확인. 현대차그룹의 연 3만 대 생산은 2028년 목표라 실적까지는 시간이 걸림. '팔 때가 아니다'는 의견.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261222132231"
+  ]
+ },
+ {
+  "claim_id": 2845,
+  "status": "mostly_true",
+  "note": "이란이 해협을 사실상 막고 유조선 피격 발표가 이어지는 것은 확인. 다만 최근 피격이 기뢰 때문인지는 미국과 해운 단체가 부인하고, 이란 쪽 발표 외에 독립적인 확인이 없음.",
+  "sources": [
+   "https://www.yahoo.com/news/world/articles/iran-says-third-tanker-fire-105649458.html",
+   "https://www.news1.kr/world/middleeast-africa/6399197"
+  ]
+ },
+ {
+  "claim_id": 2846,
+  "status": "mixed",
+  "note": "회복 폭은 자료마다 크게 다름. 국제에너지기구 11월 집계는 하루 1,180만 배럴로 전쟁 전 약 2,000만 배럴의 60% 안팎이고, 케플러의 11월 추정은 전쟁 전의 약 48%. 70~75%를 뒷받침하는 자료는 찾지 못함.",
+  "sources": [
+   "https://www.ctol.digital/news/iran-irgc-ai-infrastructure-gulf-tanker-attacks-hormuz-oil-lng-war-risk-december-2026/",
+   "https://hormuz.now/oil"
+  ]
+ },
+ {
+  "claim_id": 2848,
+  "status": "mixed",
+  "note": "사우디 성장률 -3.3%는 국제통화기금 전망과 같음. 걸프 전체는 같은 기관의 전망이 -4.8%로 보도돼, 영상의 -0.2%보다 훨씬 나쁨.",
+  "sources": [
+   "https://houseofsaud.com/imf-vision-2030-wartime-verdict/",
+   "https://www.zawya.com/en/economy/gcc-economy-faces-4.8-contraction-in-2026-imf-says-1850097"
+  ]
+ }
+]
