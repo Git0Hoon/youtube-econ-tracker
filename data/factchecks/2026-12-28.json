@@ -1,0 +1,303 @@
+[
+ {
+  "claim_id": 2854,
+  "status": "true",
+  "note": "하나증권 집계와 같음(코스닥 평균 2.50%, 코스피 0.39%). 다만 같은 자료에서 그해 코스닥이 10% 넘게 빠진 5개 연도의 평균은 -0.90%였고, 올해는 12/18 기준 -19.29%라 올해에 유리한 통계는 아님.",
+  "sources": [
+   "https://www.segye.com/newsView/20261224512676"
+  ]
+ },
+ {
+  "claim_id": 2857,
+  "status": "mixed",
+  "note": "트렌드포스는 12/21에 2027년 수요 전망을 낮췄고, 중국 클라우드 업체의 주문 축소와 유통 채널의 서버용 D램 재고 증가를 지적함. 재고가 줄고만 있다고 보기 어려움.",
+  "sources": [
+   "https://www.vlsi.kr/en/trendforce-2027-memory-demand-cut-en/"
+  ]
+ },
+ {
+  "claim_id": 2859,
+  "status": "true",
+  "note": "하나증권이 12/1에 2027년 코스피 상단을 8,500으로 제시한 것 확인. 현재 5,246보다 약 62% 높은 상단 값이며 전망임.",
+  "sources": [
+   "https://www.news1.kr/finance/general-stock/6371782"
+  ]
+ },
+ {
+  "claim_id": 2860,
+  "status": "mostly_true",
+  "note": "상·하원 통과 뒤인 12/22 필라델피아 반도체지수가 4.57% 내림. 같은 날 엔비디아 신용등급 강등과 금리 부담도 겹쳐 법안만의 영향은 아님.",
+  "sources": [
+   "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/",
+   "https://fnnews.com/news/202612271802292235"
+  ]
+ },
+ {
+  "claim_id": 2861,
+  "status": "mostly_true",
+  "note": "이비덴 기판 생산능력이 거의 다 예약된 것은 맞지만 시점은 2025년이 아니라 2035년. 기판 이야기라 메모리까지 부족하다는 근거로는 약함.",
+  "sources": [
+   "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
+  ]
+ },
+ {
+  "claim_id": 2862,
+  "status": "false",
+  "note": "네이버 증권 기준 PBR은 삼성전자 약 2배, SK하이닉스 약 2.7배로 0.8~0.9배가 아님. '역사적 바닥'이라는 결론의 근거 수치가 틀림.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2864,
+  "status": "true",
+  "note": "트렌드포스의 2027년 1분기 범용 D램 계약가격 전망(+3~8%)과 같음. 다만 4분기 +10~15%에서 둔화되는 흐름이고, 하반기는 보합으로 봄.",
+  "sources": [
+   "https://www.vlsi.kr/en/trendforce-2027-memory-demand-cut-en/"
+  ]
+ },
+ {
+  "claim_id": 2865,
+  "status": "mostly_true",
+  "note": "12/21까지 외국인 12거래일 연속 순매도 확인. 12/21~24 주간에는 삼성전자·삼성전자우·SK하이닉스가 외국인 코스피 순매도의 약 90%. 수급이 반등을 결정한다는 부분은 의견.",
+  "sources": [
+   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210188",
+   "https://www.etoday.co.kr/news/view/2665285"
+  ]
+ },
+ {
+  "claim_id": 2866,
+  "status": "mostly_true",
+  "note": "이비덴 사장이 생산능력이 2035년까지 거의 예약됐다고 했고 2030년까지 수요가 공급을 앞설 것으로 봄. 공급사 쪽 전망이라 AI 투자가 줄면 달라질 수 있음.",
+  "sources": [
+   "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/"
+  ]
+ },
+ {
+  "claim_id": 2868,
+  "status": "mixed",
+  "note": "세종 4조 2,700억 원과 베트남 2조 5,100억 원, 합계 6조 7,800억 원 투자와 고객사의 비용 일부 지원은 확인. '10조 원 중 선급금 8조 원'은 확인하지 못함.",
+  "sources": [
+   "https://news.mtn.co.kr/news-detail/2026092820070789012"
+  ]
+ },
+ {
+  "claim_id": 2870,
+  "status": "mostly_true",
+  "note": "12/21 현대차 +15.23%, 삼성전자 +4.21% 확인. 종목별 외국인 매매 금액은 확인하지 못함.",
+  "sources": [
+   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210188"
+  ]
+ },
+ {
+  "claim_id": 2872,
+  "status": "true",
+  "note": "1~10월 중국 제외 사용량 488.3GWh(+28.4%), 국내 3사 124.7GWh(-12.2%). 3사 점유율은 37.3%에서 25.5%로 하락.",
+  "sources": [
+   "https://biz.heraldcorp.com/article/10958901"
+  ]
+ },
+ {
+  "claim_id": 2876,
+  "status": "true",
+  "note": "3분기 영업이익 7,560억 원, 북미 생산 보조금 4,169억 원 확인. 빼면 3,391억 원.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261103101720"
+  ]
+ },
+ {
+  "claim_id": 2877,
+  "status": "mostly_true",
+  "note": "데이터센터보다 전력망 확충이 훨씬 오래 걸린다는 점은 국제에너지기구 설명과 같음. 확인한 자료의 수치는 건설 1~2년, 유럽 전력망 연결 대기 2~10년으로 영상의 5~15년과는 다른 항목.",
+  "sources": [
+   "https://iea.org/commentaries/overcoming-energy-constraints-is-key-to-delivering-on-europe-s-data-centre-goals"
+  ]
+ },
+ {
+  "claim_id": 2878,
+  "status": "true",
+  "note": "3조 8,347억 원 계약의 실제 공급액이 973만 원으로 정정 공시된 것 확인.",
+  "sources": [
+   "https://news.mtn.co.kr/news-detail/2026010713224923505"
+  ]
+ },
+ {
+  "claim_id": 2858,
+  "status": "mostly_true",
+  "note": "10년물 금리는 12/24 약 5.03%로 주가 평가에 부담인 것은 맞음. 다만 S&P 500의 선행 PER은 12/8 기준 17.5배로 이미 20배보다 낮고, 금리가 5%를 넘은 지난주에도 지수는 올랐음.",
+  "sources": [
+   "https://growbeansprout.com/sp500-us-market-outlook-dec-2026",
+   "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+  ]
+ },
+ {
+  "claim_id": 2875,
+  "status": "true",
+  "note": "삼성SDI 발표로 3년간 약 1조 6천억 원, 이후 3년 추가 공급 선택권 확인. 단순히 나누면 연 5,300억 원 안팎.",
+  "sources": [
+   "https://samsungsdi.co.kr/sdi-now/sdi-news/4821.html"
+  ]
+ },
+ {
+  "claim_id": 2879,
+  "status": "mostly_true",
+  "note": "삼성전자는 외국인 매도 속에서도 12/18 177,800원에서 12/24 183,900원으로 올라 버팀. SK하이닉스는 같은 기간 4.0% 내려 지지력이 더 약함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2881,
+  "status": "mixed",
+  "note": "옴디아가 2027년 D램 평균 가격 상승률을 40.9%로 올린 것은 맞음. 이전 전망은 38%가 아니라 9월의 31.5%.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000353893"
+  ]
+ },
+ {
+  "claim_id": 2887,
+  "status": "mostly_true",
+  "note": "산업연구원의 2027년 수출 +14.1% 전망 확인. 반도체 제외 +1.5%는 확인하지 못함. 상반기 +33.9%, 하반기 -0.7%로 갈수록 둔화되는 전망임.",
+  "sources": [
+   "https://www.fnnews.com/news/202611231501070813"
+  ]
+ },
+ {
+  "claim_id": 2889,
+  "status": "true",
+  "note": "일본 실질임금은 2025년 -1.3%로 4년 연속 감소.",
+  "sources": [
+   "https://www.jil.go.jp/kokunai/blt/backnumber/2026/04/kokunai_01.html"
+  ]
+ },
+ {
+  "claim_id": 2891,
+  "status": "true",
+  "note": "도쿄상공리서치 집계로 2026년 4~9월 인력난 도산 240건, 이 중 인건비 급등이 130건.",
+  "sources": [
+   "https://webtan.impress.co.jp/n/2026/11/24/53619"
+  ]
+ },
+ {
+  "claim_id": 2892,
+  "status": "mostly_true",
+  "note": "금값은 올해 1월 5,100달러를 넘었고 12/24에는 3,640달러 안팎. 큰 흐름은 맞고, 현재 값은 3,700달러보다 조금 낮음.",
+  "sources": [
+   "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/",
+   "https://magazine.hankyung.com/business/article/202601290891b"
+  ]
+ },
+ {
+  "claim_id": 2894,
+  "status": "mostly_true",
+  "note": "법안이 의회를 통과한 뒤 필라델피아 반도체지수가 12/18~24에 4.43% 내림. 엔비디아 신용등급 강등과 금리도 함께 작용함.",
+  "sources": [
+   "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/"
+  ]
+ },
+ {
+  "claim_id": 2895,
+  "status": "mostly_true",
+  "note": "이비덴 기판이 2035년까지 거의 예약된 것은 맞음. 메모리는 품목마다 달라 낸드와 D램 현물가는 내리는 중이고, 1분기 실적 뒤 논란이 풀린다는 부분은 전망.",
+  "sources": [
+   "https://www.trendforce.com/news/2026/12/23/news-ibidens-substrate-capacity-reportedly-nearly-sold-out-through-2035-leaving-no-room-for-chinese-customers/",
+   "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/"
+  ]
+ },
+ {
+  "claim_id": 2896,
+  "status": "mixed",
+  "note": "근거로 든 PBR 0.8~0.9배는 틀림(삼성전자 약 2배, SK하이닉스 약 2.7배). 17만 원·110만 원이 바닥이라는 판단은 본인 의견.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2898,
+  "status": "mixed",
+  "note": "엔켐(12/9)과 하나기술(12/15)의 회생 신청은 사실. 다만 추천한 삼성SDI와 포스코퓨처엠도 12/18~24에 9.2%, 8.5% 내렸고, 포스코퓨처엠은 올해 예상 이익의 약 335배에 거래됨.",
+  "sources": [
+   "https://www.hankyung.com/article/2026122137011",
+   "https://m.stock.naver.com/domestic/stock/006400/total",
+   "https://m.stock.naver.com/domestic/stock/003670/total"
+  ]
+ },
+ {
+  "claim_id": 2899,
+  "status": "mostly_true",
+  "note": "현대차 PBR 0.73배, 증권사 평균 목표가 473,333원(12/24 326,000원) 확인. 다만 한 주 새 18.8% 올랐고 로봇 이익은 아직 숫자로 확인되지 않음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2900,
+  "status": "mixed",
+  "note": "엔켐·하나기술의 회생 신청은 사실. 그러나 대형 셀 업체도 버티지는 못해 12/18~24에 삼성SDI -9.2%, LG에너지솔루션 -3.8%.",
+  "sources": [
+   "https://www.hankyung.com/article/2026122137011",
+   "https://m.stock.naver.com/domestic/stock/006400/total",
+   "https://m.stock.naver.com/domestic/stock/373220/total"
+  ]
+ },
+ {
+  "claim_id": 2904,
+  "status": "unverifiable",
+  "note": "본업 적정가 34만~35만 원은 본인 추정. 12/24 종가는 326,000원, 증권사 평균 목표가는 473,333원.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total"
+  ]
+ },
+ {
+  "claim_id": 2908,
+  "status": "mostly_true",
+  "note": "로봇 재료비의 60~70%를 차지하는 것은 현대모비스가 맡은 부품 전체가 아니라 구동장치(액추에이터) 하나에 대한 현대모비스 대표의 설명. 현대모비스가 이 사업에 진출한 것은 맞음.",
+  "sources": [
+   "https://news.dealsitetv.com/articles/158848"
+  ]
+ },
+ {
+  "claim_id": 2915,
+  "status": "mostly_true",
+  "note": "신조선가지수는 12월 초 187.5로 옆걸음이고 KB증권도 내년 185~190 횡보를 예상. 다만 메리츠증권과 iM증권은 조선 비중확대 의견을 유지해 '제외해야 한다'는 데는 이견이 있음.",
+  "sources": [
+   "https://www.kdfnews.com/news/articleView.html?idxno=191889"
+  ]
+ },
+ {
+  "claim_id": 2916,
+  "status": "mixed",
+  "note": "방산 4사 수주잔고가 작년 말 101.3조 원에서 3분기 말 95.3조 원으로 5.9% 줄어든 것은 사실. 루마니아 보병전투차는 지연이 아니라 독일 업체에 밀려 탈락한 것이고, 올해 노르웨이·핀란드·스페인 수출 계약은 성사됨.",
+  "sources": [
+   "https://www.kukinews.com/article/view/kuk202612240040"
+  ]
+ },
+ {
+  "claim_id": 2917,
+  "status": "mostly_true",
+  "note": "EU 집행위원회가 12/22 체코 두코바니 원전 지원을 승인한 것 확인. 주가에는 12/23 급등으로 일부 반영됐고 12/24에는 되돌림.",
+  "sources": [
+   "https://www.g-enews.com/article/World/2026/12/2026122307354612922bd56fbc3c_1",
+   "https://m.stock.naver.com/domestic/stock/034020/total"
+  ]
+ },
+ {
+  "claim_id": 2918,
+  "status": "mixed",
+  "note": "상장이 그룹 지배구조 개편의 재원으로 거론되는 것은 맞음. 다만 9월 그룹 고위 관계자가 2027년 상장은 쉽지 않다고 밝혔고 시장은 2029~2030년을 더 현실적으로 봄.",
+  "sources": [
+   "http://www.press9.kr/news/articleView.html?idxno=82795"
+  ]
+ },
+ {
+  "claim_id": 2920,
+  "status": "mixed",
+  "note": "근거로 든 미국 금리 인하 기대는 현재 시장과 반대. 12/23 기준 1월 금리 인상 확률이 85%임. 바이오 주가 전망은 의견.",
+  "sources": [
+   "https://www.segye.com/newsView/20261224512676"
+  ]
+ }
+]
