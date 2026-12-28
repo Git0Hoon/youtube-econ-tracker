@@ -1,0 +1,303 @@
+[
+ {
+  "claim_id": 2921,
+  "status": "mostly_true",
+  "note": "트럼프 대통령이 12/27 법안에 서명도 거부도 하지 않아 발효를 허용한 것과 배당락(12/29)은 사실. '쉬어가는 국면'은 의견.",
+  "sources": [
+   "https://en.sedaily.com/world/2026/12/28/fearing-chinas-retaliation-trump-half-rejects-export",
+   "https://www.kmib.co.kr/article/20261228501983"
+  ]
+ },
+ {
+  "claim_id": 2925,
+  "status": "mostly_true",
+  "note": "법안은 상원 만장일치, 하원 331-0으로 통과했고 서명 없이 발효될 예정. 다만 12/28 필라델피아 반도체지수는 0.84% 올라 약세 일변도는 아님.",
+  "sources": [
+   "https://www.daily25news.com/news/articleView.html?idxno=10982",
+   "https://seoul.co.kr/news/economy/securities/2026/12/29/20261229500007"
+  ]
+ },
+ {
+  "claim_id": 2927,
+  "status": "false",
+  "note": "네이버 증권 기준 PBR은 삼성전자 1.93배, SK하이닉스 2.58배. 근거로 든 0.8~0.9배가 아님. 17만 원·110만 원이 바닥이라는 말은 의견.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total",
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 2929,
+  "status": "true",
+  "note": "옴디아의 2027년 D램 평균 가격 상승률 전망은 40.9%.",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000353893"
+  ]
+ },
+ {
+  "claim_id": 2930,
+  "status": "mostly_true",
+  "note": "12/18까지 순매도 약 229조 4천억 원은 맞음. 두 종목 비중은 90% 이상이 아니라 약 85%.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150334.html"
+  ]
+ },
+ {
+  "claim_id": 2932,
+  "status": "true",
+  "note": "12/28 개인은 코스피에서 약 2조 1,700억~2조 1,900억 원 순매도, 기관과 외국인은 순매수. 연초 반등은 전망.",
+  "sources": [
+   "https://www.sisajournal-e.com/news/articleView.html?idxno=426056"
+  ]
+ },
+ {
+  "claim_id": 2934,
+  "status": "mixed",
+  "note": "미국 12월 소비자물가 발표일(1/13)은 맞음. 그러나 시장은 인하가 아니라 1월 인상을 85% 확률로 보고 있음. 인하 시점은 기관마다 달라 '2분기'가 공통된 전망은 아님.",
+  "sources": [
+   "https://forexfundamentals.com/economic-calendar/us-cpi/2027-01-13",
+   "https://m.stock.naver.com/research/economy/14167"
+  ]
+ },
+ {
+  "claim_id": 2941,
+  "status": "mostly_true",
+  "note": "현대차 PBR은 12/28 기준 0.69배로 1배보다 크게 낮음. 34만~35만 원이 정상이라는 말은 의견이고, 한화투자증권은 4분기 영업이익이 기대치(2.4조 원)를 크게 밑도는 1.4조 원대일 것으로 봄.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005380/total",
+   "https://m.stock.naver.com/research/company/98929"
+  ]
+ },
+ {
+  "claim_id": 2942,
+  "status": "true",
+  "note": "램프 사업을 프랑스 OP모빌리티에 매각하는 본계약을 맺고 로봇 부품에 집중하는 것은 사실.",
+  "sources": [
+   "https://news.mtn.co.kr/news-detail/2026093015471296374",
+   "https://newstomato.com/ReadNews.aspx?no=1301657"
+  ]
+ },
+ {
+  "claim_id": 2944,
+  "status": "mostly_true",
+  "note": "신한투자증권도 2027년 영업이익 203억 원 흑자를 전망. 다만 올해 3분기는 26억 원 적자였고 증설이 매출로 이어져야 함.",
+  "sources": [
+   "https://www.alphabiz.co.kr/news/articleView.html?idxno=200767",
+   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506635"
+  ]
+ },
+ {
+  "claim_id": 2945,
+  "status": "mostly_true",
+  "note": "액추에이터가 휴머노이드 재료비의 약 60%라는 보도와 비슷함. 70%라는 수치와 센서·그리퍼까지 전담한다는 부분은 확인하지 못함.",
+  "sources": [
+   "https://newstomato.com/ReadNews.aspx?no=1301657"
+  ]
+ },
+ {
+  "claim_id": 2946,
+  "status": "true",
+  "note": "HMG AI 팩토리에 2031년까지 1,146억 원을 출자해 최종 지분 26%를 확보할 계획이고, 3,649억 원 규모 GPU 공급 계약도 확인.",
+  "sources": [
+   "https://www.newsway.co.kr/news/view?ud=2026121110355797773"
+  ]
+ },
+ {
+  "claim_id": 2950,
+  "status": "mostly_true",
+  "note": "12월 들어 22일까지 DDR5 현물가가 약 16% 내린 것은 사실. 하나증권도 중국 고객이 AI 가속기 제한 때문에 일부 물량을 조절하려 한다고 전함.",
+  "sources": [
+   "https://www.ddaily.co.kr/page/view/2026122622463117826",
+   "https://m.stock.naver.com/research/company/98927"
+  ]
+ },
+ {
+  "claim_id": 2951,
+  "status": "mostly_true",
+  "note": "iM증권이 삼성전자의 2028년 영업이익 전망을 750조 원에서 599조 원으로 낮춤. 컨센서스 하향이 진행 중이라는 설명과 같음.",
+  "sources": [
+   "https://m.stock.naver.com/research/company/98925"
+  ]
+ },
+ {
+  "claim_id": 2952,
+  "status": "mostly_true",
+  "note": "4분기 기대치 하향은 사실(키움 134조 → 124조 원, 하나증권도 SK하이닉스 전망 소폭 하향). 1/8 발표는 일정 사이트 기준이며 회사 공시는 확인하지 못함.",
+  "sources": [
+   "https://www.alphabiz.co.kr/news/articleView.html?idxno=203415",
+   "https://www.knowingasset.com/app/calendar/13581"
+  ]
+ },
+ {
+  "claim_id": 2954,
+  "status": "mostly_true",
+  "note": "네이버 기준 올해 예상 이익 대비 HD현대일렉트릭 22.3배, 효성중공업 26.1배. 내년 기준 19~20배라는 말과 대체로 어긋나지 않으나 2028년 하향은 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/267260/total"
+  ]
+ },
+ {
+  "claim_id": 2956,
+  "status": "mixed",
+  "note": "올해 누적으로는 약 85%가 두 종목에 몰림(12/18까지 195조 7천억 원). 72%와 9조 원은 기간이 설명되지 않아 확인하지 못함.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150334.html"
+  ]
+ },
+ {
+  "claim_id": 2957,
+  "status": "mostly_true",
+  "note": "12월 DDR5 현물가 약 16% 하락, 범용 낸드 고정가격도 2년 만에 하락. 다만 D램 고정가격은 아직 오르는 중이고 상승 폭이 줄고 있음.",
+  "sources": [
+   "https://www.ddaily.co.kr/page/view/2026122622463117826",
+   "https://www.hankyung.com/article/2026120126441",
+   "https://www.thelec.kr/news/articleView.html?idxno=66972"
+  ]
+ },
+ {
+  "claim_id": 2958,
+  "status": "true",
+  "note": "3분기 발표에서 잔여 재원 55조~75조 원과 자사주 소각 검토를 밝힘.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026102910400157479"
+  ]
+ },
+ {
+  "claim_id": 2959,
+  "status": "true",
+  "note": "3분기 전사 107조 4,405억 원 중 반도체(DS)가 106조 5,000억 원, 완제품(DX)은 8,000억 원 적자로 확인.",
+  "sources": [
+   "https://www.jabon.co.kr/news/articleView.html?idxno=8155"
+  ]
+ },
+ {
+  "claim_id": 2965,
+  "status": "mostly_true",
+  "note": "삼성 파운드리가 HBM4 효과로 점유율 5.4%, 2위를 지킨 것은 확인. 다만 3위 SMIC와 0.3%p 차이로, TSMC를 위협하는 수준은 아님.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261210001131"
+  ]
+ },
+ {
+  "claim_id": 2966,
+  "status": "mostly_true",
+  "note": "2027년 빅테크 AI 투자 전망은 1.2조~1.7조 달러로 갈리고 회사채 조달이 늘어난 것은 맞음. '절반을 채권으로'는 확인하지 못함.",
+  "sources": [
+   "https://www.sisaworld.kr/news/articleView.html?idxno=27484",
+   "https://www.mt.co.kr/world/2026/08/23/2026082313153170618"
+  ]
+ },
+ {
+  "claim_id": 2967,
+  "status": "mostly_true",
+  "note": "연준의 12월 인상과 달러지수 106대(21개월 만의 최고 수준)는 확인. '본질 훼손이 아니다'는 의견.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14167"
+  ]
+ },
+ {
+  "claim_id": 2972,
+  "status": "mostly_true",
+  "note": "2026 회계연도 순이자 1조 1천억 달러는 확인. 세입 대비 비중은 20% 이상이 아니라 19.5%(역대 최고).",
+  "sources": [
+   "https://www.crfb.org/blogs/net-interest-totaled-11-trillion-2026"
+  ]
+ },
+ {
+  "claim_id": 2973,
+  "status": "mostly_true",
+  "note": "2010~2021년 평균 473톤에서 2022~2024년 해마다 1,000톤 이상으로 늘어난 것은 사실. 다만 2025년은 863톤으로 21% 줄었음.",
+  "sources": [
+   "https://gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2025/central-banks"
+  ]
+ },
+ {
+  "claim_id": 2974,
+  "status": "mostly_true",
+  "note": "금 27%, 미 국채 22%는 유럽중앙은행 보고서와 같음. 시점은 2024년 말이 아니라 2025년 말.",
+  "sources": [
+   "https://www.kitco.com/news/article/2026-06-02/central-banks-see-gold-reserve-asset-choice-ecb-report"
+  ]
+ },
+ {
+  "claim_id": 2977,
+  "status": "mostly_true",
+  "note": "12월 금리 인상 뒤 연준이 단기국채 100억 달러 매입을 재개한 것은 사실. 물가 안정과 유동성 공급을 함께 노렸다는 해석은 의견.",
+  "sources": [
+   "https://www.g-enews.com/article/World/2026/12/2026121221325517249a1f309431_1"
+  ]
+ },
+ {
+  "claim_id": 2981,
+  "status": "mostly_true",
+  "note": "대신증권 기준 코스피 5,460선이 예상 순자산의 1배라 지금 지수는 1배보다 조금 낮음. 과거 저점 0.8배는 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41258"
+  ]
+ },
+ {
+  "claim_id": 2986,
+  "status": "mixed",
+  "note": "오늘 이론상 45~60포인트 하락 전망은 맞음. 그러나 한국투자증권에 따르면 2023년 이후 배당락일 시가 변동은 ±0.5% 안쪽이라 '큰 폭 하락'이 반복됐다고 보기 어려움.",
+  "sources": [
+   "https://www.kmib.co.kr/article/20261228501983",
+   "https://m.stock.naver.com/research/invest/41259"
+  ]
+ },
+ {
+  "claim_id": 2987,
+  "status": "mixed",
+  "note": "12/28 코스닥에서 외국인과 기관이 함께 산 것은 사실(1,908억, 1,818억 원). 다만 코스닥은 12/21 759.19에서 12/28 737.70으로 2.8% 내렸고, 상반기 주도 장세는 전망.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/index/KOSDAQ/total"
+  ]
+ },
+ {
+  "claim_id": 2989,
+  "status": "mostly_true",
+  "note": "거부권을 쓰지 않아 발효되고 중국이 대응을 경고한 것은 사실. 희토류 전면 금지는 검토 중이라는 보도만 있고 발표된 조치는 없음.",
+  "sources": [
+   "https://startupfortune.com/rare-earth-stocks-mp-and-usa-rare-earth-jump-as-china-chip-bill-nears-law"
+  ]
+ },
+ {
+  "claim_id": 2990,
+  "status": "mixed",
+  "note": "규제 완화 방향은 맞지만 확인한 기사 기준 미국 식품의약국의 임상 3상 생략 지침은 초안이고, 유럽도 허용 뜻을 밝힌 단계. 법안 의결이라는 설명은 확인하지 못함.",
+  "sources": [
+   "https://pharm.edaily.co.kr/news/read?mediaCodeNo=257&newsId=01476006645516488"
+  ]
+ },
+ {
+  "claim_id": 2993,
+  "status": "mostly_true",
+  "note": "11월 말 금 47억 9천만 달러는 외환보유액 4,492억 6천만 달러의 약 1.1%. 단 매입 당시 가격 기준이라 지금 시세로 치면 더 높음.",
+  "sources": [
+   "https://m.inews24.com/v/2033097"
+  ]
+ },
+ {
+  "claim_id": 2996,
+  "status": "mostly_true",
+  "note": "어제 종가 약 7,418 기준으로도 연초 대비 약 8~9% 상승. 12/26 보도 기준은 8.6%.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/"
+  ]
+ },
+ {
+  "claim_id": 2997,
+  "status": "true",
+  "note": "장중 고점 9,385.59(6/19)에서 저점 4,586.80(11/23)까지 51.1% 하락. 12/28 종가는 작년 말 4,214.17보다 21.9% 높음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/index/KOSPI/total"
+  ]
+ },
+ {
+  "claim_id": 3006,
+  "status": "mostly_true",
+  "note": "근원 개인소비지출 물가 3.4%와 10년물 5%대는 확인. 3분기 성장률 4.3%는 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/research/economy/14167"
+  ]
+ }
+]
