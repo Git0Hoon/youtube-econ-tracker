@@ -1,0 +1,388 @@
+[
+ {
+  "claim_id": 3008,
+  "status": "false",
+  "note": "삼성전자 기말배당만 주당 약 5,800원(유안타증권 추정, 5,394~6,215원)으로 배당수익률이 3.19%. 네이버 증권 기준 배당수익률도 3.31%라 '1.5% 미만'과 크게 다름.",
+  "sources": [
+   "https://www.kukinews.com/article/view/kuk202612240134",
+   "https://m.stock.naver.com/domestic/stock/005930/total"
+  ]
+ },
+ {
+  "claim_id": 3009,
+  "status": "mixed",
+  "note": "12/21→12/29 등락은 SK하이닉스 -7.3%, 삼성전자 -3.1%로 최근 1주는 하이닉스가 더 약했음. 다만 12/29 하루는 하이닉스 상승폭이 더 컸음. 추세 판단은 의견.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/000660/total",
+   "https://m.stock.naver.com/domestic/stock/005930/total"
+  ]
+ },
+ {
+  "claim_id": 3012,
+  "status": "mixed",
+  "note": "미국의 중국 견제로 한국 업체 점유율이 오른 방향은 맞음. 그러나 SNE리서치 기준 올해 1~3분기 북미 ESS에서 CATL은 37.0%라 '90%에서 70%'와 다름. LG에너지솔루션은 4.8%에서 15.0%로 올랐지만 삼성SDI는 8.6%에서 5.8%로 내림.",
+  "sources": [
+   "https://news.tf.co.kr/read/economy/2385526.htm"
+  ]
+ },
+ {
+  "claim_id": 3013,
+  "status": "mostly_true",
+  "note": "네이버 증권 기준 LG화학 PBR은 0.69배(12/29, 279,000원). 전날까지 주가로는 0.65배 안팎이라 비슷함. 첨단소재 비중 수치는 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/051910/total"
+  ]
+ },
+ {
+  "claim_id": 3014,
+  "status": "mostly_true",
+  "note": "이녹스리튬이 2월 샘플, 4월 승인용 제품을 거쳐 양산 공급을 시작한 것은 확인. 생산능력은 연 2만 톤. 150억 원 매출 추산은 확인하지 못함.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261224085155"
+  ]
+ },
+ {
+  "claim_id": 3018,
+  "status": "mostly_true",
+  "note": "금융위원회는 7/16 단일종목 레버리지 ETF의 신규 상장 중단, 광고 금지, 기본예탁금 3,000만 원 상향을 발표함. 이미 규제가 시작된 상태.",
+  "sources": [
+   "https://www.newsis.com/view/NISX20260716_0003712966"
+  ]
+ },
+ {
+  "claim_id": 3019,
+  "status": "mixed",
+  "note": "네이버 증권 기준 추정 PER은 4.00배, 현재 PBR은 1.94배로 말한 수치(선행 PER 2.3~2.5배)보다 높음. 선행 PBR 1.0~1.1배는 출처를 확인하지 못함. 이익 대비 낮은 평가라는 방향은 맞음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/005930/total"
+  ]
+ },
+ {
+  "claim_id": 3021,
+  "status": "mostly_true",
+  "note": "과학기술정보통신부의 내년 민간 정보보호 예산은 5,265억 원으로 44.9% 늘어 확정됨. LG씨엔에스·삼성에스디에스의 실제 수혜 규모는 확인하지 못함.",
+  "sources": [
+   "https://news.mtn.co.kr/article/2026120415454588888"
+  ]
+ },
+ {
+  "claim_id": 3022,
+  "status": "mixed",
+  "note": "하나증권 집계로 2024~2025년 배당락 뒤 한 달간 고베타 종목이 코스피를 평균 8.5%p 앞선 것은 확인. 고배당주가 15~20% 내렸다는 수치는 확인하지 못함.",
+  "sources": [
+   "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308510"
+  ]
+ },
+ {
+  "claim_id": 3001,
+  "status": "mostly_true",
+  "note": "수주잔고는 효성중공업 약 18.9조 원(+71%), HD현대일렉트릭 약 11.8조 원(+26.6%)으로 증가세 확인. '모아갈 구간'은 의견.",
+  "sources": [
+   "https://www.g-enews.com/article/Economy/2026/12/20261229143306839b90aa72290_1"
+  ]
+ },
+ {
+  "claim_id": 2933,
+  "status": "mostly_true",
+  "note": "12/29 이후 매매분의 결제가 새해로 넘어가는 구조는 맞음(배당 받으려면 12/28까지 매수). 12/29 개인이 순매수로 돌아서며 코스피가 1.93% 오름.",
+  "sources": [
+   "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290152",
+   "https://biz.sbs.co.kr/amp/article/20000354563"
+  ]
+ },
+ {
+  "claim_id": 3023,
+  "status": "mixed",
+  "note": "배당락일에 코스피가 1.93% 오른 것은 맞음. 그러나 마감 기준으로 산 쪽은 개인(+5,249억 원)이고 기관은 918억 원, 외국인은 4,151억 원 순매도라 '기관 중심 매수'는 맞지 않음. 연기금만 2,460억 원 순매수.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+  ]
+ },
+ {
+  "claim_id": 3026,
+  "status": "mixed",
+  "note": "1월 0.25%p 인상 확률이 80%대인 것은 맞음. 그러나 연준 점도표의 2027년 말 중간값은 4.6%로 1월 뒤 한 번 더 올리는 경로라 '1월로 끝'은 개인 전망.",
+  "sources": [
+   "https://traders4traders.com/blog/fomc-minutes-december-2026-nine-eight-split"
+  ]
+ },
+ {
+  "claim_id": 3028,
+  "status": "mostly_true",
+  "note": "중국 공장 비중 추정치는 삼성전자 시안 낸드 30~35%, SK하이닉스 우시 D램 30~35%·다롄 낸드 35~40%로 말한 범위와 비슷함(다른 보고서는 30~40%). '가격 급등'은 가정이고, 2027년 장비 허가는 아직 확인되지 않음.",
+  "sources": [
+   "https://www.vlsi.kr/ko/samsung-skhynix-china-fab-license-2027-ko/"
+  ]
+ },
+ {
+  "claim_id": 3030,
+  "status": "true",
+  "note": "공습 당일 WTI는 1%대, 브렌트유는 0.7% 내렸고 쿠바는 확전을 원하지 않는다고 밝힘. 한화·신한투자증권도 제한적 충돌로 판단.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41266",
+   "https://m.stock.naver.com/research/industry/47687"
+  ]
+ },
+ {
+  "claim_id": 3031,
+  "status": "mostly_true",
+  "note": "12/28 필라델피아 반도체지수는 0.84% 올라 마감한 것이 맞음. 다만 12/29에는 1.94% 내려 악재가 다 반영됐다고 보기는 이름.",
+  "sources": [
+   "https://seoul.co.kr/news/economy/securities/2026/12/29/20261229500007",
+   "https://www.seoul.co.kr/news/economy/2026/12/30/20261230500006"
+  ]
+ },
+ {
+  "claim_id": 3032,
+  "status": "true",
+  "note": "12월 점도표의 2027년 말 중간값은 4.6%(현재 4.00~4.25%)로 두 차례 추가 인상에 해당함.",
+  "sources": [
+   "https://traders4traders.com/blog/fomc-minutes-december-2026-nine-eight-split"
+  ]
+ },
+ {
+  "claim_id": 3034,
+  "status": "mostly_true",
+  "note": "12/28 개인이 대형주 중심으로 대규모 순매도했고 코스피가 2.05% 내린 것은 확인. 대주주 양도세 회피 매물이라는 설명도 증권사 분석과 같음.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3036,
+  "status": "true",
+  "note": "코스피 5,238.44(+1.93%), 코스닥 761.80(+3.27%)으로 마감 확인.",
+  "sources": [
+   "https://www.news1.kr/finance/market-exr/6401912"
+  ]
+ },
+ {
+  "claim_id": 3037,
+  "status": "mixed",
+  "note": "2차전지주가 크게 오른 것은 맞음(삼성SDI +11.89%). 그러나 확인한 기사들은 쿠바 니켈이 아니라 중국 정부의 배터리 생산능력 조절 방침과 수출 세금 환급 폐지를 이유로 듦.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1733393/%EC%A4%91%EA%B5%AD-%EC%83%9D%EC%82%B0-%EC%A1%B0%EC%A0%95-%EB%B0%98%EC%8B%9C%EC%9D%B4%EC%9D%B5-%EA%B8%B0%EB%8C%80%EA%B0%90%ED%83%9C%EC%96%91%EA%B4%91-2026",
+   "https://www.businesspost.co.kr/BP?command=article_view&num=455495"
+  ]
+ },
+ {
+  "claim_id": 3039,
+  "status": "mostly_true",
+  "note": "정부가 국방비를 GDP의 3.5% 수준으로 늘리는 방향은 보도로 확인. 달성 시점은 확인하지 못함.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2664064"
+  ]
+ },
+ {
+  "claim_id": 3040,
+  "status": "true",
+  "note": "트럼프 대통령은 서명도 거부권 행사도 하지 않아 법이 1/1 전후 발효됨. 발효일을 1/2로 적은 보도도 있음.",
+  "sources": [
+   "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+  ]
+ },
+ {
+  "claim_id": 3042,
+  "status": "mostly_true",
+  "note": "증권사들도 같은 판단. 쿠바는 원유 순수입국이고 하루 생산량은 3.8만 배럴에 그침. GDP 비중 0.1% 수치는 확인하지 못함.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41266",
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3043,
+  "status": "true",
+  "note": "키움증권도 미 국방부의 CXMT 군사기업 명단 제외를 확인함. 8월 항소법원 판결에 따른 조치로, 다시 지정될 여지는 남음.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3054,
+  "status": "true",
+  "note": "코스피 5,238.44, 코스닥 761.80 마감 확인.",
+  "sources": [
+   "https://www.news1.kr/finance/market-exr/6401912"
+  ]
+ },
+ {
+  "claim_id": 3055,
+  "status": "true",
+  "note": "개인 +5,249억 원, 외국인 -4,151억 원, 기관 -918억 원으로 일치.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+  ]
+ },
+ {
+  "claim_id": 3056,
+  "status": "true",
+  "note": "키움증권 보고서에서도 확인. 법원 판결에 따른 절차상 조치라 다시 지정될 수 있음.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3057,
+  "status": "mixed",
+  "note": "2차전지 강세는 맞지만, 확인한 기사들이 든 이유는 쿠바 니켈이 아니라 중국의 배터리 생산능력 조절 방침임.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1733393/%EC%A4%91%EA%B5%AD-%EC%83%9D%EC%82%B0-%EC%A1%B0%EC%A0%95-%EB%B0%98%EC%8B%9C%EC%9D%B4%EC%9D%B5-%EA%B8%B0%EB%8C%80%EA%B0%90%ED%83%9C%EC%96%91%EA%B4%91-2026"
+  ]
+ },
+ {
+  "claim_id": 3058,
+  "status": "mostly_true",
+  "note": "중국 공업정보화부가 12/25~26 회의에서 태양광·배터리 생산능력 조절을 2027년 과제로 제시한 것은 확인. 감축 목표나 할당량은 발표되지 않음.",
+  "sources": [
+   "https://www.impacton.net/news/articleView.html?idxno=31277"
+  ]
+ },
+ {
+  "claim_id": 3045,
+  "status": "mixed",
+  "note": "교보증권은 삼성전자 4분기 영업이익을 125.7조 원(역대 최대), 2027년은 591.5조 원(+55.7%)으로 봄. 증권가 기본 전망은 '반토막'이 아니라 증가폭 축소. '악재를 다 반영했다'는 의견.",
+  "sources": [
+   "https://www.vlsi.kr/ko/kyobo-samsung-q4-record-target-500k-ko/"
+  ]
+ },
+ {
+  "claim_id": 3048,
+  "status": "mostly_true",
+  "note": "삼성전자가 1월 말 실적 발표 때 주주환원 계획을 내놓을 것이라는 기대는 여러 보도와 같음. 규모와 날짜는 회사가 확정하지 않음.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2665133"
+  ]
+ },
+ {
+  "claim_id": 3041,
+  "status": "true",
+  "note": "미국 11월 상품 무역적자는 1,627억 달러로 사상 최대. AI 설비 수입이 크게 늘어난 영향.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2666086"
+  ]
+ },
+ {
+  "claim_id": 3061,
+  "status": "true",
+  "note": "뉴시스도 같은 집계를 보도. 성장주 대비 가치주 우위가 약 26년 만에 가장 큼.",
+  "sources": [
+   "https://www.newsis.com/view/NISX20261227_0003924856"
+  ]
+ },
+ {
+  "claim_id": 3062,
+  "status": "true",
+  "note": "오픈AI의 연환산 매출이 두 달가량 약 500억 달러에서 정체됐다는 보도 확인. 회사 공식 발표는 아님.",
+  "sources": [
+   "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  ]
+ },
+ {
+  "claim_id": 3063,
+  "status": "true",
+  "note": "12/28 유니온머티리얼 상한가(4,625원), LS에코에너지 +21.78% 확인.",
+  "sources": [
+   "https://www.dt.co.kr/article/12102853"
+  ]
+ },
+ {
+  "claim_id": 3066,
+  "status": "mostly_true",
+  "note": "현대차가 12/28 4.75% 내린 것과 4분기 실적 우려는 확인. 12/29에는 2.25% 반등해 318,000원으로 마감.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2665587",
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+  ]
+ },
+ {
+  "claim_id": 3064,
+  "status": "true",
+  "note": "모더나·머크의 흑색종 백신 3상에서 재발·사망 위험이 42% 낮아진 것은 확인. 다만 8월에 처음 공개된 결과로 새 소식은 아님.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/19/moderna-merck-cancer-vaccine-shows-initial-late-stage-melanoma-data.html",
+   "https://www.newsy-today.com/moderna-merck-vaccine-reduced-melanoma-recurrence-risk-42-trial/"
+  ]
+ },
+ {
+  "claim_id": 3068,
+  "status": "true",
+  "note": "한국투자증권 약 45포인트, 대신증권 60포인트 전망 확인. 실제로는 12/29 코스피가 1.93% 올라 하락 효과를 덮음.",
+  "sources": [
+   "https://www.kmib.co.kr/article/20261228501983",
+   "https://www.etoday.co.kr/news/view/2665581"
+  ]
+ },
+ {
+  "claim_id": 3070,
+  "status": "mostly_true",
+  "note": "CXMT의 군사기업 명단 제외는 확인. 키움증권은 재지정 여지가 있고, 새 수출통제법이 장비를 막고 있어 추가 충격은 제한적이라고 봄.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3071,
+  "status": "true",
+  "note": "엔비디아 직전 분기 데이터센터 매출 1,076억 달러, 다음 분기 매출 전망 약 1,300억 달러 확인.",
+  "sources": [
+   "https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/"
+  ]
+ },
+ {
+  "claim_id": 3069,
+  "status": "mostly_true",
+  "note": "마이크론 분기 매출 636억 달러(역대 최대)와 다음 분기 680억 달러 안내(+약 7%)로 증가율 둔화는 확인. 과거 분기 증가율 수치는 따로 확인하지 못함.",
+  "sources": [
+   "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+  ]
+ },
+ {
+  "claim_id": 3088,
+  "status": "true",
+  "note": "페드워치 기준 85%(12/24)로 80% 이상과 일치.",
+  "sources": [
+   "https://traders4traders.com/blog/fomc-minutes-december-2026-nine-eight-split"
+  ]
+ },
+ {
+  "claim_id": 3090,
+  "status": "mostly_true",
+  "note": "재지정 여지와 장비 수출 통제가 이어진다는 점은 키움증권 설명과 같음. 영향이 제한적이라는 말은 전망.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41260"
+  ]
+ },
+ {
+  "claim_id": 3093,
+  "status": "mostly_true",
+  "note": "3분기 말 수주잔고 증가율은 효성중공업 71%, LS일렉트릭 73.1%, HD현대일렉트릭 26.6%로 회사마다 다름. 크게 늘었다는 방향은 맞음.",
+  "sources": [
+   "https://www.g-enews.com/article/Economy/2026/12/20261229143306839b90aa72290_1"
+  ]
+ },
+ {
+  "claim_id": 3094,
+  "status": "mixed",
+  "note": "보도 규모는 250억이 아니라 약 2,500억 달러(2027년 구매 계획). 뉴욕타임스 보도이고 회사 확인은 기사에 없음.",
+  "sources": [
+   "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+  ]
+ },
+ {
+  "claim_id": 3086,
+  "status": "mostly_true",
+  "note": "12/28 개인이 약 2.2조 원을 팔았다가 12/29 5천억 원대 순매수로 돌아선 것은 맞고, 기사와 대신증권도 양도세 회피 매도의 되돌림으로 설명. 다만 원인은 해석.",
+  "sources": [
+   "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290152"
+  ]
+ },
+ {
+  "claim_id": 3087,
+  "status": "true",
+  "note": "한화투자증권도 쿠바 공습의 시장 영향을 제한적으로 봄.",
+  "sources": [
+   "https://m.stock.naver.com/research/invest/41266"
+  ]
+ }
+]
