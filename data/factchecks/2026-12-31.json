@@ -1,0 +1,318 @@
+[
+ {
+  "claim_id": 3095,
+  "status": "true",
+  "note": "트렌드포스는 12/29에 내년 1분기 범용 D램 계약가격 상승률을 3~8%로, 이번 분기(10~15%)보다 낮게 봄. 다음 날 삼성전자 -2.76%, SK하이닉스 -2.85%.",
+  "sources": [
+   "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+   "https://www.daily25news.com/news/articleView.html?idxno=11063"
+  ]
+ },
+ {
+  "claim_id": 3096,
+  "status": "mostly_true",
+  "note": "기사들이 든 이유는 중국의 배터리 생산능력 조절 방침과 비반도체 순환매. 수출 세금 환급 폐지는 예정돼 있으나 12/30 상승의 직접 이유로 꼽은 기사는 확인하지 못함.",
+  "sources": [
+   "https://www.namdonews.com/news/articleView.html?idxno=933535"
+  ]
+ },
+ {
+  "claim_id": 3097,
+  "status": "mostly_true",
+  "note": "바이오시밀러를 원칙적으로 교체 조제할 수 있게 한 법에 서명했다는 보도와 급등은 맞음. 확인한 법은 1건이고, 삼성바이오로직스는 임단협 타결과 계약 증액도 이유였음.",
+  "sources": [
+   "https://www.dhdaily.co.kr/news/articleView.html?idxno=30561",
+   "https://m.sedaily.com/article/20132631"
+  ]
+ },
+ {
+  "claim_id": 3103,
+  "status": "mixed",
+  "note": "코스피가 순자산 부근의 낮은 평가라는 방향은 맞음. 그러나 PBR 1배가 5,400이면 0.85배는 약 4,590으로, 말한 5,140과 맞지 않음. 다른 보도도 0.85배를 4,600~4,900선으로 봄.",
+  "sources": [
+   "https://www.fnnews.com/news/202612170003278525",
+   "https://m.sedaily.com/article/20121424"
+  ]
+ },
+ {
+  "claim_id": 3104,
+  "status": "mixed",
+  "note": "증안펀드는 약 1조 원을 모았지만 12/4 기사까지 주식을 산 적이 없음. 증권가가 본 발동 기준도 5,000이 아니라 4,500~4,600선.",
+  "sources": [
+   "https://newsway.co.kr/news/view?ud=2026120410233851667",
+   "https://m.sedaily.com/article/20121424"
+  ]
+ },
+ {
+  "claim_id": 3106,
+  "status": "mixed",
+  "note": "내년 국내주식 상한은 24.9%가 아니라 24.8%(목표 20.8%±4%p). 한시적으로 넓혔던 허용 폭을 다시 줄인 결정이라 매수 여력이 늘었다고 보기 어려움.",
+  "sources": [
+   "https://www.gokorea.kr/news/articleView.html?idxno=890529"
+  ]
+ },
+ {
+  "claim_id": 3111,
+  "status": "mostly_true",
+  "note": "현물과 계약가격이 따로 움직이는 것은 맞음. DDR5 16Gb 현물은 30일 새 약 20% 내렸지만 1분기 계약가격은 3~8% 상승 전망. 서버용 계약가격 자체는 확인하지 못함.",
+  "sources": [
+   "https://www.daramtickers.com/labs/memory",
+   "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+  ]
+ },
+ {
+  "claim_id": 3115,
+  "status": "mostly_true",
+  "note": "4분기 잠정실적은 1/7~8로 예상됨. 회사의 공식 날짜 공시는 확인하지 못함. 증시 반전 여부는 의견.",
+  "sources": [
+   "https://kr.investing.com/news/stock-market-news/article-2220687"
+  ]
+ },
+ {
+  "claim_id": 3116,
+  "status": "mixed",
+  "note": "12/30에도 DDR5 16Gb 현물은 하루 1.5%, 30일 20% 하락. 서버용 모듈의 주간 하락률은 3.3%에서 6.4%로 오히려 커져 둔화로 단정하기 어려움.",
+  "sources": [
+   "https://www.daramtickers.com/labs/memory",
+   "https://www.vlsi.kr/ko/dram-spot-price-falls-contract-locked-7-facts-ko/"
+  ]
+ },
+ {
+  "claim_id": 3118,
+  "status": "mostly_true",
+  "note": "마이크론 CEO는 HBM3E 약 3배, HBM4E 약 4배라고 설명함. 4배는 HBM4가 아니라 HBM4E 수치. 세대가 오를수록 웨이퍼를 더 쓴다는 방향은 맞음.",
+  "sources": [
+   "https://cryptobriefing.com/micron-ceo-hbm5-wafers-standard-dram/"
+  ]
+ },
+ {
+  "claim_id": 3119,
+  "status": "mostly_true",
+  "note": "중국의 생산능력 조절 방침은 확인. 구체적 감축 목표는 아직 없고, 국내 기업 수혜는 전망임.",
+  "sources": [
+   "https://www.namdonews.com/news/articleView.html?idxno=933535",
+   "https://www.impacton.net/news/articleView.html?idxno=31277"
+  ]
+ },
+ {
+  "claim_id": 3126,
+  "status": "mostly_true",
+  "note": "장중 저점 105,000원(11/23)에서 장중 고점 174,900원(12/3)까지 약 67% 상승. 종가로는 12/30까지 저점 대비 45%.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/010120/total"
+  ]
+ },
+ {
+  "claim_id": 3128,
+  "status": "mixed",
+  "note": "SK하이닉스 2024년 7월 종가 고점은 241,000원, 9월 종가 저점은 152,800원. 10만 원까지 내려간 것은 그 구간에서 확인되지 않음. 이후 크게 오른 것은 맞음.",
+  "sources": [
+   "https://m.stock.naver.com/domestic/stock/000660/total"
+  ]
+ },
+ {
+  "claim_id": 3131,
+  "status": "mixed",
+  "note": "정부의 7대 SEED 프로젝트는 AI 신약개발·바이오 제조 육성 사업. 나보타·케이캡은 보건산업진흥원장이 꼽은 블록버스터 후보로 보도됐고, SEED 선정 품목이라는 근거는 확인하지 못함.",
+  "sources": [
+   "https://www.mt.co.kr/article/2026122713221218399"
+  ]
+ },
+ {
+  "claim_id": 3135,
+  "status": "mixed",
+  "note": "연결 기준 3분기는 매출 +34.8%, 영업이익 +65.9%, 순이익은 -23.9%. 말한 +42.2%, +90.3%, +87.6%와 다름(별도 기준일 가능성은 확인하지 못함).",
+  "sources": [
+   "https://www.ddaily.co.kr/page/view/2026110519472650183"
+  ]
+ },
+ {
+  "claim_id": 3147,
+  "status": "true",
+  "note": "12/29 10년물 금리는 장중 5.10% 안팎까지 올랐고 5.07% 부근에서 마감.",
+  "sources": [
+   "https://www.whec.com/ap-top-news/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+  ]
+ },
+ {
+  "claim_id": 3148,
+  "status": "true",
+  "note": "12/29 종가 기준 50일선 7,394가 200일선 7,399 아래로 내려감. 2025년 4월 이후 처음.",
+  "sources": [
+   "https://www.heygotrade.com/en/news/sp-500-death-cross-50-day-200-day-average/"
+  ]
+ },
+ {
+  "claim_id": 3149,
+  "status": "true",
+  "note": "알파벳이 12/29 미국 증권거래위원회에 공시함.",
+  "sources": [
+   "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html"
+  ]
+ },
+ {
+  "claim_id": 3151,
+  "status": "true",
+  "note": "CME 페드워치 85%로 복수 보도와 일치.",
+  "sources": [
+   "https://finance.yahoo.com/economy/policy/articles/policymakers-favored-more-aggressive-action-193648745.html"
+  ]
+ },
+ {
+  "claim_id": 3150,
+  "status": "mostly_true",
+  "note": "7년물은 금리 5.085%, 응찰률 2.42배로 평균(2.49배)보다 약함. 부진의 폭은 크지 않음.",
+  "sources": [
+   "https://investinglive.com/news/us-treasury-sells-44-billion-of-7-year-notes-at-a-high-yield-of-5-085/"
+  ]
+ },
+ {
+  "claim_id": 3155,
+  "status": "true",
+  "note": "연방항소법원이 13억 달러 추가 지급 책임을 없앴다는 보도와 일치.",
+  "sources": [
+   "https://au.finance.yahoo.com/news/moderna-stock-jumps-7-court-172812811.html"
+  ]
+ },
+ {
+  "claim_id": 3156,
+  "status": "true",
+  "note": "1/4 개장 전 S&P 미드캡 400에 편입. 이퀴터블홀딩스를 대체.",
+  "sources": [
+   "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
+  ]
+ },
+ {
+  "claim_id": 3157,
+  "status": "mostly_true",
+  "note": "8,600만 달러는 온체인 분석업체 추정. 회사는 \"소액의 회사 자금\"이라며 금액을 밝히지 않음. 선물 승인 정지 부분은 확인하지 못함.",
+  "sources": [
+   "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+  ]
+ },
+ {
+  "claim_id": 3158,
+  "status": "true",
+  "note": "구글 발표와 일치. FBI가 수사 중이라는 보도도 있음.",
+  "sources": [
+   "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html",
+   "https://www.techm.kr/news/articleView.html?idxno=158780"
+  ]
+ },
+ {
+  "claim_id": 3159,
+  "status": "true",
+  "note": "하원 에너지상업위원회 민주당 간사 펄론이 2/9 청문회를 발표함.",
+  "sources": [
+   "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+  ]
+ },
+ {
+  "claim_id": 3161,
+  "status": "true",
+  "note": "SK하이닉스가 12/27 HBM4E 8단 양산 시작을 발표함.",
+  "sources": [
+   "https://www.vlsi.kr/ko/daily-silicon-2026-12-28-ko/"
+  ]
+ },
+ {
+  "claim_id": 3162,
+  "status": "mostly_true",
+  "note": "삼성전자 12단 HBM4E 양산이 2027년 3월로 당겨졌다는 보도가 있음. 회사 공식 확인은 없음.",
+  "sources": [
+   "https://www.vlsi.kr/ko/daily-silicon-2026-12-28-ko/"
+  ]
+ },
+ {
+  "claim_id": 3164,
+  "status": "true",
+  "note": "카운터포인트리서치 전망과 일치. AI 서버용 맞춤형 칩(ASIC)에 한정된 수치.",
+  "sources": [
+   "https://counterpointresearch.com/ko/insights/HBM-Demand-for-AI-Server-Compute-ASICs-to-Grow-35x-by-2028"
+  ]
+ },
+ {
+  "claim_id": 3167,
+  "status": "mostly_true",
+  "note": "12/29 개인은 코스피를 5,249억 원 순매수했고 대신증권도 같은 설명을 함. 2조 원 이상 매도했다는 수치는 확인하지 못함.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html",
+   "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290152"
+  ]
+ },
+ {
+  "claim_id": 3168,
+  "status": "mostly_true",
+  "note": "외국인은 12/29 4,151억, 12/30 약 2,460억 원을 코스피에서 순매도. 강한 반등이 어렵다는 부분은 의견.",
+  "sources": [
+   "https://www.ebn.co.kr/news/articleView.html?idxno=1735477"
+  ]
+ },
+ {
+  "claim_id": 3170,
+  "status": "mostly_true",
+  "note": "휴머노이드 원가에서 액추에이터 비중은 약 30~60%, 평균 40%로 보도됨. 50%는 범위 안이지만 평균보다 높음. 수혜 가능성은 의견.",
+  "sources": [
+   "https://magazine.hankyung.com/business/article/202607304295b"
+  ]
+ },
+ {
+  "claim_id": 3177,
+  "status": "mixed",
+  "note": "외국인 비중은 37% 안팎으로 8개월 만에 최저. 금융위기 뒤 최저인 것은 코스피 전체가 아니라 삼성전자 비중. 매수 전환 시점은 전망임.",
+  "sources": [
+   "https://www.sisajournal-e.com/news/articleView.html?idxno=426031",
+   "https://www.sentv.co.kr/article/view/sentv202612260006"
+  ]
+ },
+ {
+  "claim_id": 3182,
+  "status": "true",
+  "note": "유럽중앙은행 보고서 기준 2025년 말 금 27%, 미국 국채 22%.",
+  "sources": [
+   "https://biz.heraldcorp.com/article/10776317"
+  ]
+ },
+ {
+  "claim_id": 3197,
+  "status": "mixed",
+  "note": "10년물이 5%를 넘고 입찰이 부진했던 것은 맞음. 다만 이번 7년물 낙찰 금리는 4.9%가 아니라 5.085%였음.",
+  "sources": [
+   "https://investinglive.com/news/us-treasury-sells-44-billion-of-7-year-notes-at-a-high-yield-of-5-085/"
+  ]
+ },
+ {
+  "claim_id": 3200,
+  "status": "true",
+  "note": "서부텍사스유는 12/30 장중 76달러대로 80달러 아래.",
+  "sources": [
+   "https://invezz.com/news/2026/12/30/evening-digest-cybersecurity-stocks-rally-fed-minutes-signals-rate-hikes-for-2027/"
+  ]
+ },
+ {
+  "claim_id": 3201,
+  "status": "true",
+  "note": "12/29 코스피 5,238.44, 개인 약 5,249억 원 순매수로 보도와 거의 일치.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+  ]
+ },
+ {
+  "claim_id": 3191,
+  "status": "mostly_true",
+  "note": "3분기 중앙은행 순매입 321.2톤, 전년보다 42% 증가는 세계금협회 자료와 일치. 바닥을 받친다는 부분은 의견이고, 금값은 올해 17% 넘게 내림.",
+  "sources": [
+   "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks",
+   "https://invezz.com/news/2026/12/30/evening-digest-cybersecurity-stocks-rally-fed-minutes-signals-rate-hikes-for-2027/"
+  ]
+ },
+ {
+  "claim_id": 3190,
+  "status": "mostly_true",
+  "note": "한국은행이 12/14 국내 생산 금 350kg을 원화로 매입했다고 발표함. 인프라 구축 신호라는 부분은 해석.",
+  "sources": [
+   "https://www.segye.com/newsView/20261214517542",
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450350.html"
+  ]
+ }
+]
