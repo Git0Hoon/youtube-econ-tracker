@@ -1,0 +1,319 @@
+[
+ {
+  "claim_id": 3206,
+  "status": "true",
+  "note": "일본 내각은 12/25 2027회계연도 예산안을 약 151.66조 엔으로 의결. 올해 본예산보다 약 24% 늘어난 사상 최대.",
+  "sources": [
+   "https://www.segye.com/newsView/20261225502782"
+  ]
+ },
+ {
+  "claim_id": 3208,
+  "status": "mostly_true",
+  "note": "식품 소비세를 4월부터 8%에서 1%로 내리는 것은 맞음. 세수 감소 35조 원과 2년 한시 여부는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261225502782"
+  ]
+ },
+ {
+  "claim_id": 3209,
+  "status": "mostly_true",
+  "note": "방위비 약 13.39조 엔(+48.2%)은 맞음. 10조 엔을 처음 넘었다는 표현은 따로 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261225502782"
+  ]
+ },
+ {
+  "claim_id": 3210,
+  "status": "true",
+  "note": "국채 원금·이자 상환비는 약 34.67조 엔으로 전체 예산의 약 23%.",
+  "sources": [
+   "https://www.segye.com/newsView/20261225502782"
+  ]
+ },
+ {
+  "claim_id": 3221,
+  "status": "mixed",
+  "note": "하단 4,300은 맞음. 상단은 8개사 비교 기사 기준 KB증권 9,000, 메리츠 8,700으로 8,500보다 높음(집계 대상이 다를 가능성은 있음).",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000354527"
+  ]
+ },
+ {
+  "claim_id": 3202,
+  "status": "mostly_true",
+  "note": "최고 종가 9,114.55 대비로는 약 43.2% 하락. 44%대 하락은 장중 최고 9,385.59 기준임.",
+  "sources": [
+   "https://etoday.co.kr/news/view/2665437",
+   "https://www.ebn.co.kr/news/articleView.html?idxno=1735477",
+   "https://www.fnnews.com/news/202612310601395966"
+  ]
+ },
+ {
+  "claim_id": 3213,
+  "status": "mixed",
+  "note": "3년·5년물 금리가 1.7~2.1%로 예금보다 높고 인기인 것은 맞음. 다만 4~11월 판매 8.1조 엔은 올해 목표 5.9조 엔보다 약 37% 많은 수준으로, 58% 초과는 확인하지 못함.",
+  "sources": [
+   "https://investinglive.com/stocks/japan-turns-to-its-savers-retail-bond-sales-seen-at-15-5-trillion-yen-2-6-times-target/",
+   "https://www.nippon.com/en/japan-data/h02870/japan-retail-bond-sales-surge-in-shift-away-from-low-yield-bank-deposits.html"
+  ]
+ },
+ {
+  "claim_id": 3188,
+  "status": "mostly_true",
+  "note": "중국 자체 국경 간 결제에서 위안화가 약 절반이고, 나머지의 약 90%가 달러라 위안화가 앞섬. 다만 차이는 크지 않아 '완전히 넘었다'는 표현은 과함.",
+  "sources": [
+   "https://www.piie.com/blogs/realtime-economics/2026/has-chinese-yuans-rise-global-usage-hit-wall"
+  ]
+ },
+ {
+  "claim_id": 3222,
+  "status": "true",
+  "note": "2026년 연간 소비자물가 +2.7%, 3년 만에 최고.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3223,
+  "status": "mostly_true",
+  "note": "석유류 +12.6%는 맞음. 휘발유·경유 세부 수치와 '4년 만에 최대'는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3224,
+  "status": "true",
+  "note": "정부는 석유 최고가격제가 물가를 약 0.5%포인트 낮췄고, 없었다면 3.2%였을 것으로 추산.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3225,
+  "status": "true",
+  "note": "컴퓨터 +24.8%, 내구재 +3.3%로 2009년 이후 최대.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3226,
+  "status": "mostly_true",
+  "note": "12월 가공식품 +4.0%는 맞음. 개인서비스 3.6%는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3227,
+  "status": "mostly_true",
+  "note": "12월 근원물가 +3.0%로 전체 +2.9%를 웃돎. 두 달 연속인지는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3228,
+  "status": "true",
+  "note": "정부의 2027년 물가 전망은 2.4%.",
+  "sources": [
+   "https://www.segye.com/newsView/20261231510480"
+  ]
+ },
+ {
+  "claim_id": 3229,
+  "status": "true",
+  "note": "2027년 첫 거래일은 1/4, 개장은 오전 10시.",
+  "sources": [
+   "https://www.hankyung.com/article/2026121757076"
+  ]
+ },
+ {
+  "claim_id": 3230,
+  "status": "mostly_true",
+  "note": "삼성전자는 현지 1/4 '더 퍼스트 룩'에서 자체 휴머노이드를 처음 공개할 예정. AI TV는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517151"
+  ]
+ },
+ {
+  "claim_id": 3231,
+  "status": "true",
+  "note": "LG전자는 현지 1/5 'LG 월드 프리미어'에서 두 다리로 걷는 클로이드를 공개할 예정.",
+  "sources": [
+   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517151"
+  ]
+ },
+ {
+  "claim_id": 3232,
+  "status": "mixed",
+  "note": "스캔들은 있었지만, 언론은 젠슨 황이 CES에 참석해 기조연설과 분석가 설명회를 할 예정이라고 보도(익명 소식통). 공식 명단 제외 여부는 확인하지 못함.",
+  "sources": [
+   "https://mbiz.heraldcorp.com/article/10970793",
+   "https://americanbazaaronline.com/2026/12/22/jensen-huang-apology-nvidia-ces-2027-495184/"
+  ]
+ },
+ {
+  "claim_id": 3233,
+  "status": "true",
+  "note": "4분기 평균 전망은 매출 약 219조, 영업이익 약 128조 원.",
+  "sources": [
+   "https://www.fnnews.com/news/202612270731133263"
+  ]
+ },
+ {
+  "claim_id": 3234,
+  "status": "true",
+  "note": "11월 비농업 고용은 예상과 달리 6천 명 감소. 실업률은 4.0%로 오히려 내려감.",
+  "sources": [
+   "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+  ]
+ },
+ {
+  "claim_id": 3236,
+  "status": "true",
+  "note": "3분기 영업이익 7,560억 원에서 북미 보조금 4,169억 원을 빼도 약 3,391억 원 흑자.",
+  "sources": [
+   "https://zdnet.co.kr/view/?no=20261103101720"
+  ]
+ },
+ {
+  "claim_id": 3238,
+  "status": "true",
+  "note": "포스코퓨처엠은 12/22 국내 첫 LFP 양극재 양산품을 출하(확인). 상대적 경쟁력은 의견.",
+  "sources": [
+   "https://www.mt.co.kr/article/2026122215052928694"
+  ]
+ },
+ {
+  "claim_id": 3246,
+  "status": "mostly_true",
+  "note": "안랩 시가총액은 12/24 약 3조 9,832억 원, 주가가 더 오른 12/28 기준으로는 4조 원을 넘음. 신세계 역전은 확인하지 못함. 수혜 대안은 의견.",
+  "sources": [
+   "https://inews24.com/view/9991821"
+  ]
+ },
+ {
+  "claim_id": 3251,
+  "status": "mostly_true",
+  "note": "마이크론의 다음 분기 매출 안내는 약 680억 달러로 맞음. 마진율 87%는 이 출처로 확인하지 못함.",
+  "sources": [
+   "https://finance.yahoo.com/technology/articles/hbm-triple-over-2027-says-163638714.html"
+  ]
+ },
+ {
+  "claim_id": 3253,
+  "status": "mixed",
+  "note": "약 3배 성장은 마이크론 전망과 맞지만 금액 단위가 다름. 마이크론이 말한 2027년 규모는 200억이 아니라 2,000억 달러에 가까움.",
+  "sources": [
+   "https://finance.yahoo.com/technology/articles/hbm-triple-over-2027-says-163638714.html"
+  ]
+ },
+ {
+  "claim_id": 3254,
+  "status": "mostly_true",
+  "note": "2027년 삼성전자 40%, SK하이닉스 37%는 카운터포인트 전망과 맞음. 다만 이 자료의 2026년은 SK하이닉스 46%, 삼성전자 31%로 말한 55%, 26%와 다름.",
+  "sources": [
+   "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead"
+  ]
+ },
+ {
+  "claim_id": 3255,
+  "status": "mostly_true",
+  "note": "4분기 파운드리·시스템LSI 적자가 커질 것이라는 보도와 방향이 맞음. 분기 1조 원 이상이라는 금액은 확인하지 못함.",
+  "sources": [
+   "https://www.fntimes.com/html/view.php?ud=202612171705003797de3572ddd_18"
+  ]
+ },
+ {
+  "claim_id": 3259,
+  "status": "mostly_true",
+  "note": "2월 말 시작된 전쟁이 약 10개월째 이어지고 협상이 멈춘 것은 맞음.",
+  "sources": [
+   "https://www.newspim.com/news/view/20261231001075"
+  ]
+ },
+ {
+  "claim_id": 3266,
+  "status": "true",
+  "note": "올해 최고 종가 9,114.55(6/22), 연말 5,177.80, 코스닥 779.11.",
+  "sources": [
+   "https://etoday.co.kr/news/view/2665437",
+   "https://www.ebn.co.kr/news/articleView.html?idxno=1735477"
+  ]
+ },
+ {
+  "claim_id": 3268,
+  "status": "mostly_true",
+  "note": "S&P 500의 올해 최종 상승률은 약 6%로, 말한 8%보다 낮음(녹화 뒤 추가 하락).",
+  "sources": [
+   "https://www.blockmedia.co.kr/archives/1185845"
+  ]
+ },
+ {
+  "claim_id": 3262,
+  "status": "mostly_true",
+  "note": "120대 의회는 상원 민주당 계열 56석, 하원 민주당 260석으로 맞음(하원은 다른 집계에서 258석). 견제 방식은 전망임.",
+  "sources": [
+   "https://www.congresscountdown.com/congress/120"
+  ]
+ },
+ {
+  "claim_id": 3263,
+  "status": "mostly_true",
+  "note": "칩 수출통제법의 의회 통과와 희토류 갈등은 맞음. 법은 대통령 서명 없이 1/1 발효.",
+  "sources": [
+   "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+  ]
+ },
+ {
+  "claim_id": 3264,
+  "status": "mostly_true",
+  "note": "블랙스톤은 5대 클라우드 기업의 2027년 설비투자가 1조 달러를 넘을 것으로 봄. 다만 2026년 8,000억 달러 대비로는 약 25% 증가.",
+  "sources": [
+   "https://finance.yahoo.com/technology/ai/articles/blackstone-sees-ai-spending-boosting-021210312.html"
+  ]
+ },
+ {
+  "claim_id": 3271,
+  "status": "mostly_true",
+  "note": "S&P 500 3분기 이익 증가율 32.9%는 팩트셋 집계와 맞음. 2분기 52%는 확인하지 못함.",
+  "sources": [
+   "https://www.investing.com/analysis/sp-500-earnings-grow-329-but-smaller-surprises-raise-questions-for-q4-200692143"
+  ]
+ },
+ {
+  "claim_id": 3274,
+  "status": "true",
+  "note": "연말 종가 5,177.80, 연간 +22.9%.",
+  "sources": [
+   "https://www.ebn.co.kr/news/articleView.html?idxno=1735477"
+  ]
+ },
+ {
+  "claim_id": 3277,
+  "status": "true",
+  "note": "외국인은 올해 코스피에서 약 232조 6천억 원을 순매도.",
+  "sources": [
+   "https://www.daily25news.com/news/articleView.html?idxno=11063"
+  ]
+ },
+ {
+  "claim_id": 3275,
+  "status": "true",
+  "note": "장중 최고 9,385.59(6/19). 연말 5,177.80은 그보다 약 44.8% 낮음.",
+  "sources": [
+   "https://www.fnnews.com/news/202612310601395966"
+  ]
+ },
+ {
+  "claim_id": 3276,
+  "status": "true",
+  "note": "코스피 사이드카 65회·서킷브레이커 11회, 코스닥 포함 107회·16회.",
+  "sources": [
+   "https://www.fnnews.com/news/202612310601395966"
+  ]
+ }
+]
