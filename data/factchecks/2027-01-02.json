@@ -1,0 +1,305 @@
+[
+ {
+  "claim_id": 3279,
+  "status": "mostly_true",
+  "note": "1월 말 이사회에서 남은 환원 재원을 확정하고 2027년 이후 정책도 함께 나올 것으로 보도됨. 회사가 날짜와 \"3개년\"을 공식 확정한 것은 확인하지 못함.",
+  "sources": [
+   "https://www.sentv.co.kr/article/view/sentv202612180131",
+   "https://www.etoday.co.kr/news/view/2664332"
+  ]
+ },
+ {
+  "claim_id": 3280,
+  "status": "mostly_true",
+  "note": "비슷한 분석이 있음. PER이 과거 저점(5.2배)이 되려면 이익 전망이 약 62% 깎여야 한다는 계산. 70%라는 숫자와 하나증권 출처는 확인하지 못함.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2663071"
+  ]
+ },
+ {
+  "claim_id": 3281,
+  "status": "mostly_true",
+  "note": "5년 계약에 계약금액의 20~25% 선수금이 오가고, 물량을 안 가져가도 대금을 내는 조건이 일반적이라고 보도됨. 위약금 비율 자체는 공개된 수치가 없음.",
+  "sources": [
+   "https://www.hankyung.com/article/2026110293821"
+  ]
+ },
+ {
+  "claim_id": 3283,
+  "status": "mixed",
+  "note": "2월은 완공이 아니라 첫 클린룸 개방과 장비 반입 시점. 준공은 5월로 보도됨. 장비 발주가 이미 시작됐다는 말은 맞음(12월 용인용 602억 원).",
+  "sources": [
+   "https://www.starnewskorea.com/business-life/2026/12/22/2026122210460874210",
+   "https://zdnet.co.kr/view?no=20261113134910"
+  ]
+ },
+ {
+  "claim_id": 3286,
+  "status": "mostly_true",
+  "note": "상원은 민주 56석, 공화 44석으로 60석에 못 미침. 다만 AI 세금안은 2027년 예산 협상에 얹힐 수 있다는 분석도 있음.",
+  "sources": [
+   "https://www.wfsb.com/2026/11/18/democrats-flipped-9-us-senate-seats-midterms-most-almost-70-years/?outputType=amp",
+   "https://www.mt.co.kr/amp/world/2026/11/15/2026111323461332980"
+  ]
+ },
+ {
+  "claim_id": 3287,
+  "status": "mostly_true",
+  "note": "10년물 실질금리는 1년 전 1.93%에서 크게 오름. 12/31에는 3.01%로 영상의 2.87%보다 더 높아짐.",
+  "sources": [
+   "https://ibonddesk.com/tips/real-yields/10-year/"
+  ]
+ },
+ {
+  "claim_id": 3292,
+  "status": "true",
+  "note": "하나증권 10월 보고서에서 2차전지의 2027년 순이익 증가율은 124.7%로 업종 1위. 하나기술은 12/15 회생절차를 신청.",
+  "sources": [
+   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202610110001",
+   "https://www.thelec.kr/news/articleView.html?idxno=66948"
+  ]
+ },
+ {
+  "claim_id": 3294,
+  "status": "mostly_true",
+  "note": "우선주 괴리율은 작년 말 25.6%에서 12/18 14.4%로 줄어듦. 배당수익률은 추정하는 곳마다 달라 3.19%·3.73%는 확인하지 못함.",
+  "sources": [
+   "https://m.sedaily.com/article/20128964"
+  ]
+ },
+ {
+  "claim_id": 3299,
+  "status": "mixed",
+  "note": "삼성 휴머노이드가 공장 투입을 목표로 하는 것은 맞음. 보도된 용도는 제조·물류용과 연구·엔터테인먼트용이고, 반도체 공정에 집중한다는 내용은 확인되지 않음.",
+  "sources": [
+   "https://m.sedaily.com/article/20120571"
+  ]
+ },
+ {
+  "claim_id": 3304,
+  "status": "mostly_true",
+  "note": "사이드카 107회(코스피 65회 포함)는 맞음. 하락 폭은 영상의 38%보다 커서 최고 종가 대비 43.2%.",
+  "sources": [
+   "https://www.fnnews.com/news/202612310601395966",
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150087.html"
+  ]
+ },
+ {
+  "claim_id": 3306,
+  "status": "mostly_true",
+  "note": "Y2K 대응 비용 약 1,000억 달러는 미국만의 추정치. 해킹 사례와 투자 확대 흐름은 맞지만 주도 업종이 이어질지는 전망.",
+  "sources": [
+   "https://govexec.com/federal-news/1999/11/y2k-costs-government-businesses-100-billion/5119"
+  ]
+ },
+ {
+  "claim_id": 3313,
+  "status": "mixed",
+  "note": "약 65GW와 92GW는 신규 설치가 아니라 누적 용량. EIA 11월 전망으로 새로 늘어나는 양은 2026년 약 23GW, 2027년 약 26GW로 증가율은 12% 정도.",
+  "sources": [
+   "https://mgrid.org/2026/11/13/eia-forecasts-us-battery-capacity-of-91-7-gw-by-end-2027-in-november-outlook/"
+  ]
+ },
+ {
+  "claim_id": 3315,
+  "status": "mostly_true",
+  "note": "삼성SDI는 휴머노이드용 전고체 배터리를 2027년에 양산할 계획이라고 밝힘. 계획 단계이며 대량 보급 시점은 불확실.",
+  "sources": [
+   "https://biz.heraldcorp.com/article/10888883"
+  ]
+ },
+ {
+  "claim_id": 3325,
+  "status": "mostly_true",
+  "note": "브로드컴의 주가 상승(약 +20%)과 엔비디아의 하락(약 -16%)이 엇갈린 것은 맞음. 다만 엔비디아 3분기 매출은 103% 늘어 지배력이 무너진 단계는 아님.",
+  "sources": [
+   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148715"
+  ]
+ },
+ {
+  "claim_id": 3331,
+  "status": "mixed",
+  "note": "F-16 20대 제안가가 55억 8천만 달러(무장 등 포함)로 비싸 반려된 것은 맞음. 그러나 필리핀은 그리펜·라팔·유로파이터도 함께 검토해 KF-21이 유일한 대안은 아님.",
+  "sources": [
+   "https://www.g-enews.com/article/Global-Biz/2026/10/202610260650437050fbbec65dfb_1"
+  ]
+ },
+ {
+  "claim_id": 3334,
+  "status": "mostly_true",
+  "note": "카타르와 쿠웨이트는 계약 막바지 단계로 보도됨(업계 관계자 인용). 이라크는 협상국이 아니라 이미 계약한 나라.",
+  "sources": [
+   "https://www.theguru.co.kr/news/article.html?no=110414"
+  ]
+ },
+ {
+  "claim_id": 3335,
+  "status": "mostly_true",
+  "note": "KF-21 엔진용 미국산 부품이 40개 중 19개만 들어와 내년 1분기 인도 목표가 4대에서 1대로 줄어듦. 공장 안 적체 모습은 확인하지 못함.",
+  "sources": [
+   "https://www.g-enews.com/article/Global-Biz/2026/11/202611170622068936fbbec65dfb_1"
+  ]
+ },
+ {
+  "claim_id": 3337,
+  "status": "mostly_true",
+  "note": "법원이 2년 입찰 제한의 효력을 1심 선고 뒤 30일까지 멈춤. 처분이 적법한지에 대한 판단은 아직 남아 있음.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2649372"
+  ]
+ },
+ {
+  "claim_id": 3338,
+  "status": "mostly_true",
+  "note": "수주 급감은 맞음(5개사 1~3분기 약 12조 원, -64%). 달러 수치와 모두 이월이라는 해석은 확인하지 못함.",
+  "sources": [
+   "https://www.pointdaily.co.kr/news/articleView.html?idxno=329658"
+  ]
+ },
+ {
+  "claim_id": 3339,
+  "status": "mixed",
+  "note": "4개사 수주잔고는 약 101조에서 95조 원으로 줄어 숫자는 맞음. 원인은 빠른 납품만이 아니라 신규 수주가 64% 줄어든 탓도 큼.",
+  "sources": [
+   "https://www.pointdaily.co.kr/news/articleView.html?idxno=329658"
+  ]
+ },
+ {
+  "claim_id": 3343,
+  "status": "mostly_true",
+  "note": "약 14조 7천억 원(K9 500문, 타이곤 1,000대) 규모 협상이 보도됨. 현지 생산 비율과 단가는 정해지지 않았고 계약 전.",
+  "sources": [
+   "https://www.g-enews.com/article/Global-Biz/2026/11/202611200635596217fbbec65dfb_1"
+  ]
+ },
+ {
+  "claim_id": 3345,
+  "status": "true",
+  "note": "12개월 예상 이익 지수 1,476.7, PER 3.49배로 보도됨. 7,000이 되려면 약 4.7배가 필요하다는 계산도 맞음.",
+  "sources": [
+   "https://www.etoday.co.kr/news/view/2663071"
+  ]
+ },
+ {
+  "claim_id": 3348,
+  "status": "mostly_true",
+  "note": "LNG선 22척은 HD현대중공업 단독이 아니라 HD한국조선해양 그룹 기준. 조선 3사의 일감은 약 3년 치로 보도됨.",
+  "sources": [
+   "https://www.fnnews.com/news/202612031616302995",
+   "https://www.pointdaily.co.kr/news/articleView.html?idxno=330589"
+  ]
+ },
+ {
+  "claim_id": 3349,
+  "status": "true",
+  "note": "산업연구원의 2027년 전망에서 조선 수출은 +24.1%로 반도체(+29.9%) 다음.",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1718503/AI-%ED%9B%88%ED%92%8D-13%EB%8C%80-%EC%A3%BC%EB%A0%A5%EC%82%B0%EC%97%85-%EC%88%98%EC%B6%9C-1%EC%A1%B0-2026"
+  ]
+ },
+ {
+  "claim_id": 3350,
+  "status": "true",
+  "note": "산업연구원의 2027년 전망과 수치가 일치(철강 +1.2%, 자동차 -1.3%, 석유화학 -3.0%, 정유 -10.8%).",
+  "sources": [
+   "https://www.dailian.co.kr/news/view/1718503/AI-%ED%9B%88%ED%92%8D-13%EB%8C%80-%EC%A3%BC%EB%A0%A5%EC%82%B0%EC%97%85-%EC%88%98%EC%B6%9C-1%EC%A1%B0-2026"
+  ]
+ },
+ {
+  "claim_id": 3353,
+  "status": "true",
+  "note": "세 지수의 하락률이 모두 일치.",
+  "sources": [
+   "https://www.seoulfn.com/news/articleView.html?idxno=647467"
+  ]
+ },
+ {
+  "claim_id": 3354,
+  "status": "true",
+  "note": "장중 최고 상승률이 18%인 것은 맞음. 마감 상승률은 약 10%.",
+  "sources": [
+   "https://www.seoulfn.com/news/articleView.html?idxno=647467",
+   "https://www.miningsee.eu/us-copper-settles-10-higher-as-year-end-rally-outpaces-londons-benchmark/"
+  ]
+ },
+ {
+  "claim_id": 3355,
+  "status": "mixed",
+  "note": "5.2%는 맞음. 1999년 이후 최고라는 말은 연말 종가끼리 비교했을 때의 이야기.",
+  "sources": [
+   "https://www.financialmarkets.com/article/the-10-year-yield-hit-52-on-the-last-day-of-2026-this-time-the-two-year-went-wit"
+  ]
+ },
+ {
+  "claim_id": 3356,
+  "status": "true",
+  "note": "12/31 기준 87%.",
+  "sources": [
+   "https://www.seoulfn.com/news/articleView.html?idxno=647467"
+  ]
+ },
+ {
+  "claim_id": 3359,
+  "status": "mostly_true",
+  "note": "캐나다산 승용차와 부품 관세를 25%에서 35%로 올린 것은 맞음. 아직 시행 전. 한·중·일 흑자국 발언은 따로 확인하지 못함.",
+  "sources": [
+   "https://www.irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation/"
+  ]
+ },
+ {
+  "claim_id": 3360,
+  "status": "mostly_true",
+  "note": "상원 민주당은 56석으로 거부권을 넘는 3분의 2(67석)에 못 미침.",
+  "sources": [
+   "https://www.wfsb.com/2026/11/18/democrats-flipped-9-us-senate-seats-midterms-most-almost-70-years/?outputType=amp"
+  ]
+ },
+ {
+  "claim_id": 3361,
+  "status": "mostly_true",
+  "note": "LG에너지솔루션의 3분기 ESS 출하가 전 분기보다 60% 넘게 늘어난 것은 맞음. 에코프로비엠 매출 수치는 확인하지 못함.",
+  "sources": [
+   "https://www.s-journal.co.kr/news/articleView.html?idxno=45468"
+  ]
+ },
+ {
+  "claim_id": 3364,
+  "status": "true",
+  "note": "3월 전환 발표, 7월 양산 시작으로 약 4개월.",
+  "sources": [
+   "https://www.fnnews.com/news/202607081301578625"
+  ]
+ },
+ {
+  "claim_id": 3365,
+  "status": "mostly_true",
+  "note": "LG에너지솔루션은 보조금 4,169억 원을 빼면 이익 3,391억 원으로 3.7% 계산이 맞음. 삼성SDI의 6.3%는 확인하지 못함.",
+  "sources": [
+   "https://www.s-journal.co.kr/news/articleView.html?idxno=45468"
+  ]
+ },
+ {
+  "claim_id": 3367,
+  "status": "true",
+  "note": "2026 회계연도 적자는 약 1조 9,900억 달러로 5년 만에 최대.",
+  "sources": [
+   "https://www.bnnbloomberg.ca/business/international/2026/10/16/us-fiscal-2026-budget-deficit-rises-to-us199-trillion-largest-in-5-years/"
+  ]
+ },
+ {
+  "claim_id": 3369,
+  "status": "mixed",
+  "note": "중국은 1년 새 6,877억에서 5,587억 달러로 줄어듦. 일본은 10월에 오히려 전달보다 309억 달러 늘었고, 전년 비교는 확인하지 못함.",
+  "sources": [
+   "https://thecompanychronicle.com/story/foreign-treasury-holdings-october-2026-china-558-billion"
+  ]
+ },
+ {
+  "claim_id": 3371,
+  "status": "mixed",
+  "note": "전체 준비자산 1,914억 달러는 맞음. 단기 국채는 1,228억 달러(약 64%)로 영상의 1,324억 달러(69%)보다 적음. 다른 항목을 합친 수치일 수 있음.",
+  "sources": [
+   "https://stablecoininsider.org/tether-q3-2026-attestation/"
+  ]
+ }
+]
